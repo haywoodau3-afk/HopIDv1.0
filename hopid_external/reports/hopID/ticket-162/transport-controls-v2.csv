@@ -1,0 +1,151 @@
+pair_id,carrier,control,expected,observed,pass
+M1-1HRC,E8,wrong HMAC key,reject,reject,True
+M1-1HRC,static,wrong HMAC key,reject,reject,True
+M1-1HRC,E8,mismatched host,reject,reject,True
+M1-1HRC,static,mismatched host,reject,reject,True
+M1-1HRC,E8,first record missing,reject,reject,True
+M1-1HRC,static,frame missing,reject,reject,True
+M2-1HRC,E8,wrong HMAC key,reject,reject,True
+M2-1HRC,static,wrong HMAC key,reject,reject,True
+M2-1HRC,E8,mismatched host,reject,reject,True
+M2-1HRC,static,mismatched host,reject,reject,True
+M2-1HRC,E8,first record missing,reject,reject,True
+M2-1HRC,static,frame missing,reject,reject,True
+M3-1HRC,E8,wrong HMAC key,reject,reject,True
+M3-1HRC,static,wrong HMAC key,reject,reject,True
+M3-1HRC,E8,mismatched host,reject,reject,True
+M3-1HRC,static,mismatched host,reject,reject,True
+M3-1HRC,E8,first record missing,reject,reject,True
+M3-1HRC,static,frame missing,reject,reject,True
+M4-1HRC,E8,wrong HMAC key,reject,reject,True
+M4-1HRC,static,wrong HMAC key,reject,reject,True
+M4-1HRC,E8,mismatched host,reject,reject,True
+M4-1HRC,static,mismatched host,reject,reject,True
+M4-1HRC,E8,first record missing,reject,reject,True
+M4-1HRC,static,frame missing,reject,reject,True
+M5-1HRC,E8,wrong HMAC key,reject,reject,True
+M5-1HRC,static,wrong HMAC key,reject,reject,True
+M5-1HRC,E8,mismatched host,reject,reject,True
+M5-1HRC,static,mismatched host,reject,reject,True
+M5-1HRC,E8,first record missing,reject,reject,True
+M5-1HRC,static,frame missing,reject,reject,True
+M1-1UBQ,E8,wrong HMAC key,reject,reject,True
+M1-1UBQ,static,wrong HMAC key,reject,reject,True
+M1-1UBQ,E8,mismatched host,reject,reject,True
+M1-1UBQ,static,mismatched host,reject,reject,True
+M1-1UBQ,E8,first record missing,reject,reject,True
+M1-1UBQ,static,frame missing,reject,reject,True
+M2-1UBQ,E8,wrong HMAC key,reject,reject,True
+M2-1UBQ,static,wrong HMAC key,reject,reject,True
+M2-1UBQ,E8,mismatched host,reject,reject,True
+M2-1UBQ,static,mismatched host,reject,reject,True
+M2-1UBQ,E8,first record missing,reject,reject,True
+M2-1UBQ,static,frame missing,reject,reject,True
+M3-1UBQ,E8,wrong HMAC key,reject,reject,True
+M3-1UBQ,static,wrong HMAC key,reject,reject,True
+M3-1UBQ,E8,mismatched host,reject,reject,True
+M3-1UBQ,static,mismatched host,reject,reject,True
+M3-1UBQ,E8,first record missing,reject,reject,True
+M3-1UBQ,static,frame missing,reject,reject,True
+M4-1UBQ,E8,wrong HMAC key,reject,reject,True
+M4-1UBQ,static,wrong HMAC key,reject,reject,True
+M4-1UBQ,E8,mismatched host,reject,reject,True
+M4-1UBQ,static,mismatched host,reject,reject,True
+M4-1UBQ,E8,first record missing,reject,reject,True
+M4-1UBQ,static,frame missing,reject,reject,True
+M5-1UBQ,E8,wrong HMAC key,reject,reject,True
+M5-1UBQ,static,wrong HMAC key,reject,reject,True
+M5-1UBQ,E8,mismatched host,reject,reject,True
+M5-1UBQ,static,mismatched host,reject,reject,True
+M5-1UBQ,E8,first record missing,reject,reject,True
+M5-1UBQ,static,frame missing,reject,reject,True
+M1-1TSR,E8,wrong HMAC key,reject,reject,True
+M1-1TSR,static,wrong HMAC key,reject,reject,True
+M1-1TSR,E8,mismatched host,reject,reject,True
+M1-1TSR,static,mismatched host,reject,reject,True
+M1-1TSR,E8,first record missing,reject,reject,True
+M1-1TSR,static,frame missing,reject,reject,True
+M2-1TSR,E8,wrong HMAC key,reject,reject,True
+M2-1TSR,static,wrong HMAC key,reject,reject,True
+M2-1TSR,E8,mismatched host,reject,reject,True
+M2-1TSR,static,mismatched host,reject,reject,True
+M2-1TSR,E8,first record missing,reject,reject,True
+M2-1TSR,static,frame missing,reject,reject,True
+M3-1TSR,E8,wrong HMAC key,reject,reject,True
+M3-1TSR,static,wrong HMAC key,reject,reject,True
+M3-1TSR,E8,mismatched host,reject,reject,True
+M3-1TSR,static,mismatched host,reject,reject,True
+M3-1TSR,E8,first record missing,reject,reject,True
+M3-1TSR,static,frame missing,reject,reject,True
+M4-1TSR,E8,wrong HMAC key,reject,reject,True
+M4-1TSR,static,wrong HMAC key,reject,reject,True
+M4-1TSR,E8,mismatched host,reject,reject,True
+M4-1TSR,static,mismatched host,reject,reject,True
+M4-1TSR,E8,first record missing,reject,reject,True
+M4-1TSR,static,frame missing,reject,reject,True
+M5-1TSR,E8,wrong HMAC key,reject,reject,True
+M5-1TSR,static,wrong HMAC key,reject,reject,True
+M5-1TSR,E8,mismatched host,reject,reject,True
+M5-1TSR,static,mismatched host,reject,reject,True
+M5-1TSR,E8,first record missing,reject,reject,True
+M5-1TSR,static,frame missing,reject,reject,True
+M1-4ZAU,E8,wrong HMAC key,reject,reject,True
+M1-4ZAU,static,wrong HMAC key,reject,reject,True
+M1-4ZAU,E8,mismatched host,reject,reject,True
+M1-4ZAU,static,mismatched host,reject,reject,True
+M1-4ZAU,E8,first record missing,reject,reject,True
+M1-4ZAU,static,frame missing,reject,reject,True
+M2-4ZAU,E8,wrong HMAC key,reject,reject,True
+M2-4ZAU,static,wrong HMAC key,reject,reject,True
+M2-4ZAU,E8,mismatched host,reject,reject,True
+M2-4ZAU,static,mismatched host,reject,reject,True
+M2-4ZAU,E8,first record missing,reject,reject,True
+M2-4ZAU,static,frame missing,reject,reject,True
+M3-4ZAU,E8,wrong HMAC key,reject,reject,True
+M3-4ZAU,static,wrong HMAC key,reject,reject,True
+M3-4ZAU,E8,mismatched host,reject,reject,True
+M3-4ZAU,static,mismatched host,reject,reject,True
+M3-4ZAU,E8,first record missing,reject,reject,True
+M3-4ZAU,static,frame missing,reject,reject,True
+M4-4ZAU,E8,wrong HMAC key,reject,reject,True
+M4-4ZAU,static,wrong HMAC key,reject,reject,True
+M4-4ZAU,E8,mismatched host,reject,reject,True
+M4-4ZAU,static,mismatched host,reject,reject,True
+M4-4ZAU,E8,first record missing,reject,reject,True
+M4-4ZAU,static,frame missing,reject,reject,True
+M5-4ZAU,E8,wrong HMAC key,reject,reject,True
+M5-4ZAU,static,wrong HMAC key,reject,reject,True
+M5-4ZAU,E8,mismatched host,reject,reject,True
+M5-4ZAU,static,mismatched host,reject,reject,True
+M5-4ZAU,E8,first record missing,reject,reject,True
+M5-4ZAU,static,frame missing,reject,reject,True
+M1-6PXV,E8,wrong HMAC key,reject,reject,True
+M1-6PXV,static,wrong HMAC key,reject,reject,True
+M1-6PXV,E8,mismatched host,reject,reject,True
+M1-6PXV,static,mismatched host,reject,reject,True
+M1-6PXV,E8,first record missing,reject,reject,True
+M1-6PXV,static,frame missing,reject,reject,True
+M2-6PXV,E8,wrong HMAC key,reject,reject,True
+M2-6PXV,static,wrong HMAC key,reject,reject,True
+M2-6PXV,E8,mismatched host,reject,reject,True
+M2-6PXV,static,mismatched host,reject,reject,True
+M2-6PXV,E8,first record missing,reject,reject,True
+M2-6PXV,static,frame missing,reject,reject,True
+M3-6PXV,E8,wrong HMAC key,reject,reject,True
+M3-6PXV,static,wrong HMAC key,reject,reject,True
+M3-6PXV,E8,mismatched host,reject,reject,True
+M3-6PXV,static,mismatched host,reject,reject,True
+M3-6PXV,E8,first record missing,reject,reject,True
+M3-6PXV,static,frame missing,reject,reject,True
+M4-6PXV,E8,wrong HMAC key,reject,reject,True
+M4-6PXV,static,wrong HMAC key,reject,reject,True
+M4-6PXV,E8,mismatched host,reject,reject,True
+M4-6PXV,static,mismatched host,reject,reject,True
+M4-6PXV,E8,first record missing,reject,reject,True
+M4-6PXV,static,frame missing,reject,reject,True
+M5-6PXV,E8,wrong HMAC key,reject,reject,True
+M5-6PXV,static,wrong HMAC key,reject,reject,True
+M5-6PXV,E8,mismatched host,reject,reject,True
+M5-6PXV,static,mismatched host,reject,reject,True
+M5-6PXV,E8,first record missing,reject,reject,True
+M5-6PXV,static,frame missing,reject,reject,True

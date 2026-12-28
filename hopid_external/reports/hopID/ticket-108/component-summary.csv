@@ -1,0 +1,4 @@
+run_id,component,hosts,host_attempts,signed_metadata_exact_hosts,static_response_exact_hosts,hopid_response_exact_hosts,signed_metadata_group_success,static_response_group_success,hopid_response_group_success,all_arm_tie,group_interval_low,group_interval_high,interval_scope
+completed-retry,core-controls,1HRC+1UBQ,2,2/2,2/2,2/2,True,True,True,True,0.29240177382128674,1.0,descriptive over 3 selected T63 leakage components; not a population interval
+completed-retry,insulin-receptor-cross-disease,6PXV,1,1/1,1/1,1/1,True,True,True,True,0.29240177382128674,1.0,descriptive over 3 selected T63 leakage components; not a population interval
+completed-retry,lung-egfr-tp53-context,1TSR+4ZAU,2,2/2,2/2,2/2,True,True,True,True,0.29240177382128674,1.0,descriptive over 3 selected T63 leakage components; not a population interval

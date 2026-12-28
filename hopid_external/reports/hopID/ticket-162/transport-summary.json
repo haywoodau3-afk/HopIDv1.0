@@ -1,0 +1,155 @@
+{
+  "assigned_clean_attempts": 25,
+  "carrier": "external ordered HMAC-authenticated one-bit sidecars paired with unchanged PDB bytes",
+  "clean_exact_recoveries": 25,
+  "control_attempts": 75,
+  "control_passes": 75,
+  "elapsed_seconds": 1.6162624169955961,
+  "freeze_sha256": "118acf88bb5a8d41b034250946a3529d1baa232fd225cbc9afe6e4ea3d093562",
+  "host_exposure": "all five host files were previously used in T63/T68 development",
+  "host_group_count": 0,
+  "hosts": [
+    {
+      "bytes": 111213,
+      "distance_A": 5.0231968904274495,
+      "host_id": "1HRC",
+      "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1HRC.pdb",
+      "prior_exposure": "T63/T68 development panel",
+      "selected_residues": [
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 62
+        },
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 65
+        }
+      ],
+      "sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+      "tau_s": 2.0934161827682283e-05
+    },
+    {
+      "bytes": 78570,
+      "distance_A": 4.995977882256892,
+      "host_id": "1UBQ",
+      "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1UBQ.pdb",
+      "prior_exposure": "T63/T68 development panel",
+      "selected_residues": [
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 29
+        },
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 32
+        }
+      ],
+      "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+      "tau_s": 2.03166643410505e-05
+    },
+    {
+      "bytes": 526419,
+      "distance_A": 5.000825331882728,
+      "host_id": "1TSR",
+      "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1TSR.pdb",
+      "prior_exposure": "T63/T68 development panel",
+      "selected_residues": [
+        {
+          "chain": "C",
+          "insertion": "",
+          "residue_number": 177
+        },
+        {
+          "chain": "C",
+          "insertion": "",
+          "residue_number": 180
+        }
+      ],
+      "sha256": "d340fa313790c6425d7f02ea43913da19af3716b0901f0dd8230f6303e122d11",
+      "tau_s": 2.0425286087485202e-05
+    },
+    {
+      "bytes": 404757,
+      "distance_A": 4.9982297866344645,
+      "host_id": "4ZAU",
+      "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/4ZAU.pdb",
+      "prior_exposure": "T63/T68 development panel",
+      "selected_residues": [
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 816
+        },
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 819
+        }
+      ],
+      "sha256": "b2056aeb5ef92055d3bb088682a8136f4be4ed855d2356f580c1bacb6098790c",
+      "tau_s": 2.036705302796673e-05
+    },
+    {
+      "bytes": 1647540,
+      "distance_A": 4.999808796344124,
+      "host_id": "6PXV",
+      "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/6PXV.pdb",
+      "prior_exposure": "T63/T68 development panel",
+      "selected_residues": [
+        {
+          "chain": "C",
+          "insertion": "",
+          "residue_number": 563
+        },
+        {
+          "chain": "C",
+          "insertion": "",
+          "residue_number": 587
+        }
+      ],
+      "sha256": "e8dddad8ccf1cbadee83f2a5cd337b13b1c644559aabe1356ed505488eac94dd",
+      "tau_s": 2.0402459519959517e-05
+    }
+  ],
+  "keys_saved": false,
+  "messages": [
+    {
+      "bytes": 14,
+      "id": "M1",
+      "sha256": "847371ea8aeafcd4dd55d62dcf8a93769b3b08123c8b80be4e8fb545a859bd47",
+      "text": "Gray & Winkler"
+    },
+    {
+      "bytes": 14,
+      "id": "M2",
+      "sha256": "9c7612f435acdbe9e310321b89c142a4e9b3d92b93499b000d4b1ad12e93e97f",
+      "text": "Rudolph Marcus"
+    },
+    {
+      "bytes": 14,
+      "id": "M3",
+      "sha256": "877a3f55b5b45ac1009db15e1b762f2a53c147dd20994b797c30cedbb6321c6c",
+      "text": "electron relay"
+    },
+    {
+      "bytes": 14,
+      "id": "M4",
+      "sha256": "51f98631cf0042b556ecf17c029af92c27aea759ed36dcd0903c2261cd68a7ce",
+      "text": "tunneling path"
+    },
+    {
+      "bytes": 14,
+      "id": "M5",
+      "sha256": "91be01935008318b6786eda3ccb76f98b43b8562faff0ed267e7f7b0b00473b3",
+      "text": "redox coupling"
+    }
+  ],
+  "physical_electron_transfer_measured": false,
+  "population_or_holdout_claim": false,
+  "protocol_version": "hopID-153-157-v1",
+  "unique_nonce_count": 25
+}

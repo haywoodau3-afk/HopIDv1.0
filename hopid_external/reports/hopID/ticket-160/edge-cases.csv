@@ -1,0 +1,7 @@
+case,label,u,occupancy,reader_result,included_in_primary_grid,reason
+rounded boundary,0,5,0.5,abstain,False,ticket acceptance edge check outside primary grid
+late saturation,0,100,0.5,abstain,False,ticket acceptance edge check outside primary grid
+missing observation,0,unavailable,,rejected as unavailable,False,no imputation or replacement
+rounded boundary,1,5,0.5,abstain,False,ticket acceptance edge check outside primary grid
+late saturation,1,100,0.5,abstain,False,ticket acceptance edge check outside primary grid
+missing observation,1,unavailable,,rejected as unavailable,False,no imputation or replacement

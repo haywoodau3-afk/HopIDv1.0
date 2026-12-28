@@ -1,0 +1,1566 @@
+data_AF-P81459-F1
+#
+_entry.id AF-P81459-F1
+#
+loop_
+_atom_type.symbol
+C 
+N 
+O 
+S 
+#
+loop_
+_audit_author.name
+_audit_author.pdbx_ordinal
+"Jumper, John"               1  
+"Evans, Richard"             2  
+"Pritzel, Alexander"         3  
+"Green, Tim"                 4  
+"Figurnov, Michael"          5  
+"Ronneberger, Olaf"          6  
+"Tunyasuvunakool, Kathryn"   7  
+"Bates, Russ"                8  
+"Zidek, Augustin"            9  
+"Potapenko, Anna"            10 
+"Bridgland, Alex"            11 
+"Meyer, Clemens"             12 
+"Kohl, Simon A. A."          13 
+"Ballard, Andrew J."         14 
+"Cowie, Andrew"              15 
+"Romera-Paredes, Bernardino" 16 
+"Nikolov, Stanislav"         17 
+"Jain, Rishub"               18 
+"Adler, Jonas"               19 
+"Back, Trevor"               20 
+"Petersen, Stig"             21 
+"Reiman, David"              22 
+"Clancy, Ellen"              23 
+"Zielinski, Michal"          24 
+"Steinegger, Martin"         25 
+"Pacholska, Michalina"       26 
+"Berghammer, Tamas"          27 
+"Silver, David"              28 
+"Vinyals, Oriol"             29 
+"Senior, Andrew W."          30 
+"Kavukcuoglu, Koray"         31 
+"Kohli, Pushmeet"            32 
+"Hassabis, Demis"            33 
+#
+_audit_conform.dict_location https://raw.githubusercontent.com/ihmwg/ModelCIF/master/dist/mmcif_ma.dic
+_audit_conform.dict_name     mmcif_ma.dic
+_audit_conform.dict_version  1.3.9
+#
+loop_
+_chem_comp.formula
+_chem_comp.formula_weight
+_chem_comp.id
+_chem_comp.mon_nstd_flag
+_chem_comp.name
+_chem_comp.pdbx_synonyms
+_chem_comp.type
+"C3 H7 N O2"    89.093  ALA y ALANINE         ? "L-PEPTIDE LINKING" 
+"C6 H15 N4 O2"  175.209 ARG y ARGININE        ? "L-PEPTIDE LINKING" 
+"C4 H8 N2 O3"   132.118 ASN y ASPARAGINE      ? "L-PEPTIDE LINKING" 
+"C4 H7 N O4"    133.103 ASP y "ASPARTIC ACID" ? "L-PEPTIDE LINKING" 
+"C3 H7 N O2 S"  121.158 CYS y CYSTEINE        ? "L-PEPTIDE LINKING" 
+"C5 H10 N2 O3"  146.144 GLN y GLUTAMINE       ? "L-PEPTIDE LINKING" 
+"C5 H9 N O4"    147.129 GLU y "GLUTAMIC ACID" ? "L-PEPTIDE LINKING" 
+"C2 H5 N O2"    75.067  GLY y GLYCINE         ? "PEPTIDE LINKING"   
+"C6 H10 N3 O2"  156.162 HIS y HISTIDINE       ? "L-PEPTIDE LINKING" 
+"C6 H13 N O2"   131.173 ILE y ISOLEUCINE      ? "L-PEPTIDE LINKING" 
+"C6 H13 N O2"   131.173 LEU y LEUCINE         ? "L-PEPTIDE LINKING" 
+"C6 H15 N2 O2"  147.195 LYS y LYSINE          ? "L-PEPTIDE LINKING" 
+"C5 H11 N O2 S" 149.211 MET y METHIONINE      ? "L-PEPTIDE LINKING" 
+"C9 H11 N O2"   165.189 PHE y PHENYLALANINE   ? "L-PEPTIDE LINKING" 
+"C5 H9 N O2"    115.130 PRO y PROLINE         ? "L-PEPTIDE LINKING" 
+"C3 H7 N O3"    105.093 SER y SERINE          ? "L-PEPTIDE LINKING" 
+"C4 H9 N O3"    119.119 THR y THREONINE       ? "L-PEPTIDE LINKING" 
+"C11 H12 N2 O2" 204.225 TRP y TRYPTOPHAN      ? "L-PEPTIDE LINKING" 
+"C9 H11 N O3"   181.189 TYR y TYROSINE        ? "L-PEPTIDE LINKING" 
+"C5 H11 N O2"   117.146 VAL y VALINE          ? "L-PEPTIDE LINKING" 
+#
+_citation.book_publisher          ?
+_citation.country                 UK
+_citation.id                      primary
+_citation.journal_full            Nature
+_citation.journal_id_ASTM         NATUAS
+_citation.journal_id_CSD          0006
+_citation.journal_id_ISSN         0028-0836
+_citation.journal_volume          596
+_citation.page_first              583
+_citation.page_last               589
+_citation.pdbx_database_id_DOI    10.1038/s41586-021-03819-2
+_citation.pdbx_database_id_PubMed 34265844
+_citation.title                   "Highly accurate protein structure prediction with AlphaFold"
+_citation.year                    2021
+#
+loop_
+_citation_author.citation_id
+_citation_author.name
+_citation_author.ordinal
+primary "Jumper, John"               1  
+primary "Evans, Richard"             2  
+primary "Pritzel, Alexander"         3  
+primary "Green, Tim"                 4  
+primary "Figurnov, Michael"          5  
+primary "Ronneberger, Olaf"          6  
+primary "Tunyasuvunakool, Kathryn"   7  
+primary "Bates, Russ"                8  
+primary "Zidek, Augustin"            9  
+primary "Potapenko, Anna"            10 
+primary "Bridgland, Alex"            11 
+primary "Meyer, Clemens"             12 
+primary "Kohl, Simon A. A."          13 
+primary "Ballard, Andrew J."         14 
+primary "Cowie, Andrew"              15 
+primary "Romera-Paredes, Bernardino" 16 
+primary "Nikolov, Stanislav"         17 
+primary "Jain, Rishub"               18 
+primary "Adler, Jonas"               19 
+primary "Back, Trevor"               20 
+primary "Petersen, Stig"             21 
+primary "Reiman, David"              22 
+primary "Clancy, Ellen"              23 
+primary "Zielinski, Michal"          24 
+primary "Steinegger, Martin"         25 
+primary "Pacholska, Michalina"       26 
+primary "Berghammer, Tamas"          27 
+primary "Silver, David"              28 
+primary "Vinyals, Oriol"             29 
+primary "Senior, Andrew W."          30 
+primary "Kavukcuoglu, Koray"         31 
+primary "Kohli, Pushmeet"            32 
+primary "Hassabis, Demis"            33 
+#
+_database_2.database_code AF-P81459-F1
+_database_2.database_id   AlphaFoldDB
+#
+_entity.details                  ?
+_entity.formula_weight           ?
+_entity.id                       1
+_entity.pdbx_description         "Cytochrome c"
+_entity.pdbx_ec                  ?
+_entity.pdbx_fragment            ?
+_entity.pdbx_mutation            ?
+_entity.pdbx_number_of_molecules 1
+_entity.src_method               man
+_entity.type                     polymer
+#
+_entity_poly.entity_id                    1
+_entity_poly.nstd_linkage                 no
+_entity_poly.nstd_monomer                 no
+_entity_poly.pdbx_seq_one_letter_code     
+;GDVAKGKKTFVQKCAQCHTVENGGKHKVGPNLWGLFGRKTGQAEGYSYTDANKSKGIVWNNDTLMEYLENPKKYIPGTKM
+IFAGIKKKGERQDLVAYLKSATS
+;
+_entity_poly.pdbx_seq_one_letter_code_can 
+;GDVAKGKKTFVQKCAQCHTVENGGKHKVGPNLWGLFGRKTGQAEGYSYTDANKSKGIVWNNDTLMEYLENPKKYIPGTKM
+IFAGIKKKGERQDLVAYLKSATS
+;
+_entity_poly.pdbx_strand_id               A
+_entity_poly.type                         polypeptide(L)
+#
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.hetero
+_entity_poly_seq.mon_id
+_entity_poly_seq.num
+1 n GLY 1   
+1 n ASP 2   
+1 n VAL 3   
+1 n ALA 4   
+1 n LYS 5   
+1 n GLY 6   
+1 n LYS 7   
+1 n LYS 8   
+1 n THR 9   
+1 n PHE 10  
+1 n VAL 11  
+1 n GLN 12  
+1 n LYS 13  
+1 n CYS 14  
+1 n ALA 15  
+1 n GLN 16  
+1 n CYS 17  
+1 n HIS 18  
+1 n THR 19  
+1 n VAL 20  
+1 n GLU 21  
+1 n ASN 22  
+1 n GLY 23  
+1 n GLY 24  
+1 n LYS 25  
+1 n HIS 26  
+1 n LYS 27  
+1 n VAL 28  
+1 n GLY 29  
+1 n PRO 30  
+1 n ASN 31  
+1 n LEU 32  
+1 n TRP 33  
+1 n GLY 34  
+1 n LEU 35  
+1 n PHE 36  
+1 n GLY 37  
+1 n ARG 38  
+1 n LYS 39  
+1 n THR 40  
+1 n GLY 41  
+1 n GLN 42  
+1 n ALA 43  
+1 n GLU 44  
+1 n GLY 45  
+1 n TYR 46  
+1 n SER 47  
+1 n TYR 48  
+1 n THR 49  
+1 n ASP 50  
+1 n ALA 51  
+1 n ASN 52  
+1 n LYS 53  
+1 n SER 54  
+1 n LYS 55  
+1 n GLY 56  
+1 n ILE 57  
+1 n VAL 58  
+1 n TRP 59  
+1 n ASN 60  
+1 n ASN 61  
+1 n ASP 62  
+1 n THR 63  
+1 n LEU 64  
+1 n MET 65  
+1 n GLU 66  
+1 n TYR 67  
+1 n LEU 68  
+1 n GLU 69  
+1 n ASN 70  
+1 n PRO 71  
+1 n LYS 72  
+1 n LYS 73  
+1 n TYR 74  
+1 n ILE 75  
+1 n PRO 76  
+1 n GLY 77  
+1 n THR 78  
+1 n LYS 79  
+1 n MET 80  
+1 n ILE 81  
+1 n PHE 82  
+1 n ALA 83  
+1 n GLY 84  
+1 n ILE 85  
+1 n LYS 86  
+1 n LYS 87  
+1 n LYS 88  
+1 n GLY 89  
+1 n GLU 90  
+1 n ARG 91  
+1 n GLN 92  
+1 n ASP 93  
+1 n LEU 94  
+1 n VAL 95  
+1 n ALA 96  
+1 n TYR 97  
+1 n LEU 98  
+1 n LYS 99  
+1 n SER 100 
+1 n ALA 101 
+1 n THR 102 
+1 n SER 103 
+#
+loop_
+_ma_data.content_type
+_ma_data.id
+_ma_data.name
+"model coordinates" 1 Model             
+"input structure"   2 "Input structure" 
+#
+_ma_model_list.data_id          1
+_ma_model_list.model_group_id   1
+_ma_model_list.model_group_name "AlphaFold Monomer v2.0 model"
+_ma_model_list.model_id         1
+_ma_model_list.model_name       "Top ranked model"
+_ma_model_list.model_type       "Ab initio model"
+_ma_model_list.ordinal_id       1
+#
+loop_
+_ma_protocol_step.method_type
+_ma_protocol_step.ordinal_id
+_ma_protocol_step.protocol_id
+_ma_protocol_step.step_id
+"coevolution MSA" 1 1 1 
+"template search" 2 1 2 
+modeling          3 1 3 
+#
+loop_
+_ma_qa_metric.id
+_ma_qa_metric.mode
+_ma_qa_metric.name
+_ma_qa_metric.software_group_id
+_ma_qa_metric.type
+1 global pLDDT 1 pLDDT 
+2 local  pLDDT 1 pLDDT 
+#
+_ma_qa_metric_global.metric_id    1
+_ma_qa_metric_global.metric_value 98.20
+_ma_qa_metric_global.model_id     1
+_ma_qa_metric_global.ordinal_id   1
+#
+loop_
+_ma_qa_metric_local.label_asym_id
+_ma_qa_metric_local.label_comp_id
+_ma_qa_metric_local.label_seq_id
+_ma_qa_metric_local.metric_id
+_ma_qa_metric_local.metric_value
+_ma_qa_metric_local.model_id
+_ma_qa_metric_local.ordinal_id
+A GLY 1   2 89.31 1 1   
+A ASP 2   2 98.38 1 2   
+A VAL 3   2 98.44 1 3   
+A ALA 4   2 98.50 1 4   
+A LYS 5   2 98.69 1 5   
+A GLY 6   2 98.81 1 6   
+A LYS 7   2 98.75 1 7   
+A LYS 8   2 98.69 1 8   
+A THR 9   2 98.56 1 9   
+A PHE 10  2 98.88 1 10  
+A VAL 11  2 98.56 1 11  
+A GLN 12  2 98.31 1 12  
+A LYS 13  2 98.56 1 13  
+A CYS 14  2 98.69 1 14  
+A ALA 15  2 98.25 1 15  
+A GLN 16  2 98.00 1 16  
+A CYS 17  2 98.75 1 17  
+A HIS 18  2 98.88 1 18  
+A THR 19  2 98.75 1 19  
+A VAL 20  2 98.75 1 20  
+A GLU 21  2 97.81 1 21  
+A ASN 22  2 97.69 1 22  
+A GLY 23  2 96.56 1 23  
+A GLY 24  2 98.00 1 24  
+A LYS 25  2 98.06 1 25  
+A HIS 26  2 98.56 1 26  
+A LYS 27  2 98.25 1 27  
+A VAL 28  2 98.12 1 28  
+A GLY 29  2 98.56 1 29  
+A PRO 30  2 98.69 1 30  
+A ASN 31  2 98.75 1 31  
+A LEU 32  2 98.81 1 32  
+A TRP 33  2 98.56 1 33  
+A GLY 34  2 98.12 1 34  
+A LEU 35  2 98.56 1 35  
+A PHE 36  2 98.44 1 36  
+A GLY 37  2 98.19 1 37  
+A ARG 38  2 98.19 1 38  
+A LYS 39  2 98.62 1 39  
+A THR 40  2 98.69 1 40  
+A GLY 41  2 98.44 1 41  
+A GLN 42  2 98.38 1 42  
+A ALA 43  2 98.12 1 43  
+A GLU 44  2 96.94 1 44  
+A GLY 45  2 97.69 1 45  
+A TYR 46  2 98.56 1 46  
+A SER 47  2 98.31 1 47  
+A TYR 48  2 98.56 1 48  
+A THR 49  2 98.44 1 49  
+A ASP 50  2 98.44 1 50  
+A ALA 51  2 98.50 1 51  
+A ASN 52  2 98.56 1 52  
+A LYS 53  2 98.25 1 53  
+A SER 54  2 98.06 1 54  
+A LYS 55  2 98.38 1 55  
+A GLY 56  2 97.31 1 56  
+A ILE 57  2 98.50 1 57  
+A VAL 58  2 98.69 1 58  
+A TRP 59  2 98.69 1 59  
+A ASN 60  2 98.31 1 60  
+A ASN 61  2 98.00 1 61  
+A ASP 62  2 98.50 1 62  
+A THR 63  2 98.69 1 63  
+A LEU 64  2 98.81 1 64  
+A MET 65  2 98.69 1 65  
+A GLU 66  2 98.69 1 66  
+A TYR 67  2 98.81 1 67  
+A LEU 68  2 98.75 1 68  
+A GLU 69  2 98.81 1 69  
+A ASN 70  2 98.62 1 70  
+A PRO 71  2 98.62 1 71  
+A LYS 72  2 98.12 1 72  
+A LYS 73  2 98.38 1 73  
+A TYR 74  2 98.56 1 74  
+A ILE 75  2 98.62 1 75  
+A PRO 76  2 98.44 1 76  
+A GLY 77  2 97.75 1 77  
+A THR 78  2 98.19 1 78  
+A LYS 79  2 97.06 1 79  
+A MET 80  2 98.25 1 80  
+A ILE 81  2 97.50 1 81  
+A PHE 82  2 98.25 1 82  
+A ALA 83  2 97.75 1 83  
+A GLY 84  2 98.31 1 84  
+A ILE 85  2 98.69 1 85  
+A LYS 86  2 98.44 1 86  
+A LYS 87  2 98.50 1 87  
+A LYS 88  2 98.50 1 88  
+A GLY 89  2 98.62 1 89  
+A GLU 90  2 98.69 1 90  
+A ARG 91  2 98.81 1 91  
+A GLN 92  2 98.81 1 92  
+A ASP 93  2 98.81 1 93  
+A LEU 94  2 98.88 1 94  
+A VAL 95  2 98.75 1 95  
+A ALA 96  2 98.62 1 96  
+A TYR 97  2 98.81 1 97  
+A LEU 98  2 98.75 1 98  
+A LYS 99  2 98.25 1 99  
+A SER 100 2 97.94 1 100 
+A ALA 101 2 98.31 1 101 
+A THR 102 2 98.31 1 102 
+A SER 103 2 87.56 1 103 
+#
+_ma_software_group.group_id    1
+_ma_software_group.ordinal_id  1
+_ma_software_group.software_id 1
+#
+_ma_target_entity.data_id   1
+_ma_target_entity.entity_id 1
+_ma_target_entity.origin    "reference database"
+#
+_ma_target_entity_instance.asym_id   A
+_ma_target_entity_instance.details   .
+_ma_target_entity_instance.entity_id 1
+#
+_ma_target_ref_db_details.db_accession                 P81459
+_ma_target_ref_db_details.db_code                      CYC_THUAA
+_ma_target_ref_db_details.db_name                      UNP
+_ma_target_ref_db_details.gene_name                    cyc
+_ma_target_ref_db_details.ncbi_taxonomy_id             8235
+_ma_target_ref_db_details.organism_scientific          "Thunnus alalunga"
+_ma_target_ref_db_details.seq_db_align_begin           1
+_ma_target_ref_db_details.seq_db_align_end             103
+_ma_target_ref_db_details.seq_db_isoform               ?
+_ma_target_ref_db_details.seq_db_sequence_checksum     1CBC776EF34A8677
+_ma_target_ref_db_details.seq_db_sequence_version_date 1998-11-01
+_ma_target_ref_db_details.target_entity_id             1
+#
+loop_
+_ma_template_details.ordinal_id
+_ma_template_details.target_asym_id
+_ma_template_details.template_auth_asym_id
+_ma_template_details.template_data_id
+_ma_template_details.template_entity_type
+_ma_template_details.template_id
+_ma_template_details.template_model_num
+_ma_template_details.template_origin
+_ma_template_details.template_trans_matrix_id
+1 A Y 2 polymer 1 1 "reference database" 1 
+2 A B 2 polymer 2 1 "reference database" 1 
+3 A A 2 polymer 3 1 "reference database" 1 
+4 A A 2 polymer 4 1 "reference database" 1 
+#
+loop_
+_ma_template_ref_db_details.db_accession_code
+_ma_template_ref_db_details.db_name
+_ma_template_ref_db_details.template_id
+2YBB PDB 1 
+4P4Q PDB 2 
+4N0K PDB 3 
+6K9J PDB 4 
+#
+_ma_template_trans_matrix.id               1
+_ma_template_trans_matrix.rot_matrix[1][1] 1.0
+_ma_template_trans_matrix.rot_matrix[1][2] 0.0
+_ma_template_trans_matrix.rot_matrix[1][3] 0.0
+_ma_template_trans_matrix.rot_matrix[2][1] 0.0
+_ma_template_trans_matrix.rot_matrix[2][2] 1.0
+_ma_template_trans_matrix.rot_matrix[2][3] 0.0
+_ma_template_trans_matrix.rot_matrix[3][1] 0.0
+_ma_template_trans_matrix.rot_matrix[3][2] 0.0
+_ma_template_trans_matrix.rot_matrix[3][3] 1.0
+_ma_template_trans_matrix.tr_vector[1]     0.0
+_ma_template_trans_matrix.tr_vector[2]     0.0
+_ma_template_trans_matrix.tr_vector[3]     0.0
+#
+loop_
+_pdbx_audit_revision_details.data_content_type
+_pdbx_audit_revision_details.description
+_pdbx_audit_revision_details.ordinal
+_pdbx_audit_revision_details.provider
+_pdbx_audit_revision_details.revision_ordinal
+_pdbx_audit_revision_details.type
+"Structure model" "Format fixes, new metadata, initial SwissProt release" 2 repository 2 Remediation 
+"Structure model" "Format fixes, new metadata, initial UniProt release"   3 repository 3 Remediation 
+"Structure model" "Improved prediction accuracy, small format fixes"      4 repository 4 Remediation 
+"Structure model" "Update to UniProt 2024_06, small format fixes"         5 repository 5 Release     
+"Structure model" "Update to UniProt 2025_03"                             6 repository 6 Release     
+#
+loop_
+_pdbx_audit_revision_history.data_content_type
+_pdbx_audit_revision_history.major_revision
+_pdbx_audit_revision_history.minor_revision
+_pdbx_audit_revision_history.ordinal
+_pdbx_audit_revision_history.revision_date
+"Structure model" 2 0 2 2021-12-09 
+"Structure model" 3 0 3 2022-06-01 
+"Structure model" 4 0 4 2022-09-30 
+"Structure model" 5 0 5 2025-03-31 
+"Structure model" 6 0 6 2025-08-01 
+#
+loop_
+_pdbx_data_usage.details
+_pdbx_data_usage.id
+_pdbx_data_usage.name
+_pdbx_data_usage.type
+_pdbx_data_usage.url
+"Data in this file is available under a CC-BY-4.0 license." 1 CC-BY-4.0 license    https://creativecommons.org/licenses/by/4.0/ 
+;ALPHAFOLD DATA, COPYRIGHT (2021) DEEPMIND TECHNOLOGIES LIMITED. THE INFORMATION
+PROVIDED IS THEORETICAL MODELLING ONLY AND CAUTION SHOULD BE EXERCISED IN ITS
+USE. IT IS PROVIDED "AS-IS" WITHOUT ANY WARRANTY OF ANY KIND, WHETHER EXPRESSED
+OR IMPLIED. NO WARRANTY IS GIVEN THAT USE OF THE INFORMATION SHALL NOT INFRINGE
+THE RIGHTS OF ANY THIRD PARTY. DISCLAIMER: THE INFORMATION IS NOT INTENDED TO BE
+A SUBSTITUTE FOR PROFESSIONAL MEDICAL ADVICE, DIAGNOSIS, OR TREATMENT, AND DOES
+NOT CONSTITUTE MEDICAL OR OTHER PROFESSIONAL ADVICE. IT IS AVAILABLE FOR
+ACADEMIC AND COMMERCIAL PURPOSES, UNDER CC-BY 4.0 LICENCE.
+;
+2 ?         disclaimer ?                                            
+#
+_pdbx_database_status.entry_id                      AF-P81459-F1
+_pdbx_database_status.recvd_initial_deposition_date 2025-08-01
+_pdbx_database_status.status_code                   REL
+#
+loop_
+_pdbx_poly_seq_scheme.asym_id
+_pdbx_poly_seq_scheme.auth_seq_num
+_pdbx_poly_seq_scheme.entity_id
+_pdbx_poly_seq_scheme.hetero
+_pdbx_poly_seq_scheme.mon_id
+_pdbx_poly_seq_scheme.pdb_ins_code
+_pdbx_poly_seq_scheme.pdb_mon_id
+_pdbx_poly_seq_scheme.pdb_seq_num
+_pdbx_poly_seq_scheme.pdb_strand_id
+_pdbx_poly_seq_scheme.seq_id
+A 1   1 n GLY . GLY 1   A 1   
+A 2   1 n ASP . ASP 2   A 2   
+A 3   1 n VAL . VAL 3   A 3   
+A 4   1 n ALA . ALA 4   A 4   
+A 5   1 n LYS . LYS 5   A 5   
+A 6   1 n GLY . GLY 6   A 6   
+A 7   1 n LYS . LYS 7   A 7   
+A 8   1 n LYS . LYS 8   A 8   
+A 9   1 n THR . THR 9   A 9   
+A 10  1 n PHE . PHE 10  A 10  
+A 11  1 n VAL . VAL 11  A 11  
+A 12  1 n GLN . GLN 12  A 12  
+A 13  1 n LYS . LYS 13  A 13  
+A 14  1 n CYS . CYS 14  A 14  
+A 15  1 n ALA . ALA 15  A 15  
+A 16  1 n GLN . GLN 16  A 16  
+A 17  1 n CYS . CYS 17  A 17  
+A 18  1 n HIS . HIS 18  A 18  
+A 19  1 n THR . THR 19  A 19  
+A 20  1 n VAL . VAL 20  A 20  
+A 21  1 n GLU . GLU 21  A 21  
+A 22  1 n ASN . ASN 22  A 22  
+A 23  1 n GLY . GLY 23  A 23  
+A 24  1 n GLY . GLY 24  A 24  
+A 25  1 n LYS . LYS 25  A 25  
+A 26  1 n HIS . HIS 26  A 26  
+A 27  1 n LYS . LYS 27  A 27  
+A 28  1 n VAL . VAL 28  A 28  
+A 29  1 n GLY . GLY 29  A 29  
+A 30  1 n PRO . PRO 30  A 30  
+A 31  1 n ASN . ASN 31  A 31  
+A 32  1 n LEU . LEU 32  A 32  
+A 33  1 n TRP . TRP 33  A 33  
+A 34  1 n GLY . GLY 34  A 34  
+A 35  1 n LEU . LEU 35  A 35  
+A 36  1 n PHE . PHE 36  A 36  
+A 37  1 n GLY . GLY 37  A 37  
+A 38  1 n ARG . ARG 38  A 38  
+A 39  1 n LYS . LYS 39  A 39  
+A 40  1 n THR . THR 40  A 40  
+A 41  1 n GLY . GLY 41  A 41  
+A 42  1 n GLN . GLN 42  A 42  
+A 43  1 n ALA . ALA 43  A 43  
+A 44  1 n GLU . GLU 44  A 44  
+A 45  1 n GLY . GLY 45  A 45  
+A 46  1 n TYR . TYR 46  A 46  
+A 47  1 n SER . SER 47  A 47  
+A 48  1 n TYR . TYR 48  A 48  
+A 49  1 n THR . THR 49  A 49  
+A 50  1 n ASP . ASP 50  A 50  
+A 51  1 n ALA . ALA 51  A 51  
+A 52  1 n ASN . ASN 52  A 52  
+A 53  1 n LYS . LYS 53  A 53  
+A 54  1 n SER . SER 54  A 54  
+A 55  1 n LYS . LYS 55  A 55  
+A 56  1 n GLY . GLY 56  A 56  
+A 57  1 n ILE . ILE 57  A 57  
+A 58  1 n VAL . VAL 58  A 58  
+A 59  1 n TRP . TRP 59  A 59  
+A 60  1 n ASN . ASN 60  A 60  
+A 61  1 n ASN . ASN 61  A 61  
+A 62  1 n ASP . ASP 62  A 62  
+A 63  1 n THR . THR 63  A 63  
+A 64  1 n LEU . LEU 64  A 64  
+A 65  1 n MET . MET 65  A 65  
+A 66  1 n GLU . GLU 66  A 66  
+A 67  1 n TYR . TYR 67  A 67  
+A 68  1 n LEU . LEU 68  A 68  
+A 69  1 n GLU . GLU 69  A 69  
+A 70  1 n ASN . ASN 70  A 70  
+A 71  1 n PRO . PRO 71  A 71  
+A 72  1 n LYS . LYS 72  A 72  
+A 73  1 n LYS . LYS 73  A 73  
+A 74  1 n TYR . TYR 74  A 74  
+A 75  1 n ILE . ILE 75  A 75  
+A 76  1 n PRO . PRO 76  A 76  
+A 77  1 n GLY . GLY 77  A 77  
+A 78  1 n THR . THR 78  A 78  
+A 79  1 n LYS . LYS 79  A 79  
+A 80  1 n MET . MET 80  A 80  
+A 81  1 n ILE . ILE 81  A 81  
+A 82  1 n PHE . PHE 82  A 82  
+A 83  1 n ALA . ALA 83  A 83  
+A 84  1 n GLY . GLY 84  A 84  
+A 85  1 n ILE . ILE 85  A 85  
+A 86  1 n LYS . LYS 86  A 86  
+A 87  1 n LYS . LYS 87  A 87  
+A 88  1 n LYS . LYS 88  A 88  
+A 89  1 n GLY . GLY 89  A 89  
+A 90  1 n GLU . GLU 90  A 90  
+A 91  1 n ARG . ARG 91  A 91  
+A 92  1 n GLN . GLN 92  A 92  
+A 93  1 n ASP . ASP 93  A 93  
+A 94  1 n LEU . LEU 94  A 94  
+A 95  1 n VAL . VAL 95  A 95  
+A 96  1 n ALA . ALA 96  A 96  
+A 97  1 n TYR . TYR 97  A 97  
+A 98  1 n LEU . LEU 98  A 98  
+A 99  1 n LYS . LYS 99  A 99  
+A 100 1 n SER . SER 100 A 100 
+A 101 1 n ALA . ALA 101 A 101 
+A 102 1 n THR . THR 102 A 102 
+A 103 1 n SER . SER 103 A 103 
+#
+loop_
+_software.classification
+_software.date
+_software.description
+_software.name
+_software.pdbx_ordinal
+_software.type
+_software.version
+other ? "Structure prediction" AlphaFold 1 package v2.0 
+other ? "Secondary structure"  dssp      2 library 4    
+#
+_struct_asym.entity_id 1
+_struct_asym.id        A
+#
+loop_
+_struct_conf.beg_auth_asym_id
+_struct_conf.beg_auth_comp_id
+_struct_conf.beg_auth_seq_id
+_struct_conf.beg_label_asym_id
+_struct_conf.beg_label_comp_id
+_struct_conf.beg_label_seq_id
+_struct_conf.conf_type_id
+_struct_conf.end_auth_asym_id
+_struct_conf.end_auth_comp_id
+_struct_conf.end_auth_seq_id
+_struct_conf.end_label_asym_id
+_struct_conf.end_label_comp_id
+_struct_conf.end_label_seq_id
+_struct_conf.id
+_struct_conf.pdbx_beg_PDB_ins_code
+_struct_conf.pdbx_end_PDB_ins_code
+A VAL 3  A VAL 3  HELX_RH_AL_P A LYS 13  A LYS 13  HELX_RH_AL_P1 ? ? 
+A CYS 14 A CYS 14 TURN_TY1_P   A CYS 17  A CYS 17  TURN_TY1_P1   ? ? 
+A GLU 21 A GLU 21 BEND         A GLU 21  A GLU 21  BEND1         ? ? 
+A ASN 22 A ASN 22 TURN_TY1_P   A GLY 23  A GLY 23  TURN_TY1_P2   ? ? 
+A GLY 24 A GLY 24 HELX_LH_PP_P A HIS 26  A HIS 26  HELX_LH_PP_P1 ? ? 
+A VAL 28 A VAL 28 BEND         A GLY 29  A GLY 29  BEND2         ? ? 
+A TRP 33 A TRP 33 TURN_TY1_P   A GLY 34  A GLY 34  TURN_TY1_P3   ? ? 
+A PHE 36 A PHE 36 TURN_TY1_P   A GLY 37  A GLY 37  TURN_TY1_P4   ? ? 
+A ARG 38 A ARG 38 HELX_LH_PP_P A ARG 38  A ARG 38  HELX_LH_PP_P2 ? ? 
+A LYS 39 A LYS 39 STRN         A LYS 39  A LYS 39  STRN1         ? ? 
+A THR 40 A THR 40 TURN_TY1_P   A GLY 41  A GLY 41  TURN_TY1_P5   ? ? 
+A GLU 44 A GLU 44 TURN_TY1_P   A GLY 45  A GLY 45  TURN_TY1_P6   ? ? 
+A ASP 50 A ASP 50 HELX_RH_AL_P A SER 54  A SER 54  HELX_RH_AL_P2 ? ? 
+A LYS 55 A LYS 55 TURN_TY1_P   A LYS 55  A LYS 55  TURN_TY1_P7   ? ? 
+A ILE 57 A ILE 57 HELX_LH_PP_P A ILE 57  A ILE 57  HELX_LH_PP_P3 ? ? 
+A VAL 58 A VAL 58 STRN         A VAL 58  A VAL 58  STRN2         ? ? 
+A TRP 59 A TRP 59 HELX_LH_PP_P A TRP 59  A TRP 59  HELX_LH_PP_P4 ? ? 
+A ASN 61 A ASN 61 HELX_RH_AL_P A TYR 67  A TYR 67  HELX_RH_AL_P3 ? ? 
+A LEU 68 A LEU 68 TURN_TY1_P   A GLU 69  A GLU 69  TURN_TY1_P8   ? ? 
+A PRO 71 A PRO 71 HELX_RH_AL_P A TYR 74  A TYR 74  HELX_RH_AL_P4 ? ? 
+A ILE 75 A ILE 75 BEND         A ILE 75  A ILE 75  BEND3         ? ? 
+A PRO 76 A PRO 76 TURN_TY1_P   A GLY 77  A GLY 77  TURN_TY1_P9   ? ? 
+A LYS 88 A LYS 88 HELX_RH_AL_P A ALA 101 A ALA 101 HELX_RH_AL_P5 ? ? 
+#
+loop_
+_struct_conf_type.criteria
+_struct_conf_type.id
+DSSP HELX_RH_AL_P 
+DSSP TURN_TY1_P   
+DSSP BEND         
+DSSP HELX_LH_PP_P 
+DSSP STRN         
+#
+_struct_ref.db_code                  CYC_THUAA
+_struct_ref.db_name                  UNP
+_struct_ref.entity_id                1
+_struct_ref.id                       1
+_struct_ref.pdbx_align_begin         1
+_struct_ref.pdbx_align_end           103
+_struct_ref.pdbx_db_accession        P81459
+_struct_ref.pdbx_db_isoform          ?
+_struct_ref.pdbx_seq_one_letter_code 
+;GDVAKGKKTFVQKCAQCHTVENGGKHKVGPNLWGLFGRKTGQAEGYSYTDANKSKGIVWNNDTLMEYLENPKKYIPGTKM
+IFAGIKKKGERQDLVAYLKSATS
+;
+#
+_struct_ref_seq.align_id                    1
+_struct_ref_seq.db_align_beg                1
+_struct_ref_seq.db_align_end                103
+_struct_ref_seq.pdbx_PDB_id_code            AF-P81459-F1
+_struct_ref_seq.pdbx_auth_seq_align_beg     1
+_struct_ref_seq.pdbx_auth_seq_align_end     103
+_struct_ref_seq.pdbx_db_accession           P81459
+_struct_ref_seq.pdbx_db_align_beg_ins_code  ?
+_struct_ref_seq.pdbx_db_align_end_ins_code  ?
+_struct_ref_seq.pdbx_seq_align_beg_ins_code ?
+_struct_ref_seq.pdbx_seq_align_end_ins_code ?
+_struct_ref_seq.pdbx_strand_id              A
+_struct_ref_seq.ref_id                      1
+_struct_ref_seq.seq_align_beg               1
+_struct_ref_seq.seq_align_end               103
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_comp_id
+_atom_site.auth_asym_id
+_atom_site.auth_atom_id
+_atom_site.pdbx_PDB_model_num
+_atom_site.pdbx_sifts_xref_db_acc
+_atom_site.pdbx_sifts_xref_db_name
+_atom_site.pdbx_sifts_xref_db_num
+_atom_site.pdbx_sifts_xref_db_res
+ATOM 1   N N   . GLY A 1 1   ? -12.724 -1.928  5.653   1.00 89.31 ? 1   GLY A N   1 P81459 UNP 1   G 
+ATOM 2   C CA  . GLY A 1 1   ? -12.140 -0.910  6.537   1.00 89.31 ? 1   GLY A CA  1 P81459 UNP 1   G 
+ATOM 3   C C   . GLY A 1 1   ? -13.012 0.319   6.507   1.00 89.31 ? 1   GLY A C   1 P81459 UNP 1   G 
+ATOM 4   O O   . GLY A 1 1   ? -13.778 0.488   5.565   1.00 89.31 ? 1   GLY A O   1 P81459 UNP 1   G 
+ATOM 5   N N   . ASP A 1 2   ? -12.896 1.145   7.533   1.00 98.38 ? 2   ASP A N   1 P81459 UNP 2   D 
+ATOM 6   C CA  . ASP A 1 2   ? -13.535 2.451   7.651   1.00 98.38 ? 2   ASP A CA  1 P81459 UNP 2   D 
+ATOM 7   C C   . ASP A 1 2   ? -12.736 3.491   6.845   1.00 98.38 ? 2   ASP A C   1 P81459 UNP 2   D 
+ATOM 8   C CB  . ASP A 1 2   ? -13.613 2.768   9.151   1.00 98.38 ? 2   ASP A CB  1 P81459 UNP 2   D 
+ATOM 9   O O   . ASP A 1 2   ? -11.574 3.782   7.140   1.00 98.38 ? 2   ASP A O   1 P81459 UNP 2   D 
+ATOM 10  C CG  . ASP A 1 2   ? -14.219 4.125   9.513   1.00 98.38 ? 2   ASP A CG  1 P81459 UNP 2   D 
+ATOM 11  O OD1 . ASP A 1 2   ? -14.087 5.079   8.711   1.00 98.38 ? 2   ASP A OD1 1 P81459 UNP 2   D 
+ATOM 12  O OD2 . ASP A 1 2   ? -14.714 4.215   10.658  1.00 98.38 ? 2   ASP A OD2 1 P81459 UNP 2   D 
+ATOM 13  N N   . VAL A 1 3   ? -13.360 4.048   5.803   1.00 98.44 ? 3   VAL A N   1 P81459 UNP 3   V 
+ATOM 14  C CA  . VAL A 1 3   ? -12.727 5.010   4.884   1.00 98.44 ? 3   VAL A CA  1 P81459 UNP 3   V 
+ATOM 15  C C   . VAL A 1 3   ? -12.341 6.310   5.596   1.00 98.44 ? 3   VAL A C   1 P81459 UNP 3   V 
+ATOM 16  C CB  . VAL A 1 3   ? -13.669 5.297   3.694   1.00 98.44 ? 3   VAL A CB  1 P81459 UNP 3   V 
+ATOM 17  O O   . VAL A 1 3   ? -11.302 6.893   5.280   1.00 98.44 ? 3   VAL A O   1 P81459 UNP 3   V 
+ATOM 18  C CG1 . VAL A 1 3   ? -13.155 6.406   2.766   1.00 98.44 ? 3   VAL A CG1 1 P81459 UNP 3   V 
+ATOM 19  C CG2 . VAL A 1 3   ? -13.861 4.033   2.845   1.00 98.44 ? 3   VAL A CG2 1 P81459 UNP 3   V 
+ATOM 20  N N   . ALA A 1 4   ? -13.124 6.766   6.577   1.00 98.50 ? 4   ALA A N   1 P81459 UNP 4   A 
+ATOM 21  C CA  . ALA A 1 4   ? -12.838 8.002   7.300   1.00 98.50 ? 4   ALA A CA  1 P81459 UNP 4   A 
+ATOM 22  C C   . ALA A 1 4   ? -11.611 7.835   8.208   1.00 98.50 ? 4   ALA A C   1 P81459 UNP 4   A 
+ATOM 23  C CB  . ALA A 1 4   ? -14.087 8.422   8.082   1.00 98.50 ? 4   ALA A CB  1 P81459 UNP 4   A 
+ATOM 24  O O   . ALA A 1 4   ? -10.718 8.692   8.219   1.00 98.50 ? 4   ALA A O   1 P81459 UNP 4   A 
+ATOM 25  N N   . LYS A 1 5   ? -11.507 6.696   8.905   1.00 98.69 ? 5   LYS A N   1 P81459 UNP 5   K 
+ATOM 26  C CA  . LYS A 1 5   ? -10.296 6.339   9.666   1.00 98.69 ? 5   LYS A CA  1 P81459 UNP 5   K 
+ATOM 27  C C   . LYS A 1 5   ? -9.092  6.167   8.745   1.00 98.69 ? 5   LYS A C   1 P81459 UNP 5   K 
+ATOM 28  C CB  . LYS A 1 5   ? -10.527 5.066   10.486  1.00 98.69 ? 5   LYS A CB  1 P81459 UNP 5   K 
+ATOM 29  O O   . LYS A 1 5   ? -8.026  6.708   9.033   1.00 98.69 ? 5   LYS A O   1 P81459 UNP 5   K 
+ATOM 30  C CG  . LYS A 1 5   ? -11.525 5.310   11.621  1.00 98.69 ? 5   LYS A CG  1 P81459 UNP 5   K 
+ATOM 31  C CD  . LYS A 1 5   ? -11.745 4.021   12.416  1.00 98.69 ? 5   LYS A CD  1 P81459 UNP 5   K 
+ATOM 32  C CE  . LYS A 1 5   ? -12.915 4.223   13.377  1.00 98.69 ? 5   LYS A CE  1 P81459 UNP 5   K 
+ATOM 33  N NZ  . LYS A 1 5   ? -13.326 2.936   13.976  1.00 98.69 ? 5   LYS A NZ  1 P81459 UNP 5   K 
+ATOM 34  N N   . GLY A 1 6   ? -9.278  5.511   7.601   1.00 98.81 ? 6   GLY A N   1 P81459 UNP 6   G 
+ATOM 35  C CA  . GLY A 1 6   ? -8.238  5.342   6.591   1.00 98.81 ? 6   GLY A CA  1 P81459 UNP 6   G 
+ATOM 36  C C   . GLY A 1 6   ? -7.694  6.664   6.056   1.00 98.81 ? 6   GLY A C   1 P81459 UNP 6   G 
+ATOM 37  O O   . GLY A 1 6   ? -6.477  6.832   5.960   1.00 98.81 ? 6   GLY A O   1 P81459 UNP 6   G 
+ATOM 38  N N   . LYS A 1 7   ? -8.574  7.638   5.789   1.00 98.75 ? 7   LYS A N   1 P81459 UNP 7   K 
+ATOM 39  C CA  . LYS A 1 7   ? -8.188  8.995   5.379   1.00 98.75 ? 7   LYS A CA  1 P81459 UNP 7   K 
+ATOM 40  C C   . LYS A 1 7   ? -7.316  9.663   6.437   1.00 98.75 ? 7   LYS A C   1 P81459 UNP 7   K 
+ATOM 41  C CB  . LYS A 1 7   ? -9.448  9.828   5.089   1.00 98.75 ? 7   LYS A CB  1 P81459 UNP 7   K 
+ATOM 42  O O   . LYS A 1 7   ? -6.287  10.247  6.100   1.00 98.75 ? 7   LYS A O   1 P81459 UNP 7   K 
+ATOM 43  C CG  . LYS A 1 7   ? -9.103  11.243  4.590   1.00 98.75 ? 7   LYS A CG  1 P81459 UNP 7   K 
+ATOM 44  C CD  . LYS A 1 7   ? -10.368 12.021  4.207   1.00 98.75 ? 7   LYS A CD  1 P81459 UNP 7   K 
+ATOM 45  C CE  . LYS A 1 7   ? -10.006 13.441  3.749   1.00 98.75 ? 7   LYS A CE  1 P81459 UNP 7   K 
+ATOM 46  N NZ  . LYS A 1 7   ? -11.202 14.204  3.302   1.00 98.75 ? 7   LYS A NZ  1 P81459 UNP 7   K 
+ATOM 47  N N   . LYS A 1 8   ? -7.687  9.555   7.717   1.00 98.69 ? 8   LYS A N   1 P81459 UNP 8   K 
+ATOM 48  C CA  . LYS A 1 8   ? -6.879  10.089  8.823   1.00 98.69 ? 8   LYS A CA  1 P81459 UNP 8   K 
+ATOM 49  C C   . LYS A 1 8   ? -5.488  9.452   8.848   1.00 98.69 ? 8   LYS A C   1 P81459 UNP 8   K 
+ATOM 50  C CB  . LYS A 1 8   ? -7.636  9.914   10.147  1.00 98.69 ? 8   LYS A CB  1 P81459 UNP 8   K 
+ATOM 51  O O   . LYS A 1 8   ? -4.497  10.178  8.902   1.00 98.69 ? 8   LYS A O   1 P81459 UNP 8   K 
+ATOM 52  C CG  . LYS A 1 8   ? -6.867  10.522  11.329  1.00 98.69 ? 8   LYS A CG  1 P81459 UNP 8   K 
+ATOM 53  C CD  . LYS A 1 8   ? -7.696  10.426  12.614  1.00 98.69 ? 8   LYS A CD  1 P81459 UNP 8   K 
+ATOM 54  C CE  . LYS A 1 8   ? -6.908  11.019  13.787  1.00 98.69 ? 8   LYS A CE  1 P81459 UNP 8   K 
+ATOM 55  N NZ  . LYS A 1 8   ? -7.709  11.017  15.038  1.00 98.69 ? 8   LYS A NZ  1 P81459 UNP 8   K 
+ATOM 56  N N   . THR A 1 9   ? -5.406  8.126   8.731   1.00 98.56 ? 9   THR A N   1 P81459 UNP 9   T 
+ATOM 57  C CA  . THR A 1 9   ? -4.126  7.406   8.654   1.00 98.56 ? 9   THR A CA  1 P81459 UNP 9   T 
+ATOM 58  C C   . THR A 1 9   ? -3.286  7.871   7.464   1.00 98.56 ? 9   THR A C   1 P81459 UNP 9   T 
+ATOM 59  C CB  . THR A 1 9   ? -4.360  5.890   8.587   1.00 98.56 ? 9   THR A CB  1 P81459 UNP 9   T 
+ATOM 60  O O   . THR A 1 9   ? -2.094  8.132   7.625   1.00 98.56 ? 9   THR A O   1 P81459 UNP 9   T 
+ATOM 61  C CG2 . THR A 1 9   ? -3.068  5.079   8.573   1.00 98.56 ? 9   THR A CG2 1 P81459 UNP 9   T 
+ATOM 62  O OG1 . THR A 1 9   ? -5.043  5.494   9.749   1.00 98.56 ? 9   THR A OG1 1 P81459 UNP 9   T 
+ATOM 63  N N   . PHE A 1 10  ? -3.892  8.040   6.285   1.00 98.88 ? 10  PHE A N   1 P81459 UNP 10  F 
+ATOM 64  C CA  . PHE A 1 10  ? -3.189  8.510   5.094   1.00 98.88 ? 10  PHE A CA  1 P81459 UNP 10  F 
+ATOM 65  C C   . PHE A 1 10  ? -2.616  9.918   5.276   1.00 98.88 ? 10  PHE A C   1 P81459 UNP 10  F 
+ATOM 66  C CB  . PHE A 1 10  ? -4.126  8.480   3.885   1.00 98.88 ? 10  PHE A CB  1 P81459 UNP 10  F 
+ATOM 67  O O   . PHE A 1 10  ? -1.434  10.140  5.012   1.00 98.88 ? 10  PHE A O   1 P81459 UNP 10  F 
+ATOM 68  C CG  . PHE A 1 10  ? -3.432  8.938   2.618   1.00 98.88 ? 10  PHE A CG  1 P81459 UNP 10  F 
+ATOM 69  C CD1 . PHE A 1 10  ? -3.475  10.292  2.232   1.00 98.88 ? 10  PHE A CD1 1 P81459 UNP 10  F 
+ATOM 70  C CD2 . PHE A 1 10  ? -2.720  8.010   1.837   1.00 98.88 ? 10  PHE A CD2 1 P81459 UNP 10  F 
+ATOM 71  C CE1 . PHE A 1 10  ? -2.768  10.722  1.096   1.00 98.88 ? 10  PHE A CE1 1 P81459 UNP 10  F 
+ATOM 72  C CE2 . PHE A 1 10  ? -2.013  8.442   0.702   1.00 98.88 ? 10  PHE A CE2 1 P81459 UNP 10  F 
+ATOM 73  C CZ  . PHE A 1 10  ? -2.018  9.801   0.347   1.00 98.88 ? 10  PHE A CZ  1 P81459 UNP 10  F 
+ATOM 74  N N   . VAL A 1 11  ? -3.425  10.864  5.763   1.00 98.56 ? 11  VAL A N   1 P81459 UNP 11  V 
+ATOM 75  C CA  . VAL A 1 11  ? -2.983  12.248  5.997   1.00 98.56 ? 11  VAL A CA  1 P81459 UNP 11  V 
+ATOM 76  C C   . VAL A 1 11  ? -1.799  12.282  6.964   1.00 98.56 ? 11  VAL A C   1 P81459 UNP 11  V 
+ATOM 77  C CB  . VAL A 1 11  ? -4.152  13.118  6.497   1.00 98.56 ? 11  VAL A CB  1 P81459 UNP 11  V 
+ATOM 78  O O   . VAL A 1 11  ? -0.825  12.985  6.714   1.00 98.56 ? 11  VAL A O   1 P81459 UNP 11  V 
+ATOM 79  C CG1 . VAL A 1 11  ? -3.700  14.506  6.969   1.00 98.56 ? 11  VAL A CG1 1 P81459 UNP 11  V 
+ATOM 80  C CG2 . VAL A 1 11  ? -5.173  13.333  5.370   1.00 98.56 ? 11  VAL A CG2 1 P81459 UNP 11  V 
+ATOM 81  N N   . GLN A 1 12  ? -1.847  11.476  8.026   1.00 98.31 ? 12  GLN A N   1 P81459 UNP 12  Q 
+ATOM 82  C CA  . GLN A 1 12  ? -0.813  11.461  9.060   1.00 98.31 ? 12  GLN A CA  1 P81459 UNP 12  Q 
+ATOM 83  C C   . GLN A 1 12  ? 0.472   10.728  8.655   1.00 98.31 ? 12  GLN A C   1 P81459 UNP 12  Q 
+ATOM 84  C CB  . GLN A 1 12  ? -1.397  10.825  10.327  1.00 98.31 ? 12  GLN A CB  1 P81459 UNP 12  Q 
+ATOM 85  O O   . GLN A 1 12  ? 1.541   11.078  9.146   1.00 98.31 ? 12  GLN A O   1 P81459 UNP 12  Q 
+ATOM 86  C CG  . GLN A 1 12  ? -2.448  11.730  10.986  1.00 98.31 ? 12  GLN A CG  1 P81459 UNP 12  Q 
+ATOM 87  C CD  . GLN A 1 12  ? -3.031  11.121  12.256  1.00 98.31 ? 12  GLN A CD  1 P81459 UNP 12  Q 
+ATOM 88  N NE2 . GLN A 1 12  ? -3.516  11.936  13.168  1.00 98.31 ? 12  GLN A NE2 1 P81459 UNP 12  Q 
+ATOM 89  O OE1 . GLN A 1 12  ? -3.053  9.923   12.484  1.00 98.31 ? 12  GLN A OE1 1 P81459 UNP 12  Q 
+ATOM 90  N N   . LYS A 1 13  ? 0.390   9.685   7.818   1.00 98.56 ? 13  LYS A N   1 P81459 UNP 13  K 
+ATOM 91  C CA  . LYS A 1 13  ? 1.524   8.770   7.574   1.00 98.56 ? 13  LYS A CA  1 P81459 UNP 13  K 
+ATOM 92  C C   . LYS A 1 13  ? 2.015   8.727   6.130   1.00 98.56 ? 13  LYS A C   1 P81459 UNP 13  K 
+ATOM 93  C CB  . LYS A 1 13  ? 1.156   7.359   8.054   1.00 98.56 ? 13  LYS A CB  1 P81459 UNP 13  K 
+ATOM 94  O O   . LYS A 1 13  ? 3.117   8.240   5.889   1.00 98.56 ? 13  LYS A O   1 P81459 UNP 13  K 
+ATOM 95  C CG  . LYS A 1 13  ? 0.875   7.302   9.563   1.00 98.56 ? 13  LYS A CG  1 P81459 UNP 13  K 
+ATOM 96  C CD  . LYS A 1 13  ? 0.559   5.864   9.978   1.00 98.56 ? 13  LYS A CD  1 P81459 UNP 13  K 
+ATOM 97  C CE  . LYS A 1 13  ? 0.114   5.797   11.440  1.00 98.56 ? 13  LYS A CE  1 P81459 UNP 13  K 
+ATOM 98  N NZ  . LYS A 1 13  ? 1.235   5.636   12.391  1.00 98.56 ? 13  LYS A NZ  1 P81459 UNP 13  K 
+ATOM 99  N N   . CYS A 1 14  ? 1.219   9.195   5.171   1.00 98.69 ? 14  CYS A N   1 P81459 UNP 14  C 
+ATOM 100 C CA  . CYS A 1 14  ? 1.463   8.972   3.744   1.00 98.69 ? 14  CYS A CA  1 P81459 UNP 14  C 
+ATOM 101 C C   . CYS A 1 14  ? 1.470   10.271  2.924   1.00 98.69 ? 14  CYS A C   1 P81459 UNP 14  C 
+ATOM 102 C CB  . CYS A 1 14  ? 0.400   8.000   3.208   1.00 98.69 ? 14  CYS A CB  1 P81459 UNP 14  C 
+ATOM 103 O O   . CYS A 1 14  ? 2.296   10.406  2.021   1.00 98.69 ? 14  CYS A O   1 P81459 UNP 14  C 
+ATOM 104 S SG  . CYS A 1 14  ? 0.284   6.482   4.207   1.00 98.69 ? 14  CYS A SG  1 P81459 UNP 14  C 
+ATOM 105 N N   . ALA A 1 15  ? 0.608   11.242  3.247   1.00 98.25 ? 15  ALA A N   1 P81459 UNP 15  A 
+ATOM 106 C CA  . ALA A 1 15  ? 0.385   12.449  2.437   1.00 98.25 ? 15  ALA A CA  1 P81459 UNP 15  A 
+ATOM 107 C C   . ALA A 1 15  ? 1.622   13.356  2.287   1.00 98.25 ? 15  ALA A C   1 P81459 UNP 15  A 
+ATOM 108 C CB  . ALA A 1 15  ? -0.780  13.223  3.056   1.00 98.25 ? 15  ALA A CB  1 P81459 UNP 15  A 
+ATOM 109 O O   . ALA A 1 15  ? 1.741   14.135  1.337   1.00 98.25 ? 15  ALA A O   1 P81459 UNP 15  A 
+ATOM 110 N N   . GLN A 1 16  ? 2.597   13.248  3.191   1.00 98.00 ? 16  GLN A N   1 P81459 UNP 16  Q 
+ATOM 111 C CA  . GLN A 1 16  ? 3.886   13.930  3.044   1.00 98.00 ? 16  GLN A CA  1 P81459 UNP 16  Q 
+ATOM 112 C C   . GLN A 1 16  ? 4.654   13.454  1.796   1.00 98.00 ? 16  GLN A C   1 P81459 UNP 16  Q 
+ATOM 113 C CB  . GLN A 1 16  ? 4.687   13.762  4.342   1.00 98.00 ? 16  GLN A CB  1 P81459 UNP 16  Q 
+ATOM 114 O O   . GLN A 1 16  ? 5.271   14.265  1.108   1.00 98.00 ? 16  GLN A O   1 P81459 UNP 16  Q 
+ATOM 115 C CG  . GLN A 1 16  ? 5.211   12.332  4.558   1.00 98.00 ? 16  GLN A CG  1 P81459 UNP 16  Q 
+ATOM 116 C CD  . GLN A 1 16  ? 5.608   12.036  5.997   1.00 98.00 ? 16  GLN A CD  1 P81459 UNP 16  Q 
+ATOM 117 N NE2 . GLN A 1 16  ? 6.214   10.900  6.254   1.00 98.00 ? 16  GLN A NE2 1 P81459 UNP 16  Q 
+ATOM 118 O OE1 . GLN A 1 16  ? 5.361   12.790  6.916   1.00 98.00 ? 16  GLN A OE1 1 P81459 UNP 16  Q 
+ATOM 119 N N   . CYS A 1 17  ? 4.532   12.169  1.446   1.00 98.75 ? 17  CYS A N   1 P81459 UNP 17  C 
+ATOM 120 C CA  . CYS A 1 17  ? 5.235   11.539  0.330   1.00 98.75 ? 17  CYS A CA  1 P81459 UNP 17  C 
+ATOM 121 C C   . CYS A 1 17  ? 4.346   11.280  -0.889  1.00 98.75 ? 17  CYS A C   1 P81459 UNP 17  C 
+ATOM 122 C CB  . CYS A 1 17  ? 5.837   10.208  0.800   1.00 98.75 ? 17  CYS A CB  1 P81459 UNP 17  C 
+ATOM 123 O O   . CYS A 1 17  ? 4.887   11.096  -1.973  1.00 98.75 ? 17  CYS A O   1 P81459 UNP 17  C 
+ATOM 124 S SG  . CYS A 1 17  ? 7.120   10.484  2.053   1.00 98.75 ? 17  CYS A SG  1 P81459 UNP 17  C 
+ATOM 125 N N   . HIS A 1 18  ? 3.024   11.244  -0.730  1.00 98.88 ? 18  HIS A N   1 P81459 UNP 18  H 
+ATOM 126 C CA  . HIS A 1 18  ? 2.104   10.799  -1.774  1.00 98.88 ? 18  HIS A CA  1 P81459 UNP 18  H 
+ATOM 127 C C   . HIS A 1 18  ? 0.925   11.749  -1.966  1.00 98.88 ? 18  HIS A C   1 P81459 UNP 18  H 
+ATOM 128 C CB  . HIS A 1 18  ? 1.600   9.392   -1.438  1.00 98.88 ? 18  HIS A CB  1 P81459 UNP 18  H 
+ATOM 129 O O   . HIS A 1 18  ? 0.440   12.367  -1.020  1.00 98.88 ? 18  HIS A O   1 P81459 UNP 18  H 
+ATOM 130 C CG  . HIS A 1 18  ? 2.691   8.357   -1.463  1.00 98.88 ? 18  HIS A CG  1 P81459 UNP 18  H 
+ATOM 131 C CD2 . HIS A 1 18  ? 3.293   7.770   -0.385  1.00 98.88 ? 18  HIS A CD2 1 P81459 UNP 18  H 
+ATOM 132 N ND1 . HIS A 1 18  ? 3.252   7.809   -2.589  1.00 98.88 ? 18  HIS A ND1 1 P81459 UNP 18  H 
+ATOM 133 C CE1 . HIS A 1 18  ? 4.138   6.882   -2.197  1.00 98.88 ? 18  HIS A CE1 1 P81459 UNP 18  H 
+ATOM 134 N NE2 . HIS A 1 18  ? 4.223   6.841   -0.860  1.00 98.88 ? 18  HIS A NE2 1 P81459 UNP 18  H 
+ATOM 135 N N   . THR A 1 19  ? 0.452   11.795  -3.204  1.00 98.75 ? 19  THR A N   1 P81459 UNP 19  T 
+ATOM 136 C CA  . THR A 1 19  ? -0.852  12.316  -3.632  1.00 98.75 ? 19  THR A CA  1 P81459 UNP 19  T 
+ATOM 137 C C   . THR A 1 19  ? -1.711  11.144  -4.110  1.00 98.75 ? 19  THR A C   1 P81459 UNP 19  T 
+ATOM 138 C CB  . THR A 1 19  ? -0.678  13.343  -4.758  1.00 98.75 ? 19  THR A CB  1 P81459 UNP 19  T 
+ATOM 139 O O   . THR A 1 19  ? -1.172  10.069  -4.402  1.00 98.75 ? 19  THR A O   1 P81459 UNP 19  T 
+ATOM 140 C CG2 . THR A 1 19  ? 0.047   14.597  -4.273  1.00 98.75 ? 19  THR A CG2 1 P81459 UNP 19  T 
+ATOM 141 O OG1 . THR A 1 19  ? 0.097   12.772  -5.789  1.00 98.75 ? 19  THR A OG1 1 P81459 UNP 19  T 
+ATOM 142 N N   . VAL A 1 20  ? -3.031  11.318  -4.153  1.00 98.75 ? 20  VAL A N   1 P81459 UNP 20  V 
+ATOM 143 C CA  . VAL A 1 20  ? -3.972  10.246  -4.545  1.00 98.75 ? 20  VAL A CA  1 P81459 UNP 20  V 
+ATOM 144 C C   . VAL A 1 20  ? -4.848  10.637  -5.721  1.00 98.75 ? 20  VAL A C   1 P81459 UNP 20  V 
+ATOM 145 C CB  . VAL A 1 20  ? -4.852  9.770   -3.372  1.00 98.75 ? 20  VAL A CB  1 P81459 UNP 20  V 
+ATOM 146 O O   . VAL A 1 20  ? -5.284  9.755   -6.440  1.00 98.75 ? 20  VAL A O   1 P81459 UNP 20  V 
+ATOM 147 C CG1 . VAL A 1 20  ? -3.996  9.075   -2.311  1.00 98.75 ? 20  VAL A CG1 1 P81459 UNP 20  V 
+ATOM 148 C CG2 . VAL A 1 20  ? -5.643  10.904  -2.708  1.00 98.75 ? 20  VAL A CG2 1 P81459 UNP 20  V 
+ATOM 149 N N   . GLU A 1 21  ? -5.054  11.931  -5.937  1.00 97.81 ? 21  GLU A N   1 P81459 UNP 21  E 
+ATOM 150 C CA  . GLU A 1 21  ? -5.886  12.501  -6.985  1.00 97.81 ? 21  GLU A CA  1 P81459 UNP 21  E 
+ATOM 151 C C   . GLU A 1 21  ? -5.339  12.250  -8.400  1.00 97.81 ? 21  GLU A C   1 P81459 UNP 21  E 
+ATOM 152 C CB  . GLU A 1 21  ? -6.109  14.003  -6.700  1.00 97.81 ? 21  GLU A CB  1 P81459 UNP 21  E 
+ATOM 153 O O   . GLU A 1 21  ? -4.122  12.166  -8.610  1.00 97.81 ? 21  GLU A O   1 P81459 UNP 21  E 
+ATOM 154 C CG  . GLU A 1 21  ? -4.869  14.929  -6.724  1.00 97.81 ? 21  GLU A CG  1 P81459 UNP 21  E 
+ATOM 155 C CD  . GLU A 1 21  ? -3.935  14.897  -5.490  1.00 97.81 ? 21  GLU A CD  1 P81459 UNP 21  E 
+ATOM 156 O OE1 . GLU A 1 21  ? -2.938  15.656  -5.496  1.00 97.81 ? 21  GLU A OE1 1 P81459 UNP 21  E 
+ATOM 157 O OE2 . GLU A 1 21  ? -4.139  14.090  -4.545  1.00 97.81 ? 21  GLU A OE2 1 P81459 UNP 21  E 
+ATOM 158 N N   . ASN A 1 22  ? -6.252  12.167  -9.374  1.00 97.69 ? 22  ASN A N   1 P81459 UNP 22  N 
+ATOM 159 C CA  . ASN A 1 22  ? -5.916  12.071  -10.792 1.00 97.69 ? 22  ASN A CA  1 P81459 UNP 22  N 
+ATOM 160 C C   . ASN A 1 22  ? -5.107  13.295  -11.244 1.00 97.69 ? 22  ASN A C   1 P81459 UNP 22  N 
+ATOM 161 C CB  . ASN A 1 22  ? -7.202  11.930  -11.620 1.00 97.69 ? 22  ASN A CB  1 P81459 UNP 22  N 
+ATOM 162 O O   . ASN A 1 22  ? -5.473  14.430  -10.943 1.00 97.69 ? 22  ASN A O   1 P81459 UNP 22  N 
+ATOM 163 C CG  . ASN A 1 22  ? -6.920  11.521  -13.058 1.00 97.69 ? 22  ASN A CG  1 P81459 UNP 22  N 
+ATOM 164 N ND2 . ASN A 1 22  ? -7.940  11.393  -13.870 1.00 97.69 ? 22  ASN A ND2 1 P81459 UNP 22  N 
+ATOM 165 O OD1 . ASN A 1 22  ? -5.791  11.310  -13.474 1.00 97.69 ? 22  ASN A OD1 1 P81459 UNP 22  N 
+ATOM 166 N N   . GLY A 1 23  ? -3.996  13.064  -11.944 1.00 96.56 ? 23  GLY A N   1 P81459 UNP 23  G 
+ATOM 167 C CA  . GLY A 1 23  ? -3.059  14.122  -12.334 1.00 96.56 ? 23  GLY A CA  1 P81459 UNP 23  G 
+ATOM 168 C C   . GLY A 1 23  ? -2.291  14.746  -11.161 1.00 96.56 ? 23  GLY A C   1 P81459 UNP 23  G 
+ATOM 169 O O   . GLY A 1 23  ? -1.597  15.746  -11.339 1.00 96.56 ? 23  GLY A O   1 P81459 UNP 23  G 
+ATOM 170 N N   . GLY A 1 24  ? -2.395  14.176  -9.956  1.00 98.00 ? 24  GLY A N   1 P81459 UNP 24  G 
+ATOM 171 C CA  . GLY A 1 24  ? -1.674  14.653  -8.784  1.00 98.00 ? 24  GLY A CA  1 P81459 UNP 24  G 
+ATOM 172 C C   . GLY A 1 24  ? -0.159  14.558  -8.965  1.00 98.00 ? 24  GLY A C   1 P81459 UNP 24  G 
+ATOM 173 O O   . GLY A 1 24  ? 0.376   13.593  -9.514  1.00 98.00 ? 24  GLY A O   1 P81459 UNP 24  G 
+ATOM 174 N N   . LYS A 1 25  ? 0.567   15.551  -8.448  1.00 98.06 ? 25  LYS A N   1 P81459 UNP 25  K 
+ATOM 175 C CA  . LYS A 1 25  ? 2.033   15.596  -8.547  1.00 98.06 ? 25  LYS A CA  1 P81459 UNP 25  K 
+ATOM 176 C C   . LYS A 1 25  ? 2.699   14.438  -7.806  1.00 98.06 ? 25  LYS A C   1 P81459 UNP 25  K 
+ATOM 177 C CB  . LYS A 1 25  ? 2.572   16.952  -8.068  1.00 98.06 ? 25  LYS A CB  1 P81459 UNP 25  K 
+ATOM 178 O O   . LYS A 1 25  ? 2.266   14.048  -6.718  1.00 98.06 ? 25  LYS A O   1 P81459 UNP 25  K 
+ATOM 179 C CG  . LYS A 1 25  ? 2.335   17.214  -6.569  1.00 98.06 ? 25  LYS A CG  1 P81459 UNP 25  K 
+ATOM 180 C CD  . LYS A 1 25  ? 2.828   18.615  -6.204  1.00 98.06 ? 25  LYS A CD  1 P81459 UNP 25  K 
+ATOM 181 C CE  . LYS A 1 25  ? 2.521   18.934  -4.740  1.00 98.06 ? 25  LYS A CE  1 P81459 UNP 25  K 
+ATOM 182 N NZ  . LYS A 1 25  ? 2.861   20.347  -4.434  1.00 98.06 ? 25  LYS A NZ  1 P81459 UNP 25  K 
+ATOM 183 N N   . HIS A 1 26  ? 3.823   13.959  -8.328  1.00 98.56 ? 26  HIS A N   1 P81459 UNP 26  H 
+ATOM 184 C CA  . HIS A 1 26  ? 4.766   13.183  -7.526  1.00 98.56 ? 26  HIS A CA  1 P81459 UNP 26  H 
+ATOM 185 C C   . HIS A 1 26  ? 5.380   14.057  -6.425  1.00 98.56 ? 26  HIS A C   1 P81459 UNP 26  H 
+ATOM 186 C CB  . HIS A 1 26  ? 5.852   12.592  -8.423  1.00 98.56 ? 26  HIS A CB  1 P81459 UNP 26  H 
+ATOM 187 O O   . HIS A 1 26  ? 5.547   15.267  -6.592  1.00 98.56 ? 26  HIS A O   1 P81459 UNP 26  H 
+ATOM 188 C CG  . HIS A 1 26  ? 5.316   11.736  -9.539  1.00 98.56 ? 26  HIS A CG  1 P81459 UNP 26  H 
+ATOM 189 C CD2 . HIS A 1 26  ? 5.899   11.581  -10.763 1.00 98.56 ? 26  HIS A CD2 1 P81459 UNP 26  H 
+ATOM 190 N ND1 . HIS A 1 26  ? 4.122   11.042  -9.557  1.00 98.56 ? 26  HIS A ND1 1 P81459 UNP 26  H 
+ATOM 191 C CE1 . HIS A 1 26  ? 4.004   10.460  -10.764 1.00 98.56 ? 26  HIS A CE1 1 P81459 UNP 26  H 
+ATOM 192 N NE2 . HIS A 1 26  ? 5.066   10.766  -11.511 1.00 98.56 ? 26  HIS A NE2 1 P81459 UNP 26  H 
+ATOM 193 N N   . LYS A 1 27  ? 5.714   13.448  -5.286  1.00 98.25 ? 27  LYS A N   1 P81459 UNP 27  K 
+ATOM 194 C CA  . LYS A 1 27  ? 6.473   14.101  -4.208  1.00 98.25 ? 27  LYS A CA  1 P81459 UNP 27  K 
+ATOM 195 C C   . LYS A 1 27  ? 7.731   13.268  -3.961  1.00 98.25 ? 27  LYS A C   1 P81459 UNP 27  K 
+ATOM 196 C CB  . LYS A 1 27  ? 5.587   14.338  -2.962  1.00 98.25 ? 27  LYS A CB  1 P81459 UNP 27  K 
+ATOM 197 O O   . LYS A 1 27  ? 8.396   12.855  -4.905  1.00 98.25 ? 27  LYS A O   1 P81459 UNP 27  K 
+ATOM 198 C CG  . LYS A 1 27  ? 4.261   15.064  -3.240  1.00 98.25 ? 27  LYS A CG  1 P81459 UNP 27  K 
+ATOM 199 C CD  . LYS A 1 27  ? 3.377   15.190  -1.988  1.00 98.25 ? 27  LYS A CD  1 P81459 UNP 27  K 
+ATOM 200 C CE  . LYS A 1 27  ? 3.903   16.207  -0.970  1.00 98.25 ? 27  LYS A CE  1 P81459 UNP 27  K 
+ATOM 201 N NZ  . LYS A 1 27  ? 2.961   16.349  0.167   1.00 98.25 ? 27  LYS A NZ  1 P81459 UNP 27  K 
+ATOM 202 N N   . VAL A 1 28  ? 8.038   12.968  -2.699  1.00 98.12 ? 28  VAL A N   1 P81459 UNP 28  V 
+ATOM 203 C CA  . VAL A 1 28  ? 9.075   11.983  -2.358  1.00 98.12 ? 28  VAL A CA  1 P81459 UNP 28  V 
+ATOM 204 C C   . VAL A 1 28  ? 8.726   10.613  -2.949  1.00 98.12 ? 28  VAL A C   1 P81459 UNP 28  V 
+ATOM 205 C CB  . VAL A 1 28  ? 9.248   11.883  -0.832  1.00 98.12 ? 28  VAL A CB  1 P81459 UNP 28  V 
+ATOM 206 O O   . VAL A 1 28  ? 9.601   9.926   -3.468  1.00 98.12 ? 28  VAL A O   1 P81459 UNP 28  V 
+ATOM 207 C CG1 . VAL A 1 28  ? 10.341  10.881  -0.446  1.00 98.12 ? 28  VAL A CG1 1 P81459 UNP 28  V 
+ATOM 208 C CG2 . VAL A 1 28  ? 9.606   13.242  -0.217  1.00 98.12 ? 28  VAL A CG2 1 P81459 UNP 28  V 
+ATOM 209 N N   . GLY A 1 29  ? 7.449   10.225  -2.898  1.00 98.56 ? 29  GLY A N   1 P81459 UNP 29  G 
+ATOM 210 C CA  . GLY A 1 29  ? 6.895   9.031   -3.527  1.00 98.56 ? 29  GLY A CA  1 P81459 UNP 29  G 
+ATOM 211 C C   . GLY A 1 29  ? 6.082   9.345   -4.793  1.00 98.56 ? 29  GLY A C   1 P81459 UNP 29  G 
+ATOM 212 O O   . GLY A 1 29  ? 5.791   10.513  -5.076  1.00 98.56 ? 29  GLY A O   1 P81459 UNP 29  G 
+ATOM 213 N N   . PRO A 1 30  ? 5.697   8.308   -5.556  1.00 98.69 ? 30  PRO A N   1 P81459 UNP 30  P 
+ATOM 214 C CA  . PRO A 1 30  ? 4.824   8.455   -6.718  1.00 98.69 ? 30  PRO A CA  1 P81459 UNP 30  P 
+ATOM 215 C C   . PRO A 1 30  ? 3.433   8.956   -6.324  1.00 98.69 ? 30  PRO A C   1 P81459 UNP 30  P 
+ATOM 216 C CB  . PRO A 1 30  ? 4.734   7.055   -7.334  1.00 98.69 ? 30  PRO A CB  1 P81459 UNP 30  P 
+ATOM 217 O O   . PRO A 1 30  ? 2.971   8.749   -5.198  1.00 98.69 ? 30  PRO A O   1 P81459 UNP 30  P 
+ATOM 218 C CG  . PRO A 1 30  ? 4.912   6.149   -6.116  1.00 98.69 ? 30  PRO A CG  1 P81459 UNP 30  P 
+ATOM 219 C CD  . PRO A 1 30  ? 5.983   6.898   -5.334  1.00 98.69 ? 30  PRO A CD  1 P81459 UNP 30  P 
+ATOM 220 N N   . ASN A 1 31  ? 2.733   9.535   -7.295  1.00 98.75 ? 31  ASN A N   1 P81459 UNP 31  N 
+ATOM 221 C CA  . ASN A 1 31  ? 1.284   9.676   -7.214  1.00 98.75 ? 31  ASN A CA  1 P81459 UNP 31  N 
+ATOM 222 C C   . ASN A 1 31  ? 0.644   8.277   -7.226  1.00 98.75 ? 31  ASN A C   1 P81459 UNP 31  N 
+ATOM 223 C CB  . ASN A 1 31  ? 0.798   10.571  -8.360  1.00 98.75 ? 31  ASN A CB  1 P81459 UNP 31  N 
+ATOM 224 O O   . ASN A 1 31  ? 1.149   7.353   -7.871  1.00 98.75 ? 31  ASN A O   1 P81459 UNP 31  N 
+ATOM 225 C CG  . ASN A 1 31  ? -0.712  10.546  -8.497  1.00 98.75 ? 31  ASN A CG  1 P81459 UNP 31  N 
+ATOM 226 N ND2 . ASN A 1 31  ? -1.444  11.329  -7.745  1.00 98.75 ? 31  ASN A ND2 1 P81459 UNP 31  N 
+ATOM 227 O OD1 . ASN A 1 31  ? -1.240  9.724   -9.213  1.00 98.75 ? 31  ASN A OD1 1 P81459 UNP 31  N 
+ATOM 228 N N   . LEU A 1 32  ? -0.428  8.112   -6.454  1.00 98.81 ? 32  LEU A N   1 P81459 UNP 32  L 
+ATOM 229 C CA  . LEU A 1 32  ? -1.071  6.818   -6.256  1.00 98.81 ? 32  LEU A CA  1 P81459 UNP 32  L 
+ATOM 230 C C   . LEU A 1 32  ? -2.352  6.646   -7.072  1.00 98.81 ? 32  LEU A C   1 P81459 UNP 32  L 
+ATOM 231 C CB  . LEU A 1 32  ? -1.294  6.567   -4.755  1.00 98.81 ? 32  LEU A CB  1 P81459 UNP 32  L 
+ATOM 232 O O   . LEU A 1 32  ? -2.980  5.607   -6.936  1.00 98.81 ? 32  LEU A O   1 P81459 UNP 32  L 
+ATOM 233 C CG  . LEU A 1 32  ? -0.017  6.575   -3.899  1.00 98.81 ? 32  LEU A CG  1 P81459 UNP 32  L 
+ATOM 234 C CD1 . LEU A 1 32  ? -0.394  6.285   -2.445  1.00 98.81 ? 32  LEU A CD1 1 P81459 UNP 32  L 
+ATOM 235 C CD2 . LEU A 1 32  ? 1.010   5.529   -4.348  1.00 98.81 ? 32  LEU A CD2 1 P81459 UNP 32  L 
+ATOM 236 N N   . TRP A 1 33  ? -2.737  7.588   -7.931  1.00 98.56 ? 33  TRP A N   1 P81459 UNP 33  W 
+ATOM 237 C CA  . TRP A 1 33  ? -3.896  7.402   -8.802  1.00 98.56 ? 33  TRP A CA  1 P81459 UNP 33  W 
+ATOM 238 C C   . TRP A 1 33  ? -3.730  6.159   -9.688  1.00 98.56 ? 33  TRP A C   1 P81459 UNP 33  W 
+ATOM 239 C CB  . TRP A 1 33  ? -4.113  8.647   -9.655  1.00 98.56 ? 33  TRP A CB  1 P81459 UNP 33  W 
+ATOM 240 O O   . TRP A 1 33  ? -2.628  5.872   -10.182 1.00 98.56 ? 33  TRP A O   1 P81459 UNP 33  W 
+ATOM 241 C CG  . TRP A 1 33  ? -5.332  8.565   -10.503 1.00 98.56 ? 33  TRP A CG  1 P81459 UNP 33  W 
+ATOM 242 C CD1 . TRP A 1 33  ? -5.345  8.351   -11.837 1.00 98.56 ? 33  TRP A CD1 1 P81459 UNP 33  W 
+ATOM 243 C CD2 . TRP A 1 33  ? -6.726  8.685   -10.097 1.00 98.56 ? 33  TRP A CD2 1 P81459 UNP 33  W 
+ATOM 244 C CE2 . TRP A 1 33  ? -7.540  8.532   -11.256 1.00 98.56 ? 33  TRP A CE2 1 P81459 UNP 33  W 
+ATOM 245 C CE3 . TRP A 1 33  ? -7.386  8.919   -8.873  1.00 98.56 ? 33  TRP A CE3 1 P81459 UNP 33  W 
+ATOM 246 N NE1 . TRP A 1 33  ? -6.649  8.311   -12.281 1.00 98.56 ? 33  TRP A NE1 1 P81459 UNP 33  W 
+ATOM 247 C CH2 . TRP A 1 33  ? -9.551  8.919   -9.984  1.00 98.56 ? 33  TRP A CH2 1 P81459 UNP 33  W 
+ATOM 248 C CZ2 . TRP A 1 33  ? -8.932  8.644   -11.212 1.00 98.56 ? 33  TRP A CZ2 1 P81459 UNP 33  W 
+ATOM 249 C CZ3 . TRP A 1 33  ? -8.783  9.040   -8.815  1.00 98.56 ? 33  TRP A CZ3 1 P81459 UNP 33  W 
+ATOM 250 N N   . GLY A 1 34  ? -4.808  5.389   -9.852  1.00 98.12 ? 34  GLY A N   1 P81459 UNP 34  G 
+ATOM 251 C CA  . GLY A 1 34  ? -4.819  4.127   -10.591 1.00 98.12 ? 34  GLY A CA  1 P81459 UNP 34  G 
+ATOM 252 C C   . GLY A 1 34  ? -3.962  3.031   -9.951  1.00 98.12 ? 34  GLY A C   1 P81459 UNP 34  G 
+ATOM 253 O O   . GLY A 1 34  ? -3.359  2.229   -10.663 1.00 98.12 ? 34  GLY A O   1 P81459 UNP 34  G 
+ATOM 254 N N   . LEU A 1 35  ? -3.815  3.026   -8.619  1.00 98.56 ? 35  LEU A N   1 P81459 UNP 35  L 
+ATOM 255 C CA  . LEU A 1 35  ? -2.972  2.049   -7.923  1.00 98.56 ? 35  LEU A CA  1 P81459 UNP 35  L 
+ATOM 256 C C   . LEU A 1 35  ? -3.540  0.630   -8.012  1.00 98.56 ? 35  LEU A C   1 P81459 UNP 35  L 
+ATOM 257 C CB  . LEU A 1 35  ? -2.785  2.474   -6.454  1.00 98.56 ? 35  LEU A CB  1 P81459 UNP 35  L 
+ATOM 258 O O   . LEU A 1 35  ? -2.799  -0.302  -8.317  1.00 98.56 ? 35  LEU A O   1 P81459 UNP 35  L 
+ATOM 259 C CG  . LEU A 1 35  ? -1.900  1.552   -5.601  1.00 98.56 ? 35  LEU A CG  1 P81459 UNP 35  L 
+ATOM 260 C CD1 . LEU A 1 35  ? -0.451  1.575   -6.094  1.00 98.56 ? 35  LEU A CD1 1 P81459 UNP 35  L 
+ATOM 261 C CD2 . LEU A 1 35  ? -1.913  2.039   -4.150  1.00 98.56 ? 35  LEU A CD2 1 P81459 UNP 35  L 
+ATOM 262 N N   . PHE A 1 36  ? -4.830  0.457   -7.719  1.00 98.44 ? 36  PHE A N   1 P81459 UNP 36  F 
+ATOM 263 C CA  . PHE A 1 36  ? -5.460  -0.863  -7.675  1.00 98.44 ? 36  PHE A CA  1 P81459 UNP 36  F 
+ATOM 264 C C   . PHE A 1 36  ? -5.544  -1.469  -9.079  1.00 98.44 ? 36  PHE A C   1 P81459 UNP 36  F 
+ATOM 265 C CB  . PHE A 1 36  ? -6.838  -0.782  -7.000  1.00 98.44 ? 36  PHE A CB  1 P81459 UNP 36  F 
+ATOM 266 O O   . PHE A 1 36  ? -6.001  -0.828  -10.017 1.00 98.44 ? 36  PHE A O   1 P81459 UNP 36  F 
+ATOM 267 C CG  . PHE A 1 36  ? -6.765  -0.653  -5.490  1.00 98.44 ? 36  PHE A CG  1 P81459 UNP 36  F 
+ATOM 268 C CD1 . PHE A 1 36  ? -7.007  -1.770  -4.666  1.00 98.44 ? 36  PHE A CD1 1 P81459 UNP 36  F 
+ATOM 269 C CD2 . PHE A 1 36  ? -6.416  0.578   -4.906  1.00 98.44 ? 36  PHE A CD2 1 P81459 UNP 36  F 
+ATOM 270 C CE1 . PHE A 1 36  ? -6.915  -1.652  -3.267  1.00 98.44 ? 36  PHE A CE1 1 P81459 UNP 36  F 
+ATOM 271 C CE2 . PHE A 1 36  ? -6.285  0.683   -3.514  1.00 98.44 ? 36  PHE A CE2 1 P81459 UNP 36  F 
+ATOM 272 C CZ  . PHE A 1 36  ? -6.555  -0.422  -2.691  1.00 98.44 ? 36  PHE A CZ  1 P81459 UNP 36  F 
+ATOM 273 N N   . GLY A 1 37  ? -5.090  -2.715  -9.223  1.00 98.19 ? 37  GLY A N   1 P81459 UNP 37  G 
+ATOM 274 C CA  . GLY A 1 37  ? -5.003  -3.416  -10.508 1.00 98.19 ? 37  GLY A CA  1 P81459 UNP 37  G 
+ATOM 275 C C   . GLY A 1 37  ? -3.720  -3.135  -11.299 1.00 98.19 ? 37  GLY A C   1 P81459 UNP 37  G 
+ATOM 276 O O   . GLY A 1 37  ? -3.410  -3.874  -12.232 1.00 98.19 ? 37  GLY A O   1 P81459 UNP 37  G 
+ATOM 277 N N   . ARG A 1 38  ? -2.918  -2.138  -10.905 1.00 98.19 ? 38  ARG A N   1 P81459 UNP 38  R 
+ATOM 278 C CA  . ARG A 1 38  ? -1.638  -1.824  -11.553 1.00 98.19 ? 38  ARG A CA  1 P81459 UNP 38  R 
+ATOM 279 C C   . ARG A 1 38  ? -0.485  -2.622  -10.937 1.00 98.19 ? 38  ARG A C   1 P81459 UNP 38  R 
+ATOM 280 C CB  . ARG A 1 38  ? -1.430  -0.301  -11.526 1.00 98.19 ? 38  ARG A CB  1 P81459 UNP 38  R 
+ATOM 281 O O   . ARG A 1 38  ? -0.451  -2.868  -9.728  1.00 98.19 ? 38  ARG A O   1 P81459 UNP 38  R 
+ATOM 282 C CG  . ARG A 1 38  ? -0.247  0.149   -12.396 1.00 98.19 ? 38  ARG A CG  1 P81459 UNP 38  R 
+ATOM 283 C CD  . ARG A 1 38  ? -0.173  1.674   -12.553 1.00 98.19 ? 38  ARG A CD  1 P81459 UNP 38  R 
+ATOM 284 N NE  . ARG A 1 38  ? 0.128   2.363   -11.280 1.00 98.19 ? 38  ARG A NE  1 P81459 UNP 38  R 
+ATOM 285 N NH1 . ARG A 1 38  ? -0.903  4.358   -11.795 1.00 98.19 ? 38  ARG A NH1 1 P81459 UNP 38  R 
+ATOM 286 N NH2 . ARG A 1 38  ? -0.080  4.078   -9.773  1.00 98.19 ? 38  ARG A NH2 1 P81459 UNP 38  R 
+ATOM 287 C CZ  . ARG A 1 38  ? -0.277  3.583   -10.961 1.00 98.19 ? 38  ARG A CZ  1 P81459 UNP 38  R 
+ATOM 288 N N   . LYS A 1 39  ? 0.493   -3.011  -11.764 1.00 98.62 ? 39  LYS A N   1 P81459 UNP 39  K 
+ATOM 289 C CA  . LYS A 1 39  ? 1.740   -3.634  -11.290 1.00 98.62 ? 39  LYS A CA  1 P81459 UNP 39  K 
+ATOM 290 C C   . LYS A 1 39  ? 2.637   -2.643  -10.540 1.00 98.62 ? 39  LYS A C   1 P81459 UNP 39  K 
+ATOM 291 C CB  . LYS A 1 39  ? 2.498   -4.337  -12.431 1.00 98.62 ? 39  LYS A CB  1 P81459 UNP 39  K 
+ATOM 292 O O   . LYS A 1 39  ? 2.526   -1.424  -10.694 1.00 98.62 ? 39  LYS A O   1 P81459 UNP 39  K 
+ATOM 293 C CG  . LYS A 1 39  ? 1.843   -5.669  -12.830 1.00 98.62 ? 39  LYS A CG  1 P81459 UNP 39  K 
+ATOM 294 C CD  . LYS A 1 39  ? 2.701   -6.414  -13.862 1.00 98.62 ? 39  LYS A CD  1 P81459 UNP 39  K 
+ATOM 295 C CE  . LYS A 1 39  ? 2.060   -7.761  -14.220 1.00 98.62 ? 39  LYS A CE  1 P81459 UNP 39  K 
+ATOM 296 N NZ  . LYS A 1 39  ? 2.828   -8.474  -15.274 1.00 98.62 ? 39  LYS A NZ  1 P81459 UNP 39  K 
+ATOM 297 N N   . THR A 1 40  ? 3.547   -3.168  -9.725  1.00 98.69 ? 40  THR A N   1 P81459 UNP 40  T 
+ATOM 298 C CA  . THR A 1 40  ? 4.550   -2.366  -9.012  1.00 98.69 ? 40  THR A CA  1 P81459 UNP 40  T 
+ATOM 299 C C   . THR A 1 40  ? 5.435   -1.556  -9.958  1.00 98.69 ? 40  THR A C   1 P81459 UNP 40  T 
+ATOM 300 C CB  . THR A 1 40  ? 5.443   -3.234  -8.120  1.00 98.69 ? 40  THR A CB  1 P81459 UNP 40  T 
+ATOM 301 O O   . THR A 1 40  ? 5.805   -2.011  -11.038 1.00 98.69 ? 40  THR A O   1 P81459 UNP 40  T 
+ATOM 302 C CG2 . THR A 1 40  ? 4.653   -3.859  -6.988  1.00 98.69 ? 40  THR A CG2 1 P81459 UNP 40  T 
+ATOM 303 O OG1 . THR A 1 40  ? 6.035   -4.289  -8.839  1.00 98.69 ? 40  THR A OG1 1 P81459 UNP 40  T 
+ATOM 304 N N   . GLY A 1 41  ? 5.807   -0.346  -9.539  1.00 98.44 ? 41  GLY A N   1 P81459 UNP 41  G 
+ATOM 305 C CA  . GLY A 1 41  ? 6.756   0.486   -10.279 1.00 98.44 ? 41  GLY A CA  1 P81459 UNP 41  G 
+ATOM 306 C C   . GLY A 1 41  ? 6.252   1.078   -11.599 1.00 98.44 ? 41  GLY A C   1 P81459 UNP 41  G 
+ATOM 307 O O   . GLY A 1 41  ? 7.071   1.298   -12.482 1.00 98.44 ? 41  GLY A O   1 P81459 UNP 41  G 
+ATOM 308 N N   . GLN A 1 42  ? 4.939   1.298   -11.752 1.00 98.38 ? 42  GLN A N   1 P81459 UNP 42  Q 
+ATOM 309 C CA  . GLN A 1 42  ? 4.317   1.705   -13.027 1.00 98.38 ? 42  GLN A CA  1 P81459 UNP 42  Q 
+ATOM 310 C C   . GLN A 1 42  ? 3.585   3.061   -12.993 1.00 98.38 ? 42  GLN A C   1 P81459 UNP 42  Q 
+ATOM 311 C CB  . GLN A 1 42  ? 3.352   0.605   -13.506 1.00 98.38 ? 42  GLN A CB  1 P81459 UNP 42  Q 
+ATOM 312 O O   . GLN A 1 42  ? 2.826   3.353   -13.912 1.00 98.38 ? 42  GLN A O   1 P81459 UNP 42  Q 
+ATOM 313 C CG  . GLN A 1 42  ? 3.980   -0.765  -13.769 1.00 98.38 ? 42  GLN A CG  1 P81459 UNP 42  Q 
+ATOM 314 C CD  . GLN A 1 42  ? 5.036   -0.732  -14.864 1.00 98.38 ? 42  GLN A CD  1 P81459 UNP 42  Q 
+ATOM 315 N NE2 . GLN A 1 42  ? 6.252   -1.139  -14.584 1.00 98.38 ? 42  GLN A NE2 1 P81459 UNP 42  Q 
+ATOM 316 O OE1 . GLN A 1 42  ? 4.779   -0.355  -15.991 1.00 98.38 ? 42  GLN A OE1 1 P81459 UNP 42  Q 
+ATOM 317 N N   . ALA A 1 43  ? 3.731   3.887   -11.948 1.00 98.12 ? 43  ALA A N   1 P81459 UNP 43  A 
+ATOM 318 C CA  . ALA A 1 43  ? 3.227   5.260   -12.055 1.00 98.12 ? 43  ALA A CA  1 P81459 UNP 43  A 
+ATOM 319 C C   . ALA A 1 43  ? 4.075   6.020   -13.084 1.00 98.12 ? 43  ALA A C   1 P81459 UNP 43  A 
+ATOM 320 C CB  . ALA A 1 43  ? 3.207   5.969   -10.699 1.00 98.12 ? 43  ALA A CB  1 P81459 UNP 43  A 
+ATOM 321 O O   . ALA A 1 43  ? 5.293   6.128   -12.923 1.00 98.12 ? 43  ALA A O   1 P81459 UNP 43  A 
+ATOM 322 N N   . GLU A 1 44  ? 3.426   6.509   -14.135 1.00 96.94 ? 44  GLU A N   1 P81459 UNP 44  E 
+ATOM 323 C CA  . GLU A 1 44  ? 4.073   7.254   -15.210 1.00 96.94 ? 44  GLU A CA  1 P81459 UNP 44  E 
+ATOM 324 C C   . GLU A 1 44  ? 4.783   8.495   -14.662 1.00 96.94 ? 44  GLU A C   1 P81459 UNP 44  E 
+ATOM 325 C CB  . GLU A 1 44  ? 3.012   7.622   -16.248 1.00 96.94 ? 44  GLU A CB  1 P81459 UNP 44  E 
+ATOM 326 O O   . GLU A 1 44  ? 4.275   9.144   -13.754 1.00 96.94 ? 44  GLU A O   1 P81459 UNP 44  E 
+ATOM 327 C CG  . GLU A 1 44  ? 3.628   8.256   -17.500 1.00 96.94 ? 44  GLU A CG  1 P81459 UNP 44  E 
+ATOM 328 C CD  . GLU A 1 44  ? 2.591   8.514   -18.601 1.00 96.94 ? 44  GLU A CD  1 P81459 UNP 44  E 
+ATOM 329 O OE1 . GLU A 1 44  ? 3.041   8.869   -19.710 1.00 96.94 ? 44  GLU A OE1 1 P81459 UNP 44  E 
+ATOM 330 O OE2 . GLU A 1 44  ? 1.381   8.348   -18.326 1.00 96.94 ? 44  GLU A OE2 1 P81459 UNP 44  E 
+ATOM 331 N N   . GLY A 1 45  ? 5.974   8.796   -15.185 1.00 97.69 ? 45  GLY A N   1 P81459 UNP 45  G 
+ATOM 332 C CA  . GLY A 1 45  ? 6.772   9.956   -14.776 1.00 97.69 ? 45  GLY A CA  1 P81459 UNP 45  G 
+ATOM 333 C C   . GLY A 1 45  ? 7.569   9.790   -13.474 1.00 97.69 ? 45  GLY A C   1 P81459 UNP 45  G 
+ATOM 334 O O   . GLY A 1 45  ? 8.437   10.617  -13.189 1.00 97.69 ? 45  GLY A O   1 P81459 UNP 45  G 
+ATOM 335 N N   . TYR A 1 46  ? 7.355   8.723   -12.691 1.00 98.56 ? 46  TYR A N   1 P81459 UNP 46  Y 
+ATOM 336 C CA  . TYR A 1 46  ? 8.091   8.503   -11.443 1.00 98.56 ? 46  TYR A CA  1 P81459 UNP 46  Y 
+ATOM 337 C C   . TYR A 1 46  ? 9.261   7.523   -11.601 1.00 98.56 ? 46  TYR A C   1 P81459 UNP 46  Y 
+ATOM 338 C CB  . TYR A 1 46  ? 7.148   8.070   -10.317 1.00 98.56 ? 46  TYR A CB  1 P81459 UNP 46  Y 
+ATOM 339 O O   . TYR A 1 46  ? 9.119   6.412   -12.109 1.00 98.56 ? 46  TYR A O   1 P81459 UNP 46  Y 
+ATOM 340 C CG  . TYR A 1 46  ? 7.825   8.080   -8.959  1.00 98.56 ? 46  TYR A CG  1 P81459 UNP 46  Y 
+ATOM 341 C CD1 . TYR A 1 46  ? 8.393   6.898   -8.457  1.00 98.56 ? 46  TYR A CD1 1 P81459 UNP 46  Y 
+ATOM 342 C CD2 . TYR A 1 46  ? 7.932   9.273   -8.221  1.00 98.56 ? 46  TYR A CD2 1 P81459 UNP 46  Y 
+ATOM 343 C CE1 . TYR A 1 46  ? 9.051   6.899   -7.217  1.00 98.56 ? 46  TYR A CE1 1 P81459 UNP 46  Y 
+ATOM 344 C CE2 . TYR A 1 46  ? 8.582   9.284   -6.969  1.00 98.56 ? 46  TYR A CE2 1 P81459 UNP 46  Y 
+ATOM 345 O OH  . TYR A 1 46  ? 9.788   8.039   -5.276  1.00 98.56 ? 46  TYR A OH  1 P81459 UNP 46  Y 
+ATOM 346 C CZ  . TYR A 1 46  ? 9.143   8.088   -6.469  1.00 98.56 ? 46  TYR A CZ  1 P81459 UNP 46  Y 
+ATOM 347 N N   . SER A 1 47  ? 10.428  7.890   -11.063 1.00 98.31 ? 47  SER A N   1 P81459 UNP 47  S 
+ATOM 348 C CA  . SER A 1 47  ? 11.608  7.018   -11.039 1.00 98.31 ? 47  SER A CA  1 P81459 UNP 47  S 
+ATOM 349 C C   . SER A 1 47  ? 11.602  6.084   -9.822  1.00 98.31 ? 47  SER A C   1 P81459 UNP 47  S 
+ATOM 350 C CB  . SER A 1 47  ? 12.885  7.854   -11.120 1.00 98.31 ? 47  SER A CB  1 P81459 UNP 47  S 
+ATOM 351 O O   . SER A 1 47  ? 11.816  6.504   -8.678  1.00 98.31 ? 47  SER A O   1 P81459 UNP 47  S 
+ATOM 352 O OG  . SER A 1 47  ? 14.005  6.995   -11.142 1.00 98.31 ? 47  SER A OG  1 P81459 UNP 47  S 
+ATOM 353 N N   . TYR A 1 48  ? 11.358  4.796   -10.062 1.00 98.56 ? 48  TYR A N   1 P81459 UNP 48  Y 
+ATOM 354 C CA  . TYR A 1 48  ? 11.342  3.737   -9.049  1.00 98.56 ? 48  TYR A CA  1 P81459 UNP 48  Y 
+ATOM 355 C C   . TYR A 1 48  ? 12.707  3.065   -8.861  1.00 98.56 ? 48  TYR A C   1 P81459 UNP 48  Y 
+ATOM 356 C CB  . TYR A 1 48  ? 10.294  2.692   -9.433  1.00 98.56 ? 48  TYR A CB  1 P81459 UNP 48  Y 
+ATOM 357 O O   . TYR A 1 48  ? 13.535  3.050   -9.767  1.00 98.56 ? 48  TYR A O   1 P81459 UNP 48  Y 
+ATOM 358 C CG  . TYR A 1 48  ? 8.872   3.163   -9.244  1.00 98.56 ? 48  TYR A CG  1 P81459 UNP 48  Y 
+ATOM 359 C CD1 . TYR A 1 48  ? 8.238   2.992   -7.997  1.00 98.56 ? 48  TYR A CD1 1 P81459 UNP 48  Y 
+ATOM 360 C CD2 . TYR A 1 48  ? 8.175   3.740   -10.321 1.00 98.56 ? 48  TYR A CD2 1 P81459 UNP 48  Y 
+ATOM 361 C CE1 . TYR A 1 48  ? 6.890   3.362   -7.841  1.00 98.56 ? 48  TYR A CE1 1 P81459 UNP 48  Y 
+ATOM 362 C CE2 . TYR A 1 48  ? 6.834   4.127   -10.163 1.00 98.56 ? 48  TYR A CE2 1 P81459 UNP 48  Y 
+ATOM 363 O OH  . TYR A 1 48  ? 4.864   4.191   -8.808  1.00 98.56 ? 48  TYR A OH  1 P81459 UNP 48  Y 
+ATOM 364 C CZ  . TYR A 1 48  ? 6.185   3.918   -8.931  1.00 98.56 ? 48  TYR A CZ  1 P81459 UNP 48  Y 
+ATOM 365 N N   . THR A 1 49  ? 12.913  2.435   -7.698  1.00 98.44 ? 49  THR A N   1 P81459 UNP 49  T 
+ATOM 366 C CA  . THR A 1 49  ? 14.025  1.486   -7.534  1.00 98.44 ? 49  THR A CA  1 P81459 UNP 49  T 
+ATOM 367 C C   . THR A 1 49  ? 13.785  0.237   -8.377  1.00 98.44 ? 49  THR A C   1 P81459 UNP 49  T 
+ATOM 368 C CB  . THR A 1 49  ? 14.262  1.068   -6.071  1.00 98.44 ? 49  THR A CB  1 P81459 UNP 49  T 
+ATOM 369 O O   . THR A 1 49  ? 12.634  -0.160  -8.592  1.00 98.44 ? 49  THR A O   1 P81459 UNP 49  T 
+ATOM 370 C CG2 . THR A 1 49  ? 14.590  2.262   -5.184  1.00 98.44 ? 49  THR A CG2 1 P81459 UNP 49  T 
+ATOM 371 O OG1 . THR A 1 49  ? 13.148  0.433   -5.479  1.00 98.44 ? 49  THR A OG1 1 P81459 UNP 49  T 
+ATOM 372 N N   . ASP A 1 50  ? 14.865  -0.424  -8.796  1.00 98.44 ? 50  ASP A N   1 P81459 UNP 50  D 
+ATOM 373 C CA  . ASP A 1 50  ? 14.773  -1.695  -9.523  1.00 98.44 ? 50  ASP A CA  1 P81459 UNP 50  D 
+ATOM 374 C C   . ASP A 1 50  ? 14.038  -2.756  -8.707  1.00 98.44 ? 50  ASP A C   1 P81459 UNP 50  D 
+ATOM 375 C CB  . ASP A 1 50  ? 16.168  -2.173  -9.936  1.00 98.44 ? 50  ASP A CB  1 P81459 UNP 50  D 
+ATOM 376 O O   . ASP A 1 50  ? 13.165  -3.433  -9.233  1.00 98.44 ? 50  ASP A O   1 P81459 UNP 50  D 
+ATOM 377 C CG  . ASP A 1 50  ? 16.816  -1.213  -10.938 1.00 98.44 ? 50  ASP A CG  1 P81459 UNP 50  D 
+ATOM 378 O OD1 . ASP A 1 50  ? 16.060  -0.595  -11.733 1.00 98.44 ? 50  ASP A OD1 1 P81459 UNP 50  D 
+ATOM 379 O OD2 . ASP A 1 50  ? 18.042  -1.043  -10.840 1.00 98.44 ? 50  ASP A OD2 1 P81459 UNP 50  D 
+ATOM 380 N N   . ALA A 1 51  ? 14.264  -2.798  -7.392  1.00 98.50 ? 51  ALA A N   1 P81459 UNP 51  A 
+ATOM 381 C CA  . ALA A 1 51  ? 13.520  -3.663  -6.483  1.00 98.50 ? 51  ALA A CA  1 P81459 UNP 51  A 
+ATOM 382 C C   . ALA A 1 51  ? 11.993  -3.494  -6.585  1.00 98.50 ? 51  ALA A C   1 P81459 UNP 51  A 
+ATOM 383 C CB  . ALA A 1 51  ? 13.984  -3.349  -5.062  1.00 98.50 ? 51  ALA A CB  1 P81459 UNP 51  A 
+ATOM 384 O O   . ALA A 1 51  ? 11.254  -4.477  -6.581  1.00 98.50 ? 51  ALA A O   1 P81459 UNP 51  A 
+ATOM 385 N N   . ASN A 1 52  ? 11.499  -2.253  -6.681  1.00 98.56 ? 52  ASN A N   1 P81459 UNP 52  N 
+ATOM 386 C CA  . ASN A 1 52  ? 10.062  -2.008  -6.784  1.00 98.56 ? 52  ASN A CA  1 P81459 UNP 52  N 
+ATOM 387 C C   . ASN A 1 52  ? 9.531   -2.400  -8.169  1.00 98.56 ? 52  ASN A C   1 P81459 UNP 52  N 
+ATOM 388 C CB  . ASN A 1 52  ? 9.765   -0.546  -6.421  1.00 98.56 ? 52  ASN A CB  1 P81459 UNP 52  N 
+ATOM 389 O O   . ASN A 1 52  ? 8.516   -3.086  -8.249  1.00 98.56 ? 52  ASN A O   1 P81459 UNP 52  N 
+ATOM 390 C CG  . ASN A 1 52  ? 8.297   -0.325  -6.088  1.00 98.56 ? 52  ASN A CG  1 P81459 UNP 52  N 
+ATOM 391 N ND2 . ASN A 1 52  ? 7.998   0.056   -4.868  1.00 98.56 ? 52  ASN A ND2 1 P81459 UNP 52  N 
+ATOM 392 O OD1 . ASN A 1 52  ? 7.398   -0.468  -6.897  1.00 98.56 ? 52  ASN A OD1 1 P81459 UNP 52  N 
+ATOM 393 N N   . LYS A 1 53  ? 10.238  -2.041  -9.249  1.00 98.25 ? 53  LYS A N   1 P81459 UNP 53  K 
+ATOM 394 C CA  . LYS A 1 53  ? 9.860   -2.443  -10.616 1.00 98.25 ? 53  LYS A CA  1 P81459 UNP 53  K 
+ATOM 395 C C   . LYS A 1 53  ? 9.807   -3.971  -10.751 1.00 98.25 ? 53  LYS A C   1 P81459 UNP 53  K 
+ATOM 396 C CB  . LYS A 1 53  ? 10.836  -1.836  -11.639 1.00 98.25 ? 53  LYS A CB  1 P81459 UNP 53  K 
+ATOM 397 O O   . LYS A 1 53  ? 8.815   -4.509  -11.231 1.00 98.25 ? 53  LYS A O   1 P81459 UNP 53  K 
+ATOM 398 C CG  . LYS A 1 53  ? 10.728  -0.302  -11.738 1.00 98.25 ? 53  LYS A CG  1 P81459 UNP 53  K 
+ATOM 399 C CD  . LYS A 1 53  ? 11.696  0.311   -12.769 1.00 98.25 ? 53  LYS A CD  1 P81459 UNP 53  K 
+ATOM 400 C CE  . LYS A 1 53  ? 13.148  0.126   -12.307 1.00 98.25 ? 53  LYS A CE  1 P81459 UNP 53  K 
+ATOM 401 N NZ  . LYS A 1 53  ? 14.175  0.646   -13.243 1.00 98.25 ? 53  LYS A NZ  1 P81459 UNP 53  K 
+ATOM 402 N N   . SER A 1 54  ? 10.821  -4.667  -10.240 1.00 98.06 ? 54  SER A N   1 P81459 UNP 54  S 
+ATOM 403 C CA  . SER A 1 54  ? 10.976  -6.118  -10.381 1.00 98.06 ? 54  SER A CA  1 P81459 UNP 54  S 
+ATOM 404 C C   . SER A 1 54  ? 10.110  -6.950  -9.435  1.00 98.06 ? 54  SER A C   1 P81459 UNP 54  S 
+ATOM 405 C CB  . SER A 1 54  ? 12.446  -6.507  -10.207 1.00 98.06 ? 54  SER A CB  1 P81459 UNP 54  S 
+ATOM 406 O O   . SER A 1 54  ? 9.987   -8.152  -9.651  1.00 98.06 ? 54  SER A O   1 P81459 UNP 54  S 
+ATOM 407 O OG  . SER A 1 54  ? 13.230  -5.823  -11.164 1.00 98.06 ? 54  SER A OG  1 P81459 UNP 54  S 
+ATOM 408 N N   . LYS A 1 55  ? 9.477   -6.361  -8.404  1.00 98.38 ? 55  LYS A N   1 P81459 UNP 55  K 
+ATOM 409 C CA  . LYS A 1 55  ? 8.596   -7.116  -7.489  1.00 98.38 ? 55  LYS A CA  1 P81459 UNP 55  K 
+ATOM 410 C C   . LYS A 1 55  ? 7.457   -7.822  -8.237  1.00 98.38 ? 55  LYS A C   1 P81459 UNP 55  K 
+ATOM 411 C CB  . LYS A 1 55  ? 8.069   -6.194  -6.373  1.00 98.38 ? 55  LYS A CB  1 P81459 UNP 55  K 
+ATOM 412 O O   . LYS A 1 55  ? 7.028   -8.888  -7.806  1.00 98.38 ? 55  LYS A O   1 P81459 UNP 55  K 
+ATOM 413 C CG  . LYS A 1 55  ? 7.135   -6.891  -5.364  1.00 98.38 ? 55  LYS A CG  1 P81459 UNP 55  K 
+ATOM 414 C CD  . LYS A 1 55  ? 7.818   -8.006  -4.552  1.00 98.38 ? 55  LYS A CD  1 P81459 UNP 55  K 
+ATOM 415 C CE  . LYS A 1 55  ? 6.806   -8.664  -3.607  1.00 98.38 ? 55  LYS A CE  1 P81459 UNP 55  K 
+ATOM 416 N NZ  . LYS A 1 55  ? 7.461   -9.585  -2.648  1.00 98.38 ? 55  LYS A NZ  1 P81459 UNP 55  K 
+ATOM 417 N N   . GLY A 1 56  ? 6.971   -7.235  -9.332  1.00 97.31 ? 56  GLY A N   1 P81459 UNP 56  G 
+ATOM 418 C CA  . GLY A 1 56  ? 6.099   -7.895  -10.308 1.00 97.31 ? 56  GLY A CA  1 P81459 UNP 56  G 
+ATOM 419 C C   . GLY A 1 56  ? 4.676   -8.209  -9.838  1.00 97.31 ? 56  GLY A C   1 P81459 UNP 56  G 
+ATOM 420 O O   . GLY A 1 56  ? 3.908   -8.788  -10.607 1.00 97.31 ? 56  GLY A O   1 P81459 UNP 56  G 
+ATOM 421 N N   . ILE A 1 57  ? 4.298   -7.824  -8.615  1.00 98.50 ? 57  ILE A N   1 P81459 UNP 57  I 
+ATOM 422 C CA  . ILE A 1 57  ? 2.946   -8.047  -8.091  1.00 98.50 ? 57  ILE A CA  1 P81459 UNP 57  I 
+ATOM 423 C C   . ILE A 1 57  ? 1.964   -7.016  -8.645  1.00 98.50 ? 57  ILE A C   1 P81459 UNP 57  I 
+ATOM 424 C CB  . ILE A 1 57  ? 2.905   -8.155  -6.546  1.00 98.50 ? 57  ILE A CB  1 P81459 UNP 57  I 
+ATOM 425 O O   . ILE A 1 57  ? 2.353   -5.921  -9.057  1.00 98.50 ? 57  ILE A O   1 P81459 UNP 57  I 
+ATOM 426 C CG1 . ILE A 1 57  ? 3.300   -6.881  -5.774  1.00 98.50 ? 57  ILE A CG1 1 P81459 UNP 57  I 
+ATOM 427 C CG2 . ILE A 1 57  ? 3.803   -9.316  -6.085  1.00 98.50 ? 57  ILE A CG2 1 P81459 UNP 57  I 
+ATOM 428 C CD1 . ILE A 1 57  ? 2.189   -5.833  -5.637  1.00 98.50 ? 57  ILE A CD1 1 P81459 UNP 57  I 
+ATOM 429 N N   . VAL A 1 58  ? 0.681   -7.369  -8.620  1.00 98.69 ? 58  VAL A N   1 P81459 UNP 58  V 
+ATOM 430 C CA  . VAL A 1 58  ? -0.436  -6.453  -8.877  1.00 98.69 ? 58  VAL A CA  1 P81459 UNP 58  V 
+ATOM 431 C C   . VAL A 1 58  ? -0.938  -5.918  -7.545  1.00 98.69 ? 58  VAL A C   1 P81459 UNP 58  V 
+ATOM 432 C CB  . VAL A 1 58  ? -1.564  -7.167  -9.642  1.00 98.69 ? 58  VAL A CB  1 P81459 UNP 58  V 
+ATOM 433 O O   . VAL A 1 58  ? -1.226  -6.703  -6.641  1.00 98.69 ? 58  VAL A O   1 P81459 UNP 58  V 
+ATOM 434 C CG1 . VAL A 1 58  ? -2.781  -6.256  -9.818  1.00 98.69 ? 58  VAL A CG1 1 P81459 UNP 58  V 
+ATOM 435 C CG2 . VAL A 1 58  ? -1.081  -7.592  -11.035 1.00 98.69 ? 58  VAL A CG2 1 P81459 UNP 58  V 
+ATOM 436 N N   . TRP A 1 59  ? -1.073  -4.599  -7.422  1.00 98.69 ? 59  TRP A N   1 P81459 UNP 59  W 
+ATOM 437 C CA  . TRP A 1 59  ? -1.633  -4.004  -6.217  1.00 98.69 ? 59  TRP A CA  1 P81459 UNP 59  W 
+ATOM 438 C C   . TRP A 1 59  ? -3.125  -4.303  -6.104  1.00 98.69 ? 59  TRP A C   1 P81459 UNP 59  W 
+ATOM 439 C CB  . TRP A 1 59  ? -1.359  -2.506  -6.174  1.00 98.69 ? 59  TRP A CB  1 P81459 UNP 59  W 
+ATOM 440 O O   . TRP A 1 59  ? -3.931  -3.985  -6.976  1.00 98.69 ? 59  TRP A O   1 P81459 UNP 59  W 
+ATOM 441 C CG  . TRP A 1 59  ? 0.071   -2.141  -5.952  1.00 98.69 ? 59  TRP A CG  1 P81459 UNP 59  W 
+ATOM 442 C CD1 . TRP A 1 59  ? 0.827   -1.408  -6.797  1.00 98.69 ? 59  TRP A CD1 1 P81459 UNP 59  W 
+ATOM 443 C CD2 . TRP A 1 59  ? 0.944   -2.510  -4.842  1.00 98.69 ? 59  TRP A CD2 1 P81459 UNP 59  W 
+ATOM 444 C CE2 . TRP A 1 59  ? 2.216   -1.901  -5.055  1.00 98.69 ? 59  TRP A CE2 1 P81459 UNP 59  W 
+ATOM 445 C CE3 . TRP A 1 59  ? 0.801   -3.314  -3.689  1.00 98.69 ? 59  TRP A CE3 1 P81459 UNP 59  W 
+ATOM 446 N NE1 . TRP A 1 59  ? 2.083   -1.228  -6.253  1.00 98.69 ? 59  TRP A NE1 1 P81459 UNP 59  W 
+ATOM 447 C CH2 . TRP A 1 59  ? 3.116   -2.890  -3.038  1.00 98.69 ? 59  TRP A CH2 1 P81459 UNP 59  W 
+ATOM 448 C CZ2 . TRP A 1 59  ? 3.287   -2.068  -4.164  1.00 98.69 ? 59  TRP A CZ2 1 P81459 UNP 59  W 
+ATOM 449 C CZ3 . TRP A 1 59  ? 1.876   -3.511  -2.804  1.00 98.69 ? 59  TRP A CZ3 1 P81459 UNP 59  W 
+ATOM 450 N N   . ASN A 1 60  ? -3.490  -4.917  -4.991  1.00 98.31 ? 60  ASN A N   1 P81459 UNP 60  N 
+ATOM 451 C CA  . ASN A 1 60  ? -4.845  -5.263  -4.597  1.00 98.31 ? 60  ASN A CA  1 P81459 UNP 60  N 
+ATOM 452 C C   . ASN A 1 60  ? -4.938  -5.175  -3.065  1.00 98.31 ? 60  ASN A C   1 P81459 UNP 60  N 
+ATOM 453 C CB  . ASN A 1 60  ? -5.196  -6.651  -5.185  1.00 98.31 ? 60  ASN A CB  1 P81459 UNP 60  N 
+ATOM 454 O O   . ASN A 1 60  ? -3.988  -4.755  -2.401  1.00 98.31 ? 60  ASN A O   1 P81459 UNP 60  N 
+ATOM 455 C CG  . ASN A 1 60  ? -4.317  -7.790  -4.689  1.00 98.31 ? 60  ASN A CG  1 P81459 UNP 60  N 
+ATOM 456 N ND2 . ASN A 1 60  ? -4.150  -8.833  -5.461  1.00 98.31 ? 60  ASN A ND2 1 P81459 UNP 60  N 
+ATOM 457 O OD1 . ASN A 1 60  ? -3.774  -7.762  -3.598  1.00 98.31 ? 60  ASN A OD1 1 P81459 UNP 60  N 
+ATOM 458 N N   . ASN A 1 61  ? -6.080  -5.561  -2.496  1.00 98.00 ? 61  ASN A N   1 P81459 UNP 61  N 
+ATOM 459 C CA  . ASN A 1 61  ? -6.263  -5.506  -1.048  1.00 98.00 ? 61  ASN A CA  1 P81459 UNP 61  N 
+ATOM 460 C C   . ASN A 1 61  ? -5.189  -6.313  -0.298  1.00 98.00 ? 61  ASN A C   1 P81459 UNP 61  N 
+ATOM 461 C CB  . ASN A 1 61  ? -7.670  -6.007  -0.696  1.00 98.00 ? 61  ASN A CB  1 P81459 UNP 61  N 
+ATOM 462 O O   . ASN A 1 61  ? -4.591  -5.792  0.639   1.00 98.00 ? 61  ASN A O   1 P81459 UNP 61  N 
+ATOM 463 C CG  . ASN A 1 61  ? -8.781  -5.050  -1.084  1.00 98.00 ? 61  ASN A CG  1 P81459 UNP 61  N 
+ATOM 464 N ND2 . ASN A 1 61  ? -9.950  -5.570  -1.372  1.00 98.00 ? 61  ASN A ND2 1 P81459 UNP 61  N 
+ATOM 465 O OD1 . ASN A 1 61  ? -8.653  -3.839  -1.106  1.00 98.00 ? 61  ASN A OD1 1 P81459 UNP 61  N 
+ATOM 466 N N   . ASP A 1 62  ? -4.907  -7.542  -0.723  1.00 98.50 ? 62  ASP A N   1 P81459 UNP 62  D 
+ATOM 467 C CA  . ASP A 1 62  ? -4.046  -8.466  0.024   1.00 98.50 ? 62  ASP A CA  1 P81459 UNP 62  D 
+ATOM 468 C C   . ASP A 1 62  ? -2.569  -8.070  -0.054  1.00 98.50 ? 62  ASP A C   1 P81459 UNP 62  D 
+ATOM 469 C CB  . ASP A 1 62  ? -4.268  -9.896  -0.487  1.00 98.50 ? 62  ASP A CB  1 P81459 UNP 62  D 
+ATOM 470 O O   . ASP A 1 62  ? -1.885  -7.968  0.966   1.00 98.50 ? 62  ASP A O   1 P81459 UNP 62  D 
+ATOM 471 C CG  . ASP A 1 62  ? -5.729  -10.331 -0.347  1.00 98.50 ? 62  ASP A CG  1 P81459 UNP 62  D 
+ATOM 472 O OD1 . ASP A 1 62  ? -6.376  -9.902  0.639   1.00 98.50 ? 62  ASP A OD1 1 P81459 UNP 62  D 
+ATOM 473 O OD2 . ASP A 1 62  ? -6.210  -11.013 -1.273  1.00 98.50 ? 62  ASP A OD2 1 P81459 UNP 62  D 
+ATOM 474 N N   . THR A 1 63  ? -2.094  -7.740  -1.255  1.00 98.69 ? 63  THR A N   1 P81459 UNP 63  T 
+ATOM 475 C CA  . THR A 1 63  ? -0.713  -7.284  -1.472  1.00 98.69 ? 63  THR A CA  1 P81459 UNP 63  T 
+ATOM 476 C C   . THR A 1 63  ? -0.425  -5.973  -0.742  1.00 98.69 ? 63  THR A C   1 P81459 UNP 63  T 
+ATOM 477 C CB  . THR A 1 63  ? -0.399  -7.109  -2.961  1.00 98.69 ? 63  THR A CB  1 P81459 UNP 63  T 
+ATOM 478 O O   . THR A 1 63  ? 0.653   -5.815  -0.169  1.00 98.69 ? 63  THR A O   1 P81459 UNP 63  T 
+ATOM 479 C CG2 . THR A 1 63  ? -0.390  -8.437  -3.717  1.00 98.69 ? 63  THR A CG2 1 P81459 UNP 63  T 
+ATOM 480 O OG1 . THR A 1 63  ? -1.374  -6.296  -3.564  1.00 98.69 ? 63  THR A OG1 1 P81459 UNP 63  T 
+ATOM 481 N N   . LEU A 1 64  ? -1.390  -5.044  -0.687  1.00 98.81 ? 64  LEU A N   1 P81459 UNP 64  L 
+ATOM 482 C CA  . LEU A 1 64  ? -1.251  -3.821  0.107   1.00 98.81 ? 64  LEU A CA  1 P81459 UNP 64  L 
+ATOM 483 C C   . LEU A 1 64  ? -1.280  -4.107  1.610   1.00 98.81 ? 64  LEU A C   1 P81459 UNP 64  L 
+ATOM 484 C CB  . LEU A 1 64  ? -2.348  -2.810  -0.261  1.00 98.81 ? 64  LEU A CB  1 P81459 UNP 64  L 
+ATOM 485 O O   . LEU A 1 64  ? -0.504  -3.506  2.353   1.00 98.81 ? 64  LEU A O   1 P81459 UNP 64  L 
+ATOM 486 C CG  . LEU A 1 64  ? -2.135  -2.113  -1.614  1.00 98.81 ? 64  LEU A CG  1 P81459 UNP 64  L 
+ATOM 487 C CD1 . LEU A 1 64  ? -3.392  -1.330  -1.990  1.00 98.81 ? 64  LEU A CD1 1 P81459 UNP 64  L 
+ATOM 488 C CD2 . LEU A 1 64  ? -0.969  -1.119  -1.559  1.00 98.81 ? 64  LEU A CD2 1 P81459 UNP 64  L 
+ATOM 489 N N   . MET A 1 65  ? -2.135  -5.022  2.070   1.00 98.69 ? 65  MET A N   1 P81459 UNP 65  M 
+ATOM 490 C CA  . MET A 1 65  ? -2.202  -5.410  3.481   1.00 98.69 ? 65  MET A CA  1 P81459 UNP 65  M 
+ATOM 491 C C   . MET A 1 65  ? -0.877  -5.984  3.992   1.00 98.69 ? 65  MET A C   1 P81459 UNP 65  M 
+ATOM 492 C CB  . MET A 1 65  ? -3.333  -6.427  3.693   1.00 98.69 ? 65  MET A CB  1 P81459 UNP 65  M 
+ATOM 493 O O   . MET A 1 65  ? -0.507  -5.702  5.135   1.00 98.69 ? 65  MET A O   1 P81459 UNP 65  M 
+ATOM 494 C CG  . MET A 1 65  ? -4.711  -5.760  3.777   1.00 98.69 ? 65  MET A CG  1 P81459 UNP 65  M 
+ATOM 495 S SD  . MET A 1 65  ? -4.981  -4.665  5.197   1.00 98.69 ? 65  MET A SD  1 P81459 UNP 65  M 
+ATOM 496 C CE  . MET A 1 65  ? -4.809  -5.845  6.558   1.00 98.69 ? 65  MET A CE  1 P81459 UNP 65  M 
+ATOM 497 N N   . GLU A 1 66  ? -0.166  -6.752  3.166   1.00 98.69 ? 66  GLU A N   1 P81459 UNP 66  E 
+ATOM 498 C CA  . GLU A 1 66  ? 1.156   -7.295  3.492   1.00 98.69 ? 66  GLU A CA  1 P81459 UNP 66  E 
+ATOM 499 C C   . GLU A 1 66  ? 2.258   -6.231  3.367   1.00 98.69 ? 66  GLU A C   1 P81459 UNP 66  E 
+ATOM 500 C CB  . GLU A 1 66  ? 1.427   -8.512  2.596   1.00 98.69 ? 66  GLU A CB  1 P81459 UNP 66  E 
+ATOM 501 O O   . GLU A 1 66  ? 3.032   -6.014  4.304   1.00 98.69 ? 66  GLU A O   1 P81459 UNP 66  E 
+ATOM 502 C CG  . GLU A 1 66  ? 2.618   -9.328  3.116   1.00 98.69 ? 66  GLU A CG  1 P81459 UNP 66  E 
+ATOM 503 C CD  . GLU A 1 66  ? 2.937   -10.560 2.259   1.00 98.69 ? 66  GLU A CD  1 P81459 UNP 66  E 
+ATOM 504 O OE1 . GLU A 1 66  ? 4.051   -11.100 2.455   1.00 98.69 ? 66  GLU A OE1 1 P81459 UNP 66  E 
+ATOM 505 O OE2 . GLU A 1 66  ? 2.133   -10.904 1.363   1.00 98.69 ? 66  GLU A OE2 1 P81459 UNP 66  E 
+ATOM 506 N N   . TYR A 1 67  ? 2.290   -5.487  2.254   1.00 98.81 ? 67  TYR A N   1 P81459 UNP 67  Y 
+ATOM 507 C CA  . TYR A 1 67  ? 3.288   -4.439  2.027   1.00 98.81 ? 67  TYR A CA  1 P81459 UNP 67  Y 
+ATOM 508 C C   . TYR A 1 67  ? 3.277   -3.376  3.128   1.00 98.81 ? 67  TYR A C   1 P81459 UNP 67  Y 
+ATOM 509 C CB  . TYR A 1 67  ? 3.040   -3.769  0.671   1.00 98.81 ? 67  TYR A CB  1 P81459 UNP 67  Y 
+ATOM 510 O O   . TYR A 1 67  ? 4.328   -2.999  3.649   1.00 98.81 ? 67  TYR A O   1 P81459 UNP 67  Y 
+ATOM 511 C CG  . TYR A 1 67  ? 3.970   -2.601  0.384   1.00 98.81 ? 67  TYR A CG  1 P81459 UNP 67  Y 
+ATOM 512 C CD1 . TYR A 1 67  ? 3.470   -1.289  0.252   1.00 98.81 ? 67  TYR A CD1 1 P81459 UNP 67  Y 
+ATOM 513 C CD2 . TYR A 1 67  ? 5.350   -2.831  0.255   1.00 98.81 ? 67  TYR A CD2 1 P81459 UNP 67  Y 
+ATOM 514 C CE1 . TYR A 1 67  ? 4.353   -0.221  -0.014  1.00 98.81 ? 67  TYR A CE1 1 P81459 UNP 67  Y 
+ATOM 515 C CE2 . TYR A 1 67  ? 6.233   -1.779  -0.030  1.00 98.81 ? 67  TYR A CE2 1 P81459 UNP 67  Y 
+ATOM 516 O OH  . TYR A 1 67  ? 6.609   0.533   -0.435  1.00 98.81 ? 67  TYR A OH  1 P81459 UNP 67  Y 
+ATOM 517 C CZ  . TYR A 1 67  ? 5.736   -0.471  -0.167  1.00 98.81 ? 67  TYR A CZ  1 P81459 UNP 67  Y 
+ATOM 518 N N   . LEU A 1 68  ? 2.090   -2.905  3.518   1.00 98.75 ? 68  LEU A N   1 P81459 UNP 68  L 
+ATOM 519 C CA  . LEU A 1 68  ? 1.945   -1.846  4.513   1.00 98.75 ? 68  LEU A CA  1 P81459 UNP 68  L 
+ATOM 520 C C   . LEU A 1 68  ? 2.287   -2.308  5.934   1.00 98.75 ? 68  LEU A C   1 P81459 UNP 68  L 
+ATOM 521 C CB  . LEU A 1 68  ? 0.526   -1.257  4.438   1.00 98.75 ? 68  LEU A CB  1 P81459 UNP 68  L 
+ATOM 522 O O   . LEU A 1 68  ? 2.499   -1.461  6.797   1.00 98.75 ? 68  LEU A O   1 P81459 UNP 68  L 
+ATOM 523 C CG  . LEU A 1 68  ? 0.223   -0.496  3.131   1.00 98.75 ? 68  LEU A CG  1 P81459 UNP 68  L 
+ATOM 524 C CD1 . LEU A 1 68  ? -1.268  -0.164  3.077   1.00 98.75 ? 68  LEU A CD1 1 P81459 UNP 68  L 
+ATOM 525 C CD2 . LEU A 1 68  ? 1.019   0.809   3.029   1.00 98.75 ? 68  LEU A CD2 1 P81459 UNP 68  L 
+ATOM 526 N N   . GLU A 1 69  ? 2.379   -3.612  6.207   1.00 98.81 ? 69  GLU A N   1 P81459 UNP 69  E 
+ATOM 527 C CA  . GLU A 1 69  ? 2.843   -4.124  7.503   1.00 98.81 ? 69  GLU A CA  1 P81459 UNP 69  E 
+ATOM 528 C C   . GLU A 1 69  ? 4.360   -3.991  7.681   1.00 98.81 ? 69  GLU A C   1 P81459 UNP 69  E 
+ATOM 529 C CB  . GLU A 1 69  ? 2.424   -5.589  7.647   1.00 98.81 ? 69  GLU A CB  1 P81459 UNP 69  E 
+ATOM 530 O O   . GLU A 1 69  ? 4.840   -3.703  8.787   1.00 98.81 ? 69  GLU A O   1 P81459 UNP 69  E 
+ATOM 531 C CG  . GLU A 1 69  ? 2.792   -6.143  9.029   1.00 98.81 ? 69  GLU A CG  1 P81459 UNP 69  E 
+ATOM 532 C CD  . GLU A 1 69  ? 2.000   -7.413  9.323   1.00 98.81 ? 69  GLU A CD  1 P81459 UNP 69  E 
+ATOM 533 O OE1 . GLU A 1 69  ? 1.254   -7.389  10.331  1.00 98.81 ? 69  GLU A OE1 1 P81459 UNP 69  E 
+ATOM 534 O OE2 . GLU A 1 69  ? 2.042   -8.341  8.497   1.00 98.81 ? 69  GLU A OE2 1 P81459 UNP 69  E 
+ATOM 535 N N   . ASN A 1 70  ? 5.113   -4.212  6.599   1.00 98.62 ? 70  ASN A N   1 P81459 UNP 70  N 
+ATOM 536 C CA  . ASN A 1 70  ? 6.564   -4.058  6.567   1.00 98.62 ? 70  ASN A CA  1 P81459 UNP 70  N 
+ATOM 537 C C   . ASN A 1 70  ? 7.088   -3.880  5.121   1.00 98.62 ? 70  ASN A C   1 P81459 UNP 70  N 
+ATOM 538 C CB  . ASN A 1 70  ? 7.202   -5.266  7.275   1.00 98.62 ? 70  ASN A CB  1 P81459 UNP 70  N 
+ATOM 539 O O   . ASN A 1 70  ? 7.481   -4.862  4.480   1.00 98.62 ? 70  ASN A O   1 P81459 UNP 70  N 
+ATOM 540 C CG  . ASN A 1 70  ? 8.684   -5.058  7.524   1.00 98.62 ? 70  ASN A CG  1 P81459 UNP 70  N 
+ATOM 541 N ND2 . ASN A 1 70  ? 9.243   -5.783  8.465   1.00 98.62 ? 70  ASN A ND2 1 P81459 UNP 70  N 
+ATOM 542 O OD1 . ASN A 1 70  ? 9.363   -4.256  6.900   1.00 98.62 ? 70  ASN A OD1 1 P81459 UNP 70  N 
+ATOM 543 N N   . PRO A 1 71  ? 7.172   -2.631  4.622   1.00 98.62 ? 71  PRO A N   1 P81459 UNP 71  P 
+ATOM 544 C CA  . PRO A 1 71  ? 7.557   -2.351  3.239   1.00 98.62 ? 71  PRO A CA  1 P81459 UNP 71  P 
+ATOM 545 C C   . PRO A 1 71  ? 8.925   -2.908  2.847   1.00 98.62 ? 71  PRO A C   1 P81459 UNP 71  P 
+ATOM 546 C CB  . PRO A 1 71  ? 7.552   -0.826  3.122   1.00 98.62 ? 71  PRO A CB  1 P81459 UNP 71  P 
+ATOM 547 O O   . PRO A 1 71  ? 9.074   -3.480  1.769   1.00 98.62 ? 71  PRO A O   1 P81459 UNP 71  P 
+ATOM 548 C CG  . PRO A 1 71  ? 6.508   -0.402  4.143   1.00 98.62 ? 71  PRO A CG  1 P81459 UNP 71  P 
+ATOM 549 C CD  . PRO A 1 71  ? 6.674   -1.421  5.263   1.00 98.62 ? 71  PRO A CD  1 P81459 UNP 71  P 
+ATOM 550 N N   . LYS A 1 72  ? 9.920   -2.773  3.736   1.00 98.12 ? 72  LYS A N   1 P81459 UNP 72  K 
+ATOM 551 C CA  . LYS A 1 72  ? 11.289  -3.247  3.490   1.00 98.12 ? 72  LYS A CA  1 P81459 UNP 72  K 
+ATOM 552 C C   . LYS A 1 72  ? 11.374  -4.769  3.435   1.00 98.12 ? 72  LYS A C   1 P81459 UNP 72  K 
+ATOM 553 C CB  . LYS A 1 72  ? 12.254  -2.709  4.557   1.00 98.12 ? 72  LYS A CB  1 P81459 UNP 72  K 
+ATOM 554 O O   . LYS A 1 72  ? 12.176  -5.290  2.671   1.00 98.12 ? 72  LYS A O   1 P81459 UNP 72  K 
+ATOM 555 C CG  . LYS A 1 72  ? 12.575  -1.217  4.384   1.00 98.12 ? 72  LYS A CG  1 P81459 UNP 72  K 
+ATOM 556 C CD  . LYS A 1 72  ? 13.683  -0.798  5.364   1.00 98.12 ? 72  LYS A CD  1 P81459 UNP 72  K 
+ATOM 557 C CE  . LYS A 1 72  ? 14.099  0.661   5.139   1.00 98.12 ? 72  LYS A CE  1 P81459 UNP 72  K 
+ATOM 558 N NZ  . LYS A 1 72  ? 15.240  1.048   6.010   1.00 98.12 ? 72  LYS A NZ  1 P81459 UNP 72  K 
+ATOM 559 N N   . LYS A 1 73  ? 10.553  -5.479  4.219   1.00 98.38 ? 73  LYS A N   1 P81459 UNP 73  K 
+ATOM 560 C CA  . LYS A 1 73  ? 10.475  -6.945  4.155   1.00 98.38 ? 73  LYS A CA  1 P81459 UNP 73  K 
+ATOM 561 C C   . LYS A 1 73  ? 9.807   -7.408  2.861   1.00 98.38 ? 73  LYS A C   1 P81459 UNP 73  K 
+ATOM 562 C CB  . LYS A 1 73  ? 9.759   -7.491  5.399   1.00 98.38 ? 73  LYS A CB  1 P81459 UNP 73  K 
+ATOM 563 O O   . LYS A 1 73  ? 10.276  -8.356  2.247   1.00 98.38 ? 73  LYS A O   1 P81459 UNP 73  K 
+ATOM 564 C CG  . LYS A 1 73  ? 9.691   -9.026  5.409   1.00 98.38 ? 73  LYS A CG  1 P81459 UNP 73  K 
+ATOM 565 C CD  . LYS A 1 73  ? 9.037   -9.573  6.686   1.00 98.38 ? 73  LYS A CD  1 P81459 UNP 73  K 
+ATOM 566 C CE  . LYS A 1 73  ? 8.976   -11.104 6.587   1.00 98.38 ? 73  LYS A CE  1 P81459 UNP 73  K 
+ATOM 567 N NZ  . LYS A 1 73  ? 8.334   -11.738 7.768   1.00 98.38 ? 73  LYS A NZ  1 P81459 UNP 73  K 
+ATOM 568 N N   . TYR A 1 74  ? 8.726   -6.749  2.449   1.00 98.56 ? 74  TYR A N   1 P81459 UNP 74  Y 
+ATOM 569 C CA  . TYR A 1 74  ? 7.967   -7.176  1.274   1.00 98.56 ? 74  TYR A CA  1 P81459 UNP 74  Y 
+ATOM 570 C C   . TYR A 1 74  ? 8.659   -6.825  -0.052  1.00 98.56 ? 74  TYR A C   1 P81459 UNP 74  Y 
+ATOM 571 C CB  . TYR A 1 74  ? 6.565   -6.577  1.352   1.00 98.56 ? 74  TYR A CB  1 P81459 UNP 74  Y 
+ATOM 572 O O   . TYR A 1 74  ? 8.602   -7.607  -1.004  1.00 98.56 ? 74  TYR A O   1 P81459 UNP 74  Y 
+ATOM 573 C CG  . TYR A 1 74  ? 5.600   -7.203  0.366   1.00 98.56 ? 74  TYR A CG  1 P81459 UNP 74  Y 
+ATOM 574 C CD1 . TYR A 1 74  ? 5.108   -6.493  -0.749  1.00 98.56 ? 74  TYR A CD1 1 P81459 UNP 74  Y 
+ATOM 575 C CD2 . TYR A 1 74  ? 5.192   -8.531  0.582   1.00 98.56 ? 74  TYR A CD2 1 P81459 UNP 74  Y 
+ATOM 576 C CE1 . TYR A 1 74  ? 4.161   -7.091  -1.605  1.00 98.56 ? 74  TYR A CE1 1 P81459 UNP 74  Y 
+ATOM 577 C CE2 . TYR A 1 74  ? 4.280   -9.140  -0.292  1.00 98.56 ? 74  TYR A CE2 1 P81459 UNP 74  Y 
+ATOM 578 O OH  . TYR A 1 74  ? 2.802   -8.992  -2.158  1.00 98.56 ? 74  TYR A OH  1 P81459 UNP 74  Y 
+ATOM 579 C CZ  . TYR A 1 74  ? 3.729   -8.411  -1.360  1.00 98.56 ? 74  TYR A CZ  1 P81459 UNP 74  Y 
+ATOM 580 N N   . ILE A 1 75  ? 9.335   -5.672  -0.110  1.00 98.62 ? 75  ILE A N   1 P81459 UNP 75  I 
+ATOM 581 C CA  . ILE A 1 75  ? 10.165  -5.235  -1.242  1.00 98.62 ? 75  ILE A CA  1 P81459 UNP 75  I 
+ATOM 582 C C   . ILE A 1 75  ? 11.562  -4.853  -0.719  1.00 98.62 ? 75  ILE A C   1 P81459 UNP 75  I 
+ATOM 583 C CB  . ILE A 1 75  ? 9.488   -4.088  -2.036  1.00 98.62 ? 75  ILE A CB  1 P81459 UNP 75  I 
+ATOM 584 O O   . ILE A 1 75  ? 11.832  -3.670  -0.472  1.00 98.62 ? 75  ILE A O   1 P81459 UNP 75  I 
+ATOM 585 C CG1 . ILE A 1 75  ? 8.042   -4.463  -2.431  1.00 98.62 ? 75  ILE A CG1 1 P81459 UNP 75  I 
+ATOM 586 C CG2 . ILE A 1 75  ? 10.325  -3.758  -3.289  1.00 98.62 ? 75  ILE A CG2 1 P81459 UNP 75  I 
+ATOM 587 C CD1 . ILE A 1 75  ? 7.313   -3.445  -3.317  1.00 98.62 ? 75  ILE A CD1 1 P81459 UNP 75  I 
+ATOM 588 N N   . PRO A 1 76  ? 12.466  -5.834  -0.540  1.00 98.44 ? 76  PRO A N   1 P81459 UNP 76  P 
+ATOM 589 C CA  . PRO A 1 76  ? 13.857  -5.568  -0.182  1.00 98.44 ? 76  PRO A CA  1 P81459 UNP 76  P 
+ATOM 590 C C   . PRO A 1 76  ? 14.518  -4.660  -1.225  1.00 98.44 ? 76  PRO A C   1 P81459 UNP 76  P 
+ATOM 591 C CB  . PRO A 1 76  ? 14.533  -6.941  -0.090  1.00 98.44 ? 76  PRO A CB  1 P81459 UNP 76  P 
+ATOM 592 O O   . PRO A 1 76  ? 14.429  -4.927  -2.418  1.00 98.44 ? 76  PRO A O   1 P81459 UNP 76  P 
+ATOM 593 C CG  . PRO A 1 76  ? 13.370  -7.895  0.181   1.00 98.44 ? 76  PRO A CG  1 P81459 UNP 76  P 
+ATOM 594 C CD  . PRO A 1 76  ? 12.235  -7.269  -0.621  1.00 98.44 ? 76  PRO A CD  1 P81459 UNP 76  P 
+ATOM 595 N N   . GLY A 1 77  ? 15.142  -3.562  -0.789  1.00 97.75 ? 77  GLY A N   1 P81459 UNP 77  G 
+ATOM 596 C CA  . GLY A 1 77  ? 15.707  -2.542  -1.689  1.00 97.75 ? 77  GLY A CA  1 P81459 UNP 77  G 
+ATOM 597 C C   . GLY A 1 77  ? 14.734  -1.424  -2.095  1.00 97.75 ? 77  GLY A C   1 P81459 UNP 77  G 
+ATOM 598 O O   . GLY A 1 77  ? 15.064  -0.579  -2.929  1.00 97.75 ? 77  GLY A O   1 P81459 UNP 77  G 
+ATOM 599 N N   . THR A 1 78  ? 13.527  -1.370  -1.519  1.00 98.19 ? 78  THR A N   1 P81459 UNP 78  T 
+ATOM 600 C CA  . THR A 1 78  ? 12.661  -0.188  -1.658  1.00 98.19 ? 78  THR A CA  1 P81459 UNP 78  T 
+ATOM 601 C C   . THR A 1 78  ? 13.294  1.049   -1.010  1.00 98.19 ? 78  THR A C   1 P81459 UNP 78  T 
+ATOM 602 C CB  . THR A 1 78  ? 11.248  -0.433  -1.108  1.00 98.19 ? 78  THR A CB  1 P81459 UNP 78  T 
+ATOM 603 O O   . THR A 1 78  ? 13.822  0.981   0.101   1.00 98.19 ? 78  THR A O   1 P81459 UNP 78  T 
+ATOM 604 C CG2 . THR A 1 78  ? 11.156  -0.602  0.410   1.00 98.19 ? 78  THR A CG2 1 P81459 UNP 78  T 
+ATOM 605 O OG1 . THR A 1 78  ? 10.423  0.665   -1.441  1.00 98.19 ? 78  THR A OG1 1 P81459 UNP 78  T 
+ATOM 606 N N   . LYS A 1 79  ? 13.178  2.207   -1.673  1.00 97.06 ? 79  LYS A N   1 P81459 UNP 79  K 
+ATOM 607 C CA  . LYS A 1 79  ? 13.558  3.514   -1.104  1.00 97.06 ? 79  LYS A CA  1 P81459 UNP 79  K 
+ATOM 608 C C   . LYS A 1 79  ? 12.473  4.139   -0.218  1.00 97.06 ? 79  LYS A C   1 P81459 UNP 79  K 
+ATOM 609 C CB  . LYS A 1 79  ? 14.061  4.471   -2.201  1.00 97.06 ? 79  LYS A CB  1 P81459 UNP 79  K 
+ATOM 610 O O   . LYS A 1 79  ? 12.676  5.215   0.333   1.00 97.06 ? 79  LYS A O   1 P81459 UNP 79  K 
+ATOM 611 C CG  . LYS A 1 79  ? 12.969  4.951   -3.175  1.00 97.06 ? 79  LYS A CG  1 P81459 UNP 79  K 
+ATOM 612 C CD  . LYS A 1 79  ? 13.565  5.866   -4.258  1.00 97.06 ? 79  LYS A CD  1 P81459 UNP 79  K 
+ATOM 613 C CE  . LYS A 1 79  ? 12.493  6.260   -5.284  1.00 97.06 ? 79  LYS A CE  1 P81459 UNP 79  K 
+ATOM 614 N NZ  . LYS A 1 79  ? 13.017  7.170   -6.332  1.00 97.06 ? 79  LYS A NZ  1 P81459 UNP 79  K 
+ATOM 615 N N   . MET A 1 80  ? 11.313  3.488   -0.071  1.00 98.25 ? 80  MET A N   1 P81459 UNP 80  M 
+ATOM 616 C CA  . MET A 1 80  ? 10.261  3.955   0.835   1.00 98.25 ? 80  MET A CA  1 P81459 UNP 80  M 
+ATOM 617 C C   . MET A 1 80  ? 10.684  3.746   2.294   1.00 98.25 ? 80  MET A C   1 P81459 UNP 80  M 
+ATOM 618 C CB  . MET A 1 80  ? 8.925   3.271   0.509   1.00 98.25 ? 80  MET A CB  1 P81459 UNP 80  M 
+ATOM 619 O O   . MET A 1 80  ? 10.655  2.630   2.817   1.00 98.25 ? 80  MET A O   1 P81459 UNP 80  M 
+ATOM 620 C CG  . MET A 1 80  ? 7.806   3.707   1.466   1.00 98.25 ? 80  MET A CG  1 P81459 UNP 80  M 
+ATOM 621 S SD  . MET A 1 80  ? 6.155   3.176   0.942   1.00 98.25 ? 80  MET A SD  1 P81459 UNP 80  M 
+ATOM 622 C CE  . MET A 1 80  ? 5.328   2.986   2.539   1.00 98.25 ? 80  MET A CE  1 P81459 UNP 80  M 
+ATOM 623 N N   . ILE A 1 81  ? 11.052  4.837   2.965   1.00 97.50 ? 81  ILE A N   1 P81459 UNP 81  I 
+ATOM 624 C CA  . ILE A 1 81  ? 11.397  4.837   4.388   1.00 97.50 ? 81  ILE A CA  1 P81459 UNP 81  I 
+ATOM 625 C C   . ILE A 1 81  ? 10.116  4.957   5.213   1.00 97.50 ? 81  ILE A C   1 P81459 UNP 81  I 
+ATOM 626 C CB  . ILE A 1 81  ? 12.445  5.922   4.715   1.00 97.50 ? 81  ILE A CB  1 P81459 UNP 81  I 
+ATOM 627 O O   . ILE A 1 81  ? 9.648   6.045   5.533   1.00 97.50 ? 81  ILE A O   1 P81459 UNP 81  I 
+ATOM 628 C CG1 . ILE A 1 81  ? 13.677  5.871   3.782   1.00 97.50 ? 81  ILE A CG1 1 P81459 UNP 81  I 
+ATOM 629 C CG2 . ILE A 1 81  ? 12.891  5.796   6.184   1.00 97.50 ? 81  ILE A CG2 1 P81459 UNP 81  I 
+ATOM 630 C CD1 . ILE A 1 81  ? 14.377  4.506   3.671   1.00 97.50 ? 81  ILE A CD1 1 P81459 UNP 81  I 
+ATOM 631 N N   . PHE A 1 82  ? 9.530   3.806   5.531   1.00 98.25 ? 82  PHE A N   1 P81459 UNP 82  F 
+ATOM 632 C CA  . PHE A 1 82  ? 8.339   3.704   6.365   1.00 98.25 ? 82  PHE A CA  1 P81459 UNP 82  F 
+ATOM 633 C C   . PHE A 1 82  ? 8.413   2.444   7.228   1.00 98.25 ? 82  PHE A C   1 P81459 UNP 82  F 
+ATOM 634 C CB  . PHE A 1 82  ? 7.101   3.699   5.462   1.00 98.25 ? 82  PHE A CB  1 P81459 UNP 82  F 
+ATOM 635 O O   . PHE A 1 82  ? 8.704   1.360   6.723   1.00 98.25 ? 82  PHE A O   1 P81459 UNP 82  F 
+ATOM 636 C CG  . PHE A 1 82  ? 5.784   3.647   6.208   1.00 98.25 ? 82  PHE A CG  1 P81459 UNP 82  F 
+ATOM 637 C CD1 . PHE A 1 82  ? 4.893   2.571   6.031   1.00 98.25 ? 82  PHE A CD1 1 P81459 UNP 82  F 
+ATOM 638 C CD2 . PHE A 1 82  ? 5.435   4.705   7.067   1.00 98.25 ? 82  PHE A CD2 1 P81459 UNP 82  F 
+ATOM 639 C CE1 . PHE A 1 82  ? 3.661   2.554   6.703   1.00 98.25 ? 82  PHE A CE1 1 P81459 UNP 82  F 
+ATOM 640 C CE2 . PHE A 1 82  ? 4.211   4.680   7.754   1.00 98.25 ? 82  PHE A CE2 1 P81459 UNP 82  F 
+ATOM 641 C CZ  . PHE A 1 82  ? 3.322   3.610   7.567   1.00 98.25 ? 82  PHE A CZ  1 P81459 UNP 82  F 
+ATOM 642 N N   . ALA A 1 83  ? 8.144   2.581   8.528   1.00 97.75 ? 83  ALA A N   1 P81459 UNP 83  A 
+ATOM 643 C CA  . ALA A 1 83  ? 8.242   1.477   9.489   1.00 97.75 ? 83  ALA A CA  1 P81459 UNP 83  A 
+ATOM 644 C C   . ALA A 1 83  ? 7.182   0.376   9.278   1.00 97.75 ? 83  ALA A C   1 P81459 UNP 83  A 
+ATOM 645 C CB  . ALA A 1 83  ? 8.146   2.073   10.899  1.00 97.75 ? 83  ALA A CB  1 P81459 UNP 83  A 
+ATOM 646 O O   . ALA A 1 83  ? 7.353   -0.752  9.745   1.00 97.75 ? 83  ALA A O   1 P81459 UNP 83  A 
+ATOM 647 N N   . GLY A 1 84  ? 6.095   0.700   8.574   1.00 98.31 ? 84  GLY A N   1 P81459 UNP 84  G 
+ATOM 648 C CA  . GLY A 1 84  ? 4.915   -0.148  8.456   1.00 98.31 ? 84  GLY A CA  1 P81459 UNP 84  G 
+ATOM 649 C C   . GLY A 1 84  ? 3.882   0.119   9.554   1.00 98.31 ? 84  GLY A C   1 P81459 UNP 84  G 
+ATOM 650 O O   . GLY A 1 84  ? 4.130   0.817   10.537  1.00 98.31 ? 84  GLY A O   1 P81459 UNP 84  G 
+ATOM 651 N N   . ILE A 1 85  ? 2.694   -0.444  9.374   1.00 98.69 ? 85  ILE A N   1 P81459 UNP 85  I 
+ATOM 652 C CA  . ILE A 1 85  ? 1.546   -0.328  10.273  1.00 98.69 ? 85  ILE A CA  1 P81459 UNP 85  I 
+ATOM 653 C C   . ILE A 1 85  ? 1.275   -1.714  10.844  1.00 98.69 ? 85  ILE A C   1 P81459 UNP 85  I 
+ATOM 654 C CB  . ILE A 1 85  ? 0.328   0.221   9.502   1.00 98.69 ? 85  ILE A CB  1 P81459 UNP 85  I 
+ATOM 655 O O   . ILE A 1 85  ? 0.837   -2.605  10.123  1.00 98.69 ? 85  ILE A O   1 P81459 UNP 85  I 
+ATOM 656 C CG1 . ILE A 1 85  ? 0.609   1.630   8.946   1.00 98.69 ? 85  ILE A CG1 1 P81459 UNP 85  I 
+ATOM 657 C CG2 . ILE A 1 85  ? -0.924  0.228   10.395  1.00 98.69 ? 85  ILE A CG2 1 P81459 UNP 85  I 
+ATOM 658 C CD1 . ILE A 1 85  ? -0.509  2.196   8.064   1.00 98.69 ? 85  ILE A CD1 1 P81459 UNP 85  I 
+ATOM 659 N N   . LYS A 1 86  ? 1.526   -1.920  12.140  1.00 98.44 ? 86  LYS A N   1 P81459 UNP 86  K 
+ATOM 660 C CA  . LYS A 1 86  ? 1.391   -3.246  12.777  1.00 98.44 ? 86  LYS A CA  1 P81459 UNP 86  K 
+ATOM 661 C C   . LYS A 1 86  ? -0.053  -3.660  13.032  1.00 98.44 ? 86  LYS A C   1 P81459 UNP 86  K 
+ATOM 662 C CB  . LYS A 1 86  ? 2.202   -3.292  14.085  1.00 98.44 ? 86  LYS A CB  1 P81459 UNP 86  K 
+ATOM 663 O O   . LYS A 1 86  ? -0.378  -4.839  12.949  1.00 98.44 ? 86  LYS A O   1 P81459 UNP 86  K 
+ATOM 664 C CG  . LYS A 1 86  ? 3.710   -3.058  13.898  1.00 98.44 ? 86  LYS A CG  1 P81459 UNP 86  K 
+ATOM 665 C CD  . LYS A 1 86  ? 4.334   -4.049  12.907  1.00 98.44 ? 86  LYS A CD  1 P81459 UNP 86  K 
+ATOM 666 C CE  . LYS A 1 86  ? 5.836   -3.816  12.768  1.00 98.44 ? 86  LYS A CE  1 P81459 UNP 86  K 
+ATOM 667 N NZ  . LYS A 1 86  ? 6.364   -4.566  11.604  1.00 98.44 ? 86  LYS A NZ  1 P81459 UNP 86  K 
+ATOM 668 N N   . LYS A 1 87  ? -0.935  -2.702  13.315  1.00 98.50 ? 87  LYS A N   1 P81459 UNP 87  K 
+ATOM 669 C CA  . LYS A 1 87  ? -2.342  -2.986  13.601  1.00 98.50 ? 87  LYS A CA  1 P81459 UNP 87  K 
+ATOM 670 C C   . LYS A 1 87  ? -3.074  -3.348  12.308  1.00 98.50 ? 87  LYS A C   1 P81459 UNP 87  K 
+ATOM 671 C CB  . LYS A 1 87  ? -2.983  -1.785  14.313  1.00 98.50 ? 87  LYS A CB  1 P81459 UNP 87  K 
+ATOM 672 O O   . LYS A 1 87  ? -3.224  -2.505  11.427  1.00 98.50 ? 87  LYS A O   1 P81459 UNP 87  K 
+ATOM 673 C CG  . LYS A 1 87  ? -2.421  -1.597  15.732  1.00 98.50 ? 87  LYS A CG  1 P81459 UNP 87  K 
+ATOM 674 C CD  . LYS A 1 87  ? -3.094  -0.410  16.433  1.00 98.50 ? 87  LYS A CD  1 P81459 UNP 87  K 
+ATOM 675 C CE  . LYS A 1 87  ? -2.534  -0.247  17.852  1.00 98.50 ? 87  LYS A CE  1 P81459 UNP 87  K 
+ATOM 676 N NZ  . LYS A 1 87  ? -3.145  0.909   18.557  1.00 98.50 ? 87  LYS A NZ  1 P81459 UNP 87  K 
+ATOM 677 N N   . LYS A 1 88  ? -3.577  -4.584  12.219  1.00 98.50 ? 88  LYS A N   1 P81459 UNP 88  K 
+ATOM 678 C CA  . LYS A 1 88  ? -4.338  -5.075  11.057  1.00 98.50 ? 88  LYS A CA  1 P81459 UNP 88  K 
+ATOM 679 C C   . LYS A 1 88  ? -5.529  -4.172  10.721  1.00 98.50 ? 88  LYS A C   1 P81459 UNP 88  K 
+ATOM 680 C CB  . LYS A 1 88  ? -4.779  -6.527  11.311  1.00 98.50 ? 88  LYS A CB  1 P81459 UNP 88  K 
+ATOM 681 O O   . LYS A 1 88  ? -5.692  -3.821  9.559   1.00 98.50 ? 88  LYS A O   1 P81459 UNP 88  K 
+ATOM 682 C CG  . LYS A 1 88  ? -5.470  -7.157  10.088  1.00 98.50 ? 88  LYS A CG  1 P81459 UNP 88  K 
+ATOM 683 C CD  . LYS A 1 88  ? -5.903  -8.602  10.376  1.00 98.50 ? 88  LYS A CD  1 P81459 UNP 88  K 
+ATOM 684 C CE  . LYS A 1 88  ? -6.610  -9.211  9.156   1.00 98.50 ? 88  LYS A CE  1 P81459 UNP 88  K 
+ATOM 685 N NZ  . LYS A 1 88  ? -7.000  -10.628 9.386   1.00 98.50 ? 88  LYS A NZ  1 P81459 UNP 88  K 
+ATOM 686 N N   . GLY A 1 89  ? -6.305  -3.754  11.725  1.00 98.62 ? 89  GLY A N   1 P81459 UNP 89  G 
+ATOM 687 C CA  . GLY A 1 89  ? -7.457  -2.864  11.523  1.00 98.62 ? 89  GLY A CA  1 P81459 UNP 89  G 
+ATOM 688 C C   . GLY A 1 89  ? -7.069  -1.524  10.893  1.00 98.62 ? 89  GLY A C   1 P81459 UNP 89  G 
+ATOM 689 O O   . GLY A 1 89  ? -7.683  -1.096  9.926   1.00 98.62 ? 89  GLY A O   1 P81459 UNP 89  G 
+ATOM 690 N N   . GLU A 1 90  ? -5.969  -0.921  11.349  1.00 98.69 ? 90  GLU A N   1 P81459 UNP 90  E 
+ATOM 691 C CA  . GLU A 1 90  ? -5.472  0.337   10.781  1.00 98.69 ? 90  GLU A CA  1 P81459 UNP 90  E 
+ATOM 692 C C   . GLU A 1 90  ? -5.027  0.174   9.318   1.00 98.69 ? 90  GLU A C   1 P81459 UNP 90  E 
+ATOM 693 C CB  . GLU A 1 90  ? -4.329  0.845   11.667  1.00 98.69 ? 90  GLU A CB  1 P81459 UNP 90  E 
+ATOM 694 O O   . GLU A 1 90  ? -5.280  1.053   8.493   1.00 98.69 ? 90  GLU A O   1 P81459 UNP 90  E 
+ATOM 695 C CG  . GLU A 1 90  ? -3.846  2.245   11.272  1.00 98.69 ? 90  GLU A CG  1 P81459 UNP 90  E 
+ATOM 696 C CD  . GLU A 1 90  ? -2.694  2.748   12.152  1.00 98.69 ? 90  GLU A CD  1 P81459 UNP 90  E 
+ATOM 697 O OE1 . GLU A 1 90  ? -2.179  3.837   11.825  1.00 98.69 ? 90  GLU A OE1 1 P81459 UNP 90  E 
+ATOM 698 O OE2 . GLU A 1 90  ? -2.288  2.055   13.117  1.00 98.69 ? 90  GLU A OE2 1 P81459 UNP 90  E 
+ATOM 699 N N   . ARG A 1 91  ? -4.422  -0.971  8.964   1.00 98.81 ? 91  ARG A N   1 P81459 UNP 91  R 
+ATOM 700 C CA  . ARG A 1 91  ? -4.127  -1.296  7.560   1.00 98.81 ? 91  ARG A CA  1 P81459 UNP 91  R 
+ATOM 701 C C   . ARG A 1 91  ? -5.403  -1.460  6.739   1.00 98.81 ? 91  ARG A C   1 P81459 UNP 91  R 
+ATOM 702 C CB  . ARG A 1 91  ? -3.256  -2.554  7.426   1.00 98.81 ? 91  ARG A CB  1 P81459 UNP 91  R 
+ATOM 703 O O   . ARG A 1 91  ? -5.479  -0.909  5.648   1.00 98.81 ? 91  ARG A O   1 P81459 UNP 91  R 
+ATOM 704 C CG  . ARG A 1 91  ? -1.865  -2.382  8.032   1.00 98.81 ? 91  ARG A CG  1 P81459 UNP 91  R 
+ATOM 705 C CD  . ARG A 1 91  ? -0.879  -3.444  7.527   1.00 98.81 ? 91  ARG A CD  1 P81459 UNP 91  R 
+ATOM 706 N NE  . ARG A 1 91  ? -1.260  -4.838  7.836   1.00 98.81 ? 91  ARG A NE  1 P81459 UNP 91  R 
+ATOM 707 N NH1 . ARG A 1 91  ? -0.491  -4.988  10.004  1.00 98.81 ? 91  ARG A NH1 1 P81459 UNP 91  R 
+ATOM 708 N NH2 . ARG A 1 91  ? -1.105  -6.814  8.968   1.00 98.81 ? 91  ARG A NH2 1 P81459 UNP 91  R 
+ATOM 709 C CZ  . ARG A 1 91  ? -0.976  -5.524  8.931   1.00 98.81 ? 91  ARG A CZ  1 P81459 UNP 91  R 
+ATOM 710 N N   . GLN A 1 92  ? -6.406  -2.167  7.257   1.00 98.81 ? 92  GLN A N   1 P81459 UNP 92  Q 
+ATOM 711 C CA  . GLN A 1 92  ? -7.681  -2.372  6.559   1.00 98.81 ? 92  GLN A CA  1 P81459 UNP 92  Q 
+ATOM 712 C C   . GLN A 1 92  ? -8.415  -1.055  6.300   1.00 98.81 ? 92  GLN A C   1 P81459 UNP 92  Q 
+ATOM 713 C CB  . GLN A 1 92  ? -8.592  -3.296  7.380   1.00 98.81 ? 92  GLN A CB  1 P81459 UNP 92  Q 
+ATOM 714 O O   . GLN A 1 92  ? -9.018  -0.890  5.238   1.00 98.81 ? 92  GLN A O   1 P81459 UNP 92  Q 
+ATOM 715 C CG  . GLN A 1 92  ? -8.105  -4.748  7.379   1.00 98.81 ? 92  GLN A CG  1 P81459 UNP 92  Q 
+ATOM 716 C CD  . GLN A 1 92  ? -8.921  -5.634  8.310   1.00 98.81 ? 92  GLN A CD  1 P81459 UNP 92  Q 
+ATOM 717 N NE2 . GLN A 1 92  ? -9.329  -6.807  7.877   1.00 98.81 ? 92  GLN A NE2 1 P81459 UNP 92  Q 
+ATOM 718 O OE1 . GLN A 1 92  ? -9.192  -5.312  9.452   1.00 98.81 ? 92  GLN A OE1 1 P81459 UNP 92  Q 
+ATOM 719 N N   . ASP A 1 93  ? -8.374  -0.130  7.256   1.00 98.81 ? 93  ASP A N   1 P81459 UNP 93  D 
+ATOM 720 C CA  . ASP A 1 93  ? -8.950  1.207   7.121   1.00 98.81 ? 93  ASP A CA  1 P81459 UNP 93  D 
+ATOM 721 C C   . ASP A 1 93  ? -8.196  2.008   6.053   1.00 98.81 ? 93  ASP A C   1 P81459 UNP 93  D 
+ATOM 722 C CB  . ASP A 1 93  ? -8.944  1.904   8.493   1.00 98.81 ? 93  ASP A CB  1 P81459 UNP 93  D 
+ATOM 723 O O   . ASP A 1 93  ? -8.811  2.521   5.116   1.00 98.81 ? 93  ASP A O   1 P81459 UNP 93  D 
+ATOM 724 C CG  . ASP A 1 93  ? -9.892  1.266   9.521   1.00 98.81 ? 93  ASP A CG  1 P81459 UNP 93  D 
+ATOM 725 O OD1 . ASP A 1 93  ? -10.745 0.435   9.116   1.00 98.81 ? 93  ASP A OD1 1 P81459 UNP 93  D 
+ATOM 726 O OD2 . ASP A 1 93  ? -9.782  1.641   10.711  1.00 98.81 ? 93  ASP A OD2 1 P81459 UNP 93  D 
+ATOM 727 N N   . LEU A 1 94  ? -6.858  2.039   6.116   1.00 98.88 ? 94  LEU A N   1 P81459 UNP 94  L 
+ATOM 728 C CA  . LEU A 1 94  ? -6.028  2.719   5.116   1.00 98.88 ? 94  LEU A CA  1 P81459 UNP 94  L 
+ATOM 729 C C   . LEU A 1 94  ? -6.234  2.153   3.704   1.00 98.88 ? 94  LEU A C   1 P81459 UNP 94  L 
+ATOM 730 C CB  . LEU A 1 94  ? -4.551  2.648   5.542   1.00 98.88 ? 94  LEU A CB  1 P81459 UNP 94  L 
+ATOM 731 O O   . LEU A 1 94  ? -6.398  2.922   2.763   1.00 98.88 ? 94  LEU A O   1 P81459 UNP 94  L 
+ATOM 732 C CG  . LEU A 1 94  ? -3.580  3.303   4.539   1.00 98.88 ? 94  LEU A CG  1 P81459 UNP 94  L 
+ATOM 733 C CD1 . LEU A 1 94  ? -3.885  4.782   4.306   1.00 98.88 ? 94  LEU A CD1 1 P81459 UNP 94  L 
+ATOM 734 C CD2 . LEU A 1 94  ? -2.147  3.205   5.058   1.00 98.88 ? 94  LEU A CD2 1 P81459 UNP 94  L 
+ATOM 735 N N   . VAL A 1 95  ? -6.257  0.828   3.544   1.00 98.75 ? 95  VAL A N   1 P81459 UNP 95  V 
+ATOM 736 C CA  . VAL A 1 95  ? -6.484  0.177   2.243   1.00 98.75 ? 95  VAL A CA  1 P81459 UNP 95  V 
+ATOM 737 C C   . VAL A 1 95  ? -7.879  0.502   1.705   1.00 98.75 ? 95  VAL A C   1 P81459 UNP 95  V 
+ATOM 738 C CB  . VAL A 1 95  ? -6.242  -1.343  2.343   1.00 98.75 ? 95  VAL A CB  1 P81459 UNP 95  V 
+ATOM 739 O O   . VAL A 1 95  ? -8.011  0.771   0.513   1.00 98.75 ? 95  VAL A O   1 P81459 UNP 95  V 
+ATOM 740 C CG1 . VAL A 1 95  ? -6.659  -2.110  1.082   1.00 98.75 ? 95  VAL A CG1 1 P81459 UNP 95  V 
+ATOM 741 C CG2 . VAL A 1 95  ? -4.747  -1.627  2.545   1.00 98.75 ? 95  VAL A CG2 1 P81459 UNP 95  V 
+ATOM 742 N N   . ALA A 1 96  ? -8.906  0.558   2.562   1.00 98.62 ? 96  ALA A N   1 P81459 UNP 96  A 
+ATOM 743 C CA  . ALA A 1 96  ? -10.248 0.974   2.150   1.00 98.62 ? 96  ALA A CA  1 P81459 UNP 96  A 
+ATOM 744 C C   . ALA A 1 96  ? -10.271 2.425   1.642   1.00 98.62 ? 96  ALA A C   1 P81459 UNP 96  A 
+ATOM 745 C CB  . ALA A 1 96  ? -11.220 0.768   3.317   1.00 98.62 ? 96  ALA A CB  1 P81459 UNP 96  A 
+ATOM 746 O O   . ALA A 1 96  ? -10.859 2.698   0.596   1.00 98.62 ? 96  ALA A O   1 P81459 UNP 96  A 
+ATOM 747 N N   . TYR A 1 97  ? -9.583  3.339   2.335   1.00 98.81 ? 97  TYR A N   1 P81459 UNP 97  Y 
+ATOM 748 C CA  . TYR A 1 97  ? -9.427  4.714   1.865   1.00 98.81 ? 97  TYR A CA  1 P81459 UNP 97  Y 
+ATOM 749 C C   . TYR A 1 97  ? -8.664  4.792   0.543   1.00 98.81 ? 97  TYR A C   1 P81459 UNP 97  Y 
+ATOM 750 C CB  . TYR A 1 97  ? -8.746  5.575   2.932   1.00 98.81 ? 97  TYR A CB  1 P81459 UNP 97  Y 
+ATOM 751 O O   . TYR A 1 97  ? -9.139  5.439   -0.384  1.00 98.81 ? 97  TYR A O   1 P81459 UNP 97  Y 
+ATOM 752 C CG  . TYR A 1 97  ? -8.297  6.921   2.396   1.00 98.81 ? 97  TYR A CG  1 P81459 UNP 97  Y 
+ATOM 753 C CD1 . TYR A 1 97  ? -6.941  7.142   2.087   1.00 98.81 ? 97  TYR A CD1 1 P81459 UNP 97  Y 
+ATOM 754 C CD2 . TYR A 1 97  ? -9.253  7.912   2.103   1.00 98.81 ? 97  TYR A CD2 1 P81459 UNP 97  Y 
+ATOM 755 C CE1 . TYR A 1 97  ? -6.544  8.361   1.508   1.00 98.81 ? 97  TYR A CE1 1 P81459 UNP 97  Y 
+ATOM 756 C CE2 . TYR A 1 97  ? -8.856  9.136   1.532   1.00 98.81 ? 97  TYR A CE2 1 P81459 UNP 97  Y 
+ATOM 757 O OH  . TYR A 1 97  ? -7.090  10.540  0.698   1.00 98.81 ? 97  TYR A OH  1 P81459 UNP 97  Y 
+ATOM 758 C CZ  . TYR A 1 97  ? -7.494  9.365   1.245   1.00 98.81 ? 97  TYR A CZ  1 P81459 UNP 97  Y 
+ATOM 759 N N   . LEU A 1 98  ? -7.518  4.114   0.428   1.00 98.75 ? 98  LEU A N   1 P81459 UNP 98  L 
+ATOM 760 C CA  . LEU A 1 98  ? -6.729  4.112   -0.803  1.00 98.75 ? 98  LEU A CA  1 P81459 UNP 98  L 
+ATOM 761 C C   . LEU A 1 98  ? -7.562  3.603   -1.977  1.00 98.75 ? 98  LEU A C   1 P81459 UNP 98  L 
+ATOM 762 C CB  . LEU A 1 98  ? -5.464  3.256   -0.625  1.00 98.75 ? 98  LEU A CB  1 P81459 UNP 98  L 
+ATOM 763 O O   . LEU A 1 98  ? -7.548  4.230   -3.030  1.00 98.75 ? 98  LEU A O   1 P81459 UNP 98  L 
+ATOM 764 C CG  . LEU A 1 98  ? -4.382  3.889   0.265   1.00 98.75 ? 98  LEU A CG  1 P81459 UNP 98  L 
+ATOM 765 C CD1 . LEU A 1 98  ? -3.270  2.866   0.504   1.00 98.75 ? 98  LEU A CD1 1 P81459 UNP 98  L 
+ATOM 766 C CD2 . LEU A 1 98  ? -3.765  5.133   -0.379  1.00 98.75 ? 98  LEU A CD2 1 P81459 UNP 98  L 
+ATOM 767 N N   . LYS A 1 99  ? -8.336  2.527   -1.791  1.00 98.25 ? 99  LYS A N   1 P81459 UNP 99  K 
+ATOM 768 C CA  . LYS A 1 99  ? -9.225  2.010   -2.836  1.00 98.25 ? 99  LYS A CA  1 P81459 UNP 99  K 
+ATOM 769 C C   . LYS A 1 99  ? -10.221 3.073   -3.288  1.00 98.25 ? 99  LYS A C   1 P81459 UNP 99  K 
+ATOM 770 C CB  . LYS A 1 99  ? -9.912  0.724   -2.355  1.00 98.25 ? 99  LYS A CB  1 P81459 UNP 99  K 
+ATOM 771 O O   . LYS A 1 99  ? -10.375 3.279   -4.480  1.00 98.25 ? 99  LYS A O   1 P81459 UNP 99  K 
+ATOM 772 C CG  . LYS A 1 99  ? -10.612 0.027   -3.528  1.00 98.25 ? 99  LYS A CG  1 P81459 UNP 99  K 
+ATOM 773 C CD  . LYS A 1 99  ? -11.152 -1.352  -3.138  1.00 98.25 ? 99  LYS A CD  1 P81459 UNP 99  K 
+ATOM 774 C CE  . LYS A 1 99  ? -11.812 -1.958  -4.381  1.00 98.25 ? 99  LYS A CE  1 P81459 UNP 99  K 
+ATOM 775 N NZ  . LYS A 1 99  ? -12.356 -3.315  -4.137  1.00 98.25 ? 99  LYS A NZ  1 P81459 UNP 99  K 
+ATOM 776 N N   . SER A 1 100 ? -10.844 3.788   -2.355  1.00 97.94 ? 100 SER A N   1 P81459 UNP 100 S 
+ATOM 777 C CA  . SER A 1 100 ? -11.784 4.861   -2.694  1.00 97.94 ? 100 SER A CA  1 P81459 UNP 100 S 
+ATOM 778 C C   . SER A 1 100 ? -11.124 6.090   -3.325  1.00 97.94 ? 100 SER A C   1 P81459 UNP 100 S 
+ATOM 779 C CB  . SER A 1 100 ? -12.527 5.301   -1.434  1.00 97.94 ? 100 SER A CB  1 P81459 UNP 100 S 
+ATOM 780 O O   . SER A 1 100 ? -11.765 6.757   -4.123  1.00 97.94 ? 100 SER A O   1 P81459 UNP 100 S 
+ATOM 781 O OG  . SER A 1 100 ? -13.490 6.288   -1.740  1.00 97.94 ? 100 SER A OG  1 P81459 UNP 100 S 
+ATOM 782 N N   . ALA A 1 101 ? -9.902  6.438   -2.923  1.00 98.31 ? 101 ALA A N   1 P81459 UNP 101 A 
+ATOM 783 C CA  . ALA A 1 101 ? -9.275  7.715   -3.267  1.00 98.31 ? 101 ALA A CA  1 P81459 UNP 101 A 
+ATOM 784 C C   . ALA A 1 101 ? -8.356  7.653   -4.495  1.00 98.31 ? 101 ALA A C   1 P81459 UNP 101 A 
+ATOM 785 C CB  . ALA A 1 101 ? -8.520  8.214   -2.031  1.00 98.31 ? 101 ALA A CB  1 P81459 UNP 101 A 
+ATOM 786 O O   . ALA A 1 101 ? -7.904  8.695   -4.957  1.00 98.31 ? 101 ALA A O   1 P81459 UNP 101 A 
+ATOM 787 N N   . THR A 1 102 ? -8.040  6.450   -4.978  1.00 98.31 ? 102 THR A N   1 P81459 UNP 102 T 
+ATOM 788 C CA  . THR A 1 102 ? -7.124  6.218   -6.109  1.00 98.31 ? 102 THR A CA  1 P81459 UNP 102 T 
+ATOM 789 C C   . THR A 1 102 ? -7.799  5.548   -7.306  1.00 98.31 ? 102 THR A C   1 P81459 UNP 102 T 
+ATOM 790 C CB  . THR A 1 102 ? -5.887  5.410   -5.687  1.00 98.31 ? 102 THR A CB  1 P81459 UNP 102 T 
+ATOM 791 O O   . THR A 1 102 ? -7.099  5.078   -8.206  1.00 98.31 ? 102 THR A O   1 P81459 UNP 102 T 
+ATOM 792 C CG2 . THR A 1 102 ? -5.089  6.074   -4.563  1.00 98.31 ? 102 THR A CG2 1 P81459 UNP 102 T 
+ATOM 793 O OG1 . THR A 1 102 ? -6.200  4.105   -5.257  1.00 98.31 ? 102 THR A OG1 1 P81459 UNP 102 T 
+ATOM 794 N N   . SER A 1 103 ? -9.132  5.472   -7.282  1.00 87.56 ? 103 SER A N   1 P81459 UNP 103 S 
+ATOM 795 C CA  . SER A 1 103 ? -9.972  4.943   -8.361  1.00 87.56 ? 103 SER A CA  1 P81459 UNP 103 S 
+ATOM 796 C C   . SER A 1 103 ? -10.649 6.071   -9.113  1.00 87.56 ? 103 SER A C   1 P81459 UNP 103 S 
+ATOM 797 C CB  . SER A 1 103 ? -11.077 4.035   -7.839  1.00 87.56 ? 103 SER A CB  1 P81459 UNP 103 S 
+ATOM 798 O O   . SER A 1 103 ? -11.120 6.997   -8.413  1.00 87.56 ? 103 SER A O   1 P81459 UNP 103 S 
+ATOM 799 O OG  . SER A 1 103 ? -10.553 2.971   -7.071  1.00 87.56 ? 103 SER A OG  1 P81459 UNP 103 S 
+ATOM 800 O OXT . SER A 1 103 ? -10.748 5.919   -10.345 1.00 87.56 ? 103 SER A OXT 1 P81459 UNP 103 S 
+#

@@ -1,0 +1,17 @@
+check_id,fixture,expected,observed,status,notes
+F01,analytical starting label 0,occupancy at time zero equals 0,pass,pass,public two-state boundary
+F02,analytical starting label 1,occupancy at time zero equals 1,pass,pass,public two-state boundary
+F03,analytic equilibrium,occupancy approaches one half,pass,pass,both initial states
+F04,scaled schedule invariance,common scaled u gives same expected occupancy,pass,pass,three relaxation times and both labels
+F05,independent integration,RK4 fixture agrees with analytic formula to 1e-12,pass,pass,standard-library independent arithmetic
+F06,invalid label/time/tau,invalid values raise ValueError,pass,pass,including missing occupancy
+F07,rounded tie,rounded label templates can tie at one half,pass,pass,u=5 and two decimals
+F08,late saturation,float64 late value can tie at one half,pass,pass,u=100
+F09,fixture sidecar round trip,synthetic bit stream recovered exactly,pass,pass,no study structure used
+F10,wrong HMAC key,synthetic fixture rejected,pass,pass,public reader boundary
+F11,mismatched host,synthetic fixture rejected,pass,pass,public reader boundary
+F12,missing sidecar,erasure is retained and frame remains incomplete,pass,pass,public reader boundary
+F13,seeded paired noise,repeated generator with seed 157159 yields identical draw arrays,pass,pass,verified in analysis runner
+F14,duplicate attempt IDs,message-host and draw-setting IDs are unique,pass,pass,verified after generation
+F15,missing experiment arm,required absolute and scaled arms are both present,pass,pass,verified after generation
+F16,interrupted write fixture,a partial file is not accepted as a completed artifact,pass,pass,documentary file-state check; production outputs are hashed after close

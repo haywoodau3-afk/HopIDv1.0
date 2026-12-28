@@ -1,0 +1,31 @@
+true_distance_A,clock,view,occupancy_rate_scale_identifiable,timestamp_rate_scale_identifiable,timestamp_candidate_count,timestamp_decoded_distance_A,note
+4,absolute,occupancy_only,true,false,,,absolute schedule timestamps are shared across rates
+4,absolute,occupancy_plus_physical_timestamps,true,false,5,,absolute schedule timestamps are shared across rates
+4,absolute,physical_timestamps_only,false,false,5,,absolute schedule timestamps are shared across rates
+4,scaled,occupancy_only,false,false,,,relative schedule timestamps carry the assumed tau by construction
+4,scaled,occupancy_plus_physical_timestamps,false,true,1,4,relative schedule timestamps carry the assumed tau by construction
+4,scaled,physical_timestamps_only,false,true,1,4,relative schedule timestamps carry the assumed tau by construction
+5,absolute,occupancy_only,true,false,,,absolute schedule timestamps are shared across rates
+5,absolute,occupancy_plus_physical_timestamps,true,false,5,,absolute schedule timestamps are shared across rates
+5,absolute,physical_timestamps_only,false,false,5,,absolute schedule timestamps are shared across rates
+5,scaled,occupancy_only,false,false,,,relative schedule timestamps carry the assumed tau by construction
+5,scaled,occupancy_plus_physical_timestamps,false,true,1,5,relative schedule timestamps carry the assumed tau by construction
+5,scaled,physical_timestamps_only,false,true,1,5,relative schedule timestamps carry the assumed tau by construction
+6,absolute,occupancy_only,true,false,,,absolute schedule timestamps are shared across rates
+6,absolute,occupancy_plus_physical_timestamps,true,false,5,,absolute schedule timestamps are shared across rates
+6,absolute,physical_timestamps_only,false,false,5,,absolute schedule timestamps are shared across rates
+6,scaled,occupancy_only,false,false,,,relative schedule timestamps carry the assumed tau by construction
+6,scaled,occupancy_plus_physical_timestamps,false,true,1,6,relative schedule timestamps carry the assumed tau by construction
+6,scaled,physical_timestamps_only,false,true,1,6,relative schedule timestamps carry the assumed tau by construction
+8,absolute,occupancy_only,true,false,,,absolute schedule timestamps are shared across rates
+8,absolute,occupancy_plus_physical_timestamps,true,false,5,,absolute schedule timestamps are shared across rates
+8,absolute,physical_timestamps_only,false,false,5,,absolute schedule timestamps are shared across rates
+8,scaled,occupancy_only,false,false,,,relative schedule timestamps carry the assumed tau by construction
+8,scaled,occupancy_plus_physical_timestamps,false,true,1,8,relative schedule timestamps carry the assumed tau by construction
+8,scaled,physical_timestamps_only,false,true,1,8,relative schedule timestamps carry the assumed tau by construction
+10,absolute,occupancy_only,true,false,,,absolute schedule timestamps are shared across rates
+10,absolute,occupancy_plus_physical_timestamps,true,false,5,,absolute schedule timestamps are shared across rates
+10,absolute,physical_timestamps_only,false,false,5,,absolute schedule timestamps are shared across rates
+10,scaled,occupancy_only,false,false,,,relative schedule timestamps carry the assumed tau by construction
+10,scaled,occupancy_plus_physical_timestamps,false,true,1,10,relative schedule timestamps carry the assumed tau by construction
+10,scaled,physical_timestamps_only,false,true,1,10,relative schedule timestamps carry the assumed tau by construction

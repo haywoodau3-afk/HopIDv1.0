@@ -1,0 +1,9 @@
+design_id,ticket,arm,settings,paired_unit,planned_count,primary_endpoint,notes
+clock_absolute,T159,absolute,5 distances × 2 labels × 64 fixed physical times,setting and draw,320 deterministic vectors,rate and bit separability,all rates share t_abs based on 5 A reference tau
+clock_scaled,T159,scaled,5 distances × 2 labels × 64 scaled times,setting and draw,320 deterministic vectors,scaled-only rate collision,each trace uses t=u*tau(d)
+clock_views,T159,views,occupancy only; occupancy plus timestamps; timestamps only,rate and label setting,3 reader views,source of rate information,timestamps are metadata and can encode tau
+reader_scalar,T160,scalar,zero-based index 32,paired noise draw,160000 paired draws,accuracy coverage and cost,same trace realization as full reader
+reader_full,T160,full,all 64 observations,paired noise draw,160000 paired draws,accuracy coverage rate-grid decisions,mean signed displacement for label; declared 5-point grid for rate
+sensitivity,T161,crossed,5 distances × 2 clocks × 4 precisions × 4 noise SD × 2 labels × 500 draws,draw nested within setting,160000 draw cells,accuracy coverage rate-grid accuracy and paired differences,noise SD is illustrative not calibrated
+transport,T162,AES-GCM message frame,5 messages × 5 prior-exposed hosts,one message-host pair,25 clean attempts,exact plaintext recovery and control rejection,14-byte payload; no compression or ECC
+transport_controls,T162,negative controls,wrong HMAC key; wrong host; first record absent,paired with each clean attempt,75 controls,auth or decode failure,control rows are not counted as clean message attempts

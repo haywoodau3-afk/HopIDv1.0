@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "bytes": 952,
+      "path": "reports/hopID/ticket-61/evidence/e8-audit.json",
+      "sha256": "3a9a0b34c9243274528931361976bfb70fcfea909b0c3bf27f588485879dc83a"
+    },
+    {
+      "bytes": 40397,
+      "path": "reports/hopID/ticket-61/evidence/e8-results.json",
+      "sha256": "de8f9b10d7d6ab724aebc4b855bbec18ec11fbdfd5b4eaa641fd195a2648cc5f"
+    },
+    {
+      "bytes": 6323,
+      "path": "reports/hopID/ticket-61/evidence/frozen-protocol.json",
+      "sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4"
+    },
+    {
+      "bytes": 6323,
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/frozen-protocol.json",
+      "sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4"
+    },
+    {
+      "bytes": 67568,
+      "path": "reports/hopID/ticket-68/development-comparison-v2.json",
+      "sha256": "008db9dc1fb2d4b9e1cf23a7f4a7844cfc88a52c3e0b6db27ffd414ac4808a9d"
+    },
+    {
+      "bytes": 7924,
+      "path": "reports/hopID/ticket-68/development-protocol-v2.json",
+      "sha256": "4241ea8718755aca6f846e6290b1c14fcf1c4a8d52e8a5eca6085081f1e8aad9"
+    },
+    {
+      "bytes": 4078,
+      "path": "reports/hopID/ticket-108/e8-replay.csv",
+      "sha256": "73280d0161b7c5dc22a5cb545e72f426df4fb47de4af77e212d48f580b45b579"
+    },
+    {
+      "bytes": 3168,
+      "path": "reports/hopID/ticket-108/carrier-comparison.csv",
+      "sha256": "b890ffe162a0c32f8185a312ea21c8c25db958a622ad1d0a29507f7179fa44f5"
+    },
+    {
+      "bytes": 8357,
+      "path": "reports/hopID/ticket-108/replay-review.md",
+      "sha256": "c7587f9ca8a47181f90c25ee3e14ab48e718a247bc1921e0fa3a722e3fa73887"
+    },
+    {
+      "bytes": 14648,
+      "path": "reports/hopID/ticket-135/history.csv",
+      "sha256": "c3e249bf697326f9fb638f9b8dec297fb2710ea65599694930aec6f41d0f35a4"
+    }
+  ],
+  "purpose": "T154 source inventory only; not a new E8 run",
+  "schema_version": 1
+}

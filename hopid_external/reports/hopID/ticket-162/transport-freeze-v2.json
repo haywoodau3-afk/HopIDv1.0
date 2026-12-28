@@ -1,0 +1,68 @@
+{
+  "amendment_reason": "add the matched static companion required by T162; preserve the already observed v1 wave",
+  "clean_attempts_per_carrier": 25,
+  "files": [
+    {
+      "bytes": 2232,
+      "path": "reports/hopID/ticket-162/transport-amendment-v2.md",
+      "sha256": "a18cfd0e8e2e34d14831ad00b7993957d30222a03fde930343fc52302a91f7c6"
+    },
+    {
+      "bytes": 8346,
+      "path": "reports/hopID/ticket-162/transport-attempts.csv",
+      "sha256": "35a03342e48b40e0e9bdfc8fbe6298f10dbace6cfa01da87b7b1bc9bac8b1088"
+    },
+    {
+      "bytes": 4566,
+      "path": "reports/hopID/ticket-162/transport-summary.json",
+      "sha256": "ad6e901f25b7b45e0db78a84fd6393b16ece9c382cab18921bb21512863954dd"
+    },
+    {
+      "bytes": 10080,
+      "path": "reports/hopID/ticket-153/run_transport_pair_v2.py",
+      "sha256": "fcfbe7c635c5393cff0d1561232e9b37906ff89775cff7c45f43a1d742a3b3e8"
+    },
+    {
+      "bytes": 3382,
+      "path": "reports/hopID/ticket-153/static_carrier.py",
+      "sha256": "a9c5c0fbfbaba8162d22520f91e680a71ddffe3a80d2b4b10911b70acbe7ef96"
+    },
+    {
+      "bytes": 1154,
+      "path": "reports/hopID/ticket-153/tests/test_static_carrier.py",
+      "sha256": "4ad293ba661e67e811f0eb60981798991eade06acc37e2c278a04dfa14c0f722"
+    },
+    {
+      "bytes": 2370,
+      "path": "reports/hopID/ticket-157/freeze.json",
+      "sha256": "8dffcdcb080fbdac137ab50cab16385279a845c84591ba43a986a49ed814003c"
+    },
+    {
+      "bytes": 6323,
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/frozen-protocol.json",
+      "sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4"
+    },
+    {
+      "bytes": 34279,
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/run_e8.py",
+      "sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de"
+    },
+    {
+      "bytes": 3622,
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/structure.py",
+      "sha256": "44af7151f0791f8c6b39a6c785ba5a355c6b9639a98f3f736e4fead345fa9366"
+    },
+    {
+      "bytes": 10252,
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/watermark.py",
+      "sha256": "8ea228bb0c4eaef5b25a35296212c8f90abc61789800805daca9779035c4fdf0"
+    }
+  ],
+  "frozen_before_v2_outcome_generation": true,
+  "keys_saved": false,
+  "manifest_sha256": "d089b29f8fe8c45f0f247dc57fa43f1a1ff91b93ff70a743d53d27be29413388",
+  "negative_controls_per_carrier": 75,
+  "new_v2_pairs": 25,
+  "protocol_version": "hopID-T162-transport-v2",
+  "schema_version": 1
+}

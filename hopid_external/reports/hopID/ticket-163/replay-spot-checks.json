@@ -1,0 +1,208 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "T155 reference cases recomputed from independent formula",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "all T159 figure points recomputed independently",
+      "expected": "<=1e-11",
+      "observed": 7.691625114603085e-13,
+      "passed": true
+    },
+    {
+      "check": "T159 scaled-trace collision",
+      "expected": "<=1e-12",
+      "observed": 0.0,
+      "passed": true
+    },
+    {
+      "check": "T159 view-level information flags",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "T160/T161 draw ledger count and unique keys",
+      "expected": {
+        "duplicates": 0,
+        "rows": 160000
+      },
+      "observed": {
+        "duplicates": 0,
+        "rows": 160000
+      },
+      "passed": true
+    },
+    {
+      "check": "T160/T161 saved binary decisions",
+      "expected": {
+        "full": 160000,
+        "scalar": 160000
+      },
+      "observed": {
+        "full": 160000,
+        "scalar": 160000
+      },
+      "passed": true
+    },
+    {
+      "check": "T160 paired discordance recomputed from reader rows",
+      "errors": [],
+      "expected": {
+        "cells": 320,
+        "errors": 0
+      },
+      "observed": {
+        "cells": 320,
+        "errors": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "T161 sensitivity cells and conditional intervals reconstructed from draws",
+      "errors": [],
+      "expected": {
+        "cells": 320,
+        "errors": 0
+      },
+      "observed": {
+        "cells": 320,
+        "errors": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "T160 template summaries reconstructed from paired template rows",
+      "errors": [],
+      "expected": {
+        "cells": 320,
+        "errors": 0
+      },
+      "observed": {
+        "cells": 320,
+        "errors": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "T161 one-factor controls reconstructed from draw ledger",
+      "errors": [],
+      "expected": {
+        "errors": 0,
+        "rows": 16
+      },
+      "observed": {
+        "errors": 0,
+        "rows": 16
+      },
+      "passed": true
+    },
+    {
+      "check": "T160/T161 plotted summary tables reconstructed from source rows",
+      "errors": [],
+      "expected": {
+        "figure2a_errors": 0,
+        "figure2b_equal": true
+      },
+      "observed": {
+        "figure2a_errors": 0,
+        "figure2b_equal": true
+      },
+      "passed": true
+    },
+    {
+      "check": "T160 aggregate timing costs reconstructed from per-cell timings",
+      "errors": [],
+      "expected": {
+        "errors": 0,
+        "reader_costs": 4
+      },
+      "observed": {
+        "errors": 0,
+        "reader_costs": 4
+      },
+      "passed": true
+    },
+    {
+      "check": "T162 reader uncertainty, disagreement, timing and array sizes reconstructed",
+      "errors": [],
+      "expected": {
+        "errors": 0,
+        "rows": 8
+      },
+      "observed": {
+        "errors": 0,
+        "rows": 8
+      },
+      "passed": true
+    },
+    {
+      "check": "T162 v1 transport wave",
+      "expected": {
+        "all_pass": true,
+        "controls": 75,
+        "pairs": 25
+      },
+      "observed": {
+        "controls": 75,
+        "pairs": 25
+      },
+      "passed": true
+    },
+    {
+      "check": "T162 v2 matched carrier wave",
+      "expected": {
+        "all_pass": true,
+        "controls": 150,
+        "pairs": 25
+      },
+      "observed": {
+        "controls": 150,
+        "pairs": 25
+      },
+      "passed": true
+    },
+    {
+      "check": "T162 response reader uncertainty and resource summary",
+      "expected": {
+        "correct_draws_per_row": [
+          80000
+        ],
+        "readers_per_clock": 4,
+        "rows": 8
+      },
+      "observed": {
+        "correct_draws_per_row": [
+          80000
+        ],
+        "readers_per_clock": 4,
+        "rows": 8
+      },
+      "passed": true
+    },
+    {
+      "check": "freeze manifest reports/hopID/ticket-157/freeze.json",
+      "expected": "118acf88bb5a8d41b034250946a3529d1baa232fd225cbc9afe6e4ea3d093562",
+      "observed": "118acf88bb5a8d41b034250946a3529d1baa232fd225cbc9afe6e4ea3d093562",
+      "passed": true
+    },
+    {
+      "check": "freeze manifest reports/hopID/ticket-162/transport-freeze-v2.json",
+      "expected": "d089b29f8fe8c45f0f247dc57fa43f1a1ff91b93ff70a743d53d27be29413388",
+      "observed": "d089b29f8fe8c45f0f247dc57fa43f1a1ff91b93ff70a743d53d27be29413388",
+      "passed": true
+    },
+    {
+      "check": "T154 source digests",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    }
+  ],
+  "review_mode": "independent standard-library replay and ledger recount",
+  "schema_version": 1
+}

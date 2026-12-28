@@ -1,0 +1,71 @@
+{
+  "released_at": "2026-12-26T06:42:18.433680+00:00",
+  "roster": {
+    "commitment": "60642079c9339d243d2a7cd07e4dbcab7f26edd4200af227b235b27d30078460",
+    "exclusions": {
+      "exposed_sequence": 16,
+      "roster_full": 12
+    },
+    "independence": "requires independent inventory and access audit",
+    "requested": 4,
+    "roster": [
+      {
+        "accession": "1YES",
+        "group": "1YES",
+        "sequence": "DQPMEEEEVETFAFQAEIAQLMSLIINTFYSNKEIFLRELISNSSDALDKIRYETLTDPSKLDSGKELHINLIPNKQDRTLTIVDTGIGMTKADLINNLGTIAKSGTKAFMEALQAGADISMIGQFGVGFYSAYLVAEKVTVITKHNDDEQYAWESSAGGSFTVRTDTGEPMGRGTKVILHLKEDQTEYLEERRIKEIVKKHSQFIGYPITLFVEKERDKEVSDDEAE",
+        "source_sha256": "62714683d1d1895a10e7f1e8a832c0187e3aade8a778b25350d5d7440f7c8868"
+      },
+      {
+        "accession": "1FBH",
+        "group": "1FBH",
+        "sequence": "TDQAAFDTNIVTLTRFVMEQGRKARGTGEMTQLLNSLCTAVKAISTAVRKAGIAHLYGIAGSTNVTGDQVKKLDVLSNDLVINVLKSSFATCVLVTEEDKNAIIVEPEKRGKYVVCFDPLDGSSNIDCLVSIGTIFGIYRKNSTDEPSEKDALQPGRNLVAAGYALYGSATMLVLAMVNGVNCFMLDPAIGEFILVDRNVKIKKKGSIYSINEGYAKEFDPAITEYIQRKKFPPDNSAPYGARYVGSMVADVHRTLVYGGIFMYPANKKSPKGKLRLLYECNPMAYVMEKAGGLATTGKEAVLDIVPTDIHQRAPIILGSPEDVTELLEIYQKHA",
+        "source_sha256": "1f2af0fcd37d24abc5369da98b7603cf820a7461afbcd5e6e499b8de047d3808"
+      },
+      {
+        "accession": "2ST1",
+        "group": "2ST1",
+        "sequence": "AQSVPYGVSQIKAPALHSQGYTGSNVKVAVIDSGIDSSHPDLKVAGGASMVPSETNPFQDNNSHGTHVAGTVAALNNSIGVLGVAPSASLYAVKVLGADGSGQYSWIINGIEWAIANNMDVINMSLGGPSGSAALKAAVDKAVASGVVVVAAAGNEGTSGSSSTVGYPGKYPSVIAVGAVDSSNQRASFSSVGPELDVMAPGVSIQSTLPGNKYGAYNGTSMASPHVAGAAALILSKHPNWTNTQVRSSLENTTTKLGDSFYYGKGLINVQAAAQ",
+        "source_sha256": "153dd5201c3956918043a0394ded235a02e61a2c1e2d38e63ab34064cba94c84"
+      },
+      {
+        "accession": "1QDV",
+        "group": "1QDV",
+        "sequence": "ERVVINISGLRFETQLKTLAQFPETLLGDPKKRMRYFDPLRNEYFFDRNRPSFDAILYYYQSGGRLRRPVNVPLDIFSEEIRFYELGEEAMEMFREDEG",
+        "source_sha256": "034dbfa5d3b86dd5beaad7d792a7fa8381e3b19355ecf717cf83494234b60a7c"
+      }
+    ],
+    "shortfall": 0
+  },
+  "source_urls": {
+    "1YES": "https://files.rcsb.org/download/1YES.cif",
+    "1FBH": "https://files.rcsb.org/download/1FBH.cif",
+    "2ST1": "https://files.rcsb.org/download/2ST1.cif",
+    "1QDV": "https://files.rcsb.org/download/1QDV.cif"
+  },
+  "local_audit": {
+    "unique_files": 31,
+    "parse_failures": 0,
+    "chain_records": 60
+  },
+  "inventory_matches_reservation": false,
+  "sequence_collisions": [
+    [
+      "1YES",
+      "historical"
+    ],
+    [
+      "1FBH",
+      "historical"
+    ],
+    [
+      "2ST1",
+      "historical"
+    ],
+    [
+      "1QDV",
+      "historical"
+    ]
+  ],
+  "independence": "provisional; external exposure history not independently verified",
+  "classification": "exploratory"
+}

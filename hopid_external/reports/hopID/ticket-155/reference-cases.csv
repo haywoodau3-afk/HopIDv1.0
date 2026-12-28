@@ -1,0 +1,9 @@
+case,initial_b,forward_rate_s-1,reverse_rate_s-1,physical_time_s,scaled_u,expected_p_state1,interpretation
+equal-rate-start-0,0,1,1,0,0,0,initial state
+equal-rate-start-1,1,1,1,0,0,1,initial state
+equal-rate-equilibrium,0,1,1,100,200,0.5,late-time limit
+equal-rate-scaled-rate-a,1,1,1,0.1,0.2,0.9093653765,scaled model A
+equal-rate-scaled-rate-b,1,5,5,0.02,0.2,0.9093653765,common rate scaling preserves normalized occupancy
+unequal-rate-ratio,0,2,1,0.2,0.6,0.3007922426,rate ratio changes stationary occupancy
+unequal-common-scale,0,20,10,0.02,0.6,0.3007922426,common rate scaling still collides after relaxation scaling
+precision-tie-d2,0,1,1,2.5,5,0.5,rounding to two decimals erases the two-label gap

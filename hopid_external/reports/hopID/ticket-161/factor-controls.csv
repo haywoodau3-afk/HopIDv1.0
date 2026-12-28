@@ -1,0 +1,17 @@
+control_type,level,distance_A,clock,precision,noise_sd,draws,scalar_correct,full_correct,scalar_abstentions,full_abstentions,scalar_rate_correct_unique,full_rate_correct_unique,scalar_rate_ties,full_rate_ties
+baseline,d=5;scaled;float64;noise=0,5,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+distance,4,4,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+distance,5,5,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+distance,6,6,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+distance,8,8,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+distance,10,10,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+clock,absolute,5,absolute,float64,0,1000,1000,1000,0,0,1000,1000,0,0
+clock,scaled,5,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+precision,float64,5,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+precision,6,5,scaled,6,0,1000,1000,1000,0,0,0,0,1000,1000
+precision,4,5,scaled,4,0,1000,1000,1000,0,0,0,0,1000,1000
+precision,2,5,scaled,2,0,1000,1000,1000,0,0,0,0,1000,1000
+noise,0,5,scaled,float64,0,1000,1000,1000,0,0,0,0,1000,1000
+noise,0.005,5,scaled,float64,0.005,1000,1000,1000,0,0,0,0,1000,1000
+noise,0.02,5,scaled,float64,0.02,1000,1000,1000,0,0,0,0,1000,1000
+noise,0.05,5,scaled,float64,0.05,1000,1000,1000,0,0,0,0,1000,1000

@@ -1,0 +1,11336 @@
+{
+  "1HRC": {
+    "source": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1HRC.pdb",
+    "sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+    "description": "Horse heart cytochrome c",
+    "source_revision": "REVDAT   6   12-AUG-26 1HRC    1       COMPND FORMUL",
+    "model": "first",
+    "assembly": "deposited asymmetric unit",
+    "exposure": "development",
+    "chains": [
+      "A"
+    ],
+    "atom_count": 993,
+    "polymer_residues": 104,
+    "eligible_chi1_residues": [
+      [
+        "A",
+        3,
+        ""
+      ],
+      [
+        "A",
+        9,
+        ""
+      ],
+      [
+        "A",
+        11,
+        ""
+      ],
+      [
+        "A",
+        19,
+        ""
+      ],
+      [
+        "A",
+        20,
+        ""
+      ],
+      [
+        "A",
+        32,
+        ""
+      ],
+      [
+        "A",
+        47,
+        ""
+      ],
+      [
+        "A",
+        57,
+        ""
+      ],
+      [
+        "A",
+        58,
+        ""
+      ],
+      [
+        "A",
+        63,
+        ""
+      ],
+      [
+        "A",
+        64,
+        ""
+      ],
+      [
+        "A",
+        75,
+        ""
+      ],
+      [
+        "A",
+        89,
+        ""
+      ],
+      [
+        "A",
+        95,
+        ""
+      ],
+      [
+        "A",
+        98,
+        ""
+      ],
+      [
+        "A",
+        102,
+        ""
+      ]
+    ],
+    "protected_residues": [
+      [
+        "A",
+        0,
+        ""
+      ],
+      [
+        "A",
+        1,
+        ""
+      ],
+      [
+        "A",
+        13,
+        ""
+      ],
+      [
+        "A",
+        14,
+        ""
+      ],
+      [
+        "A",
+        17,
+        ""
+      ],
+      [
+        "A",
+        18,
+        ""
+      ],
+      [
+        "A",
+        28,
+        ""
+      ],
+      [
+        "A",
+        29,
+        ""
+      ],
+      [
+        "A",
+        30,
+        ""
+      ],
+      [
+        "A",
+        35,
+        ""
+      ],
+      [
+        "A",
+        40,
+        ""
+      ],
+      [
+        "A",
+        41,
+        ""
+      ],
+      [
+        "A",
+        42,
+        ""
+      ],
+      [
+        "A",
+        46,
+        ""
+      ],
+      [
+        "A",
+        48,
+        ""
+      ],
+      [
+        "A",
+        49,
+        ""
+      ],
+      [
+        "A",
+        52,
+        ""
+      ],
+      [
+        "A",
+        59,
+        ""
+      ],
+      [
+        "A",
+        67,
+        ""
+      ],
+      [
+        "A",
+        68,
+        ""
+      ],
+      [
+        "A",
+        78,
+        ""
+      ],
+      [
+        "A",
+        79,
+        ""
+      ],
+      [
+        "A",
+        80,
+        ""
+      ],
+      [
+        "A",
+        81,
+        ""
+      ],
+      [
+        "A",
+        82,
+        ""
+      ],
+      [
+        "A",
+        85,
+        ""
+      ],
+      [
+        "A",
+        92,
+        ""
+      ],
+      [
+        "A",
+        94,
+        ""
+      ],
+      [
+        "A",
+        105,
+        ""
+      ]
+    ],
+    "protection_reasons": [
+      {
+        "residue": [
+          "A",
+          0,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          1,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          13,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          14,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          17,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          18,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          28,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          29,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          30,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          35,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          40,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          41,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          42,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          46,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          48,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          49,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          52,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          59,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          67,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          68,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          78,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          79,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          80,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          81,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          82,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          85,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          92,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          94,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          105,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link"
+        ]
+      }
+    ],
+    "screen_protocol": "Single chi1 edits, 0 then -5,+5,-10,+10,-15,+15 degrees; residue-key order. No combined edits.",
+    "validator": "Heavy-atom overlap >0.6 \u00c5; adjacent polymer residues excluded. Staggered chi1 within 40 degrees. Bond 0.01 \u00c5 and angle 1 degree tolerances.",
+    "coordination_note": null,
+    "polymer_positions": [
+      {
+        "author": [
+          "A",
+          1,
+          ""
+        ],
+        "position": 2
+      },
+      {
+        "author": [
+          "A",
+          2,
+          ""
+        ],
+        "position": 3
+      },
+      {
+        "author": [
+          "A",
+          3,
+          ""
+        ],
+        "position": 4
+      },
+      {
+        "author": [
+          "A",
+          4,
+          ""
+        ],
+        "position": 5
+      },
+      {
+        "author": [
+          "A",
+          5,
+          ""
+        ],
+        "position": 6
+      },
+      {
+        "author": [
+          "A",
+          6,
+          ""
+        ],
+        "position": 7
+      },
+      {
+        "author": [
+          "A",
+          7,
+          ""
+        ],
+        "position": 8
+      },
+      {
+        "author": [
+          "A",
+          8,
+          ""
+        ],
+        "position": 9
+      },
+      {
+        "author": [
+          "A",
+          9,
+          ""
+        ],
+        "position": 10
+      },
+      {
+        "author": [
+          "A",
+          10,
+          ""
+        ],
+        "position": 11
+      },
+      {
+        "author": [
+          "A",
+          11,
+          ""
+        ],
+        "position": 12
+      },
+      {
+        "author": [
+          "A",
+          12,
+          ""
+        ],
+        "position": 13
+      },
+      {
+        "author": [
+          "A",
+          13,
+          ""
+        ],
+        "position": 14
+      },
+      {
+        "author": [
+          "A",
+          14,
+          ""
+        ],
+        "position": 15
+      },
+      {
+        "author": [
+          "A",
+          15,
+          ""
+        ],
+        "position": 16
+      },
+      {
+        "author": [
+          "A",
+          16,
+          ""
+        ],
+        "position": 17
+      },
+      {
+        "author": [
+          "A",
+          17,
+          ""
+        ],
+        "position": 18
+      },
+      {
+        "author": [
+          "A",
+          18,
+          ""
+        ],
+        "position": 19
+      },
+      {
+        "author": [
+          "A",
+          19,
+          ""
+        ],
+        "position": 20
+      },
+      {
+        "author": [
+          "A",
+          20,
+          ""
+        ],
+        "position": 21
+      },
+      {
+        "author": [
+          "A",
+          21,
+          ""
+        ],
+        "position": 22
+      },
+      {
+        "author": [
+          "A",
+          22,
+          ""
+        ],
+        "position": 23
+      },
+      {
+        "author": [
+          "A",
+          23,
+          ""
+        ],
+        "position": 24
+      },
+      {
+        "author": [
+          "A",
+          24,
+          ""
+        ],
+        "position": 25
+      },
+      {
+        "author": [
+          "A",
+          25,
+          ""
+        ],
+        "position": 26
+      },
+      {
+        "author": [
+          "A",
+          26,
+          ""
+        ],
+        "position": 27
+      },
+      {
+        "author": [
+          "A",
+          27,
+          ""
+        ],
+        "position": 28
+      },
+      {
+        "author": [
+          "A",
+          28,
+          ""
+        ],
+        "position": 29
+      },
+      {
+        "author": [
+          "A",
+          29,
+          ""
+        ],
+        "position": 30
+      },
+      {
+        "author": [
+          "A",
+          30,
+          ""
+        ],
+        "position": 31
+      },
+      {
+        "author": [
+          "A",
+          31,
+          ""
+        ],
+        "position": 32
+      },
+      {
+        "author": [
+          "A",
+          32,
+          ""
+        ],
+        "position": 33
+      },
+      {
+        "author": [
+          "A",
+          33,
+          ""
+        ],
+        "position": 34
+      },
+      {
+        "author": [
+          "A",
+          34,
+          ""
+        ],
+        "position": 35
+      },
+      {
+        "author": [
+          "A",
+          35,
+          ""
+        ],
+        "position": 36
+      },
+      {
+        "author": [
+          "A",
+          36,
+          ""
+        ],
+        "position": 37
+      },
+      {
+        "author": [
+          "A",
+          37,
+          ""
+        ],
+        "position": 38
+      },
+      {
+        "author": [
+          "A",
+          38,
+          ""
+        ],
+        "position": 39
+      },
+      {
+        "author": [
+          "A",
+          39,
+          ""
+        ],
+        "position": 40
+      },
+      {
+        "author": [
+          "A",
+          40,
+          ""
+        ],
+        "position": 41
+      },
+      {
+        "author": [
+          "A",
+          41,
+          ""
+        ],
+        "position": 42
+      },
+      {
+        "author": [
+          "A",
+          42,
+          ""
+        ],
+        "position": 43
+      },
+      {
+        "author": [
+          "A",
+          43,
+          ""
+        ],
+        "position": 44
+      },
+      {
+        "author": [
+          "A",
+          44,
+          ""
+        ],
+        "position": 45
+      },
+      {
+        "author": [
+          "A",
+          45,
+          ""
+        ],
+        "position": 46
+      },
+      {
+        "author": [
+          "A",
+          46,
+          ""
+        ],
+        "position": 47
+      },
+      {
+        "author": [
+          "A",
+          47,
+          ""
+        ],
+        "position": 48
+      },
+      {
+        "author": [
+          "A",
+          48,
+          ""
+        ],
+        "position": 49
+      },
+      {
+        "author": [
+          "A",
+          49,
+          ""
+        ],
+        "position": 50
+      },
+      {
+        "author": [
+          "A",
+          50,
+          ""
+        ],
+        "position": 51
+      },
+      {
+        "author": [
+          "A",
+          51,
+          ""
+        ],
+        "position": 52
+      },
+      {
+        "author": [
+          "A",
+          52,
+          ""
+        ],
+        "position": 53
+      },
+      {
+        "author": [
+          "A",
+          53,
+          ""
+        ],
+        "position": 54
+      },
+      {
+        "author": [
+          "A",
+          54,
+          ""
+        ],
+        "position": 55
+      },
+      {
+        "author": [
+          "A",
+          55,
+          ""
+        ],
+        "position": 56
+      },
+      {
+        "author": [
+          "A",
+          56,
+          ""
+        ],
+        "position": 57
+      },
+      {
+        "author": [
+          "A",
+          57,
+          ""
+        ],
+        "position": 58
+      },
+      {
+        "author": [
+          "A",
+          58,
+          ""
+        ],
+        "position": 59
+      },
+      {
+        "author": [
+          "A",
+          59,
+          ""
+        ],
+        "position": 60
+      },
+      {
+        "author": [
+          "A",
+          60,
+          ""
+        ],
+        "position": 61
+      },
+      {
+        "author": [
+          "A",
+          61,
+          ""
+        ],
+        "position": 62
+      },
+      {
+        "author": [
+          "A",
+          62,
+          ""
+        ],
+        "position": 63
+      },
+      {
+        "author": [
+          "A",
+          63,
+          ""
+        ],
+        "position": 64
+      },
+      {
+        "author": [
+          "A",
+          64,
+          ""
+        ],
+        "position": 65
+      },
+      {
+        "author": [
+          "A",
+          65,
+          ""
+        ],
+        "position": 66
+      },
+      {
+        "author": [
+          "A",
+          66,
+          ""
+        ],
+        "position": 67
+      },
+      {
+        "author": [
+          "A",
+          67,
+          ""
+        ],
+        "position": 68
+      },
+      {
+        "author": [
+          "A",
+          68,
+          ""
+        ],
+        "position": 69
+      },
+      {
+        "author": [
+          "A",
+          69,
+          ""
+        ],
+        "position": 70
+      },
+      {
+        "author": [
+          "A",
+          70,
+          ""
+        ],
+        "position": 71
+      },
+      {
+        "author": [
+          "A",
+          71,
+          ""
+        ],
+        "position": 72
+      },
+      {
+        "author": [
+          "A",
+          72,
+          ""
+        ],
+        "position": 73
+      },
+      {
+        "author": [
+          "A",
+          73,
+          ""
+        ],
+        "position": 74
+      },
+      {
+        "author": [
+          "A",
+          74,
+          ""
+        ],
+        "position": 75
+      },
+      {
+        "author": [
+          "A",
+          75,
+          ""
+        ],
+        "position": 76
+      },
+      {
+        "author": [
+          "A",
+          76,
+          ""
+        ],
+        "position": 77
+      },
+      {
+        "author": [
+          "A",
+          77,
+          ""
+        ],
+        "position": 78
+      },
+      {
+        "author": [
+          "A",
+          78,
+          ""
+        ],
+        "position": 79
+      },
+      {
+        "author": [
+          "A",
+          79,
+          ""
+        ],
+        "position": 80
+      },
+      {
+        "author": [
+          "A",
+          80,
+          ""
+        ],
+        "position": 81
+      },
+      {
+        "author": [
+          "A",
+          81,
+          ""
+        ],
+        "position": 82
+      },
+      {
+        "author": [
+          "A",
+          82,
+          ""
+        ],
+        "position": 83
+      },
+      {
+        "author": [
+          "A",
+          83,
+          ""
+        ],
+        "position": 84
+      },
+      {
+        "author": [
+          "A",
+          84,
+          ""
+        ],
+        "position": 85
+      },
+      {
+        "author": [
+          "A",
+          85,
+          ""
+        ],
+        "position": 86
+      },
+      {
+        "author": [
+          "A",
+          86,
+          ""
+        ],
+        "position": 87
+      },
+      {
+        "author": [
+          "A",
+          87,
+          ""
+        ],
+        "position": 88
+      },
+      {
+        "author": [
+          "A",
+          88,
+          ""
+        ],
+        "position": 89
+      },
+      {
+        "author": [
+          "A",
+          89,
+          ""
+        ],
+        "position": 90
+      },
+      {
+        "author": [
+          "A",
+          90,
+          ""
+        ],
+        "position": 91
+      },
+      {
+        "author": [
+          "A",
+          91,
+          ""
+        ],
+        "position": 92
+      },
+      {
+        "author": [
+          "A",
+          92,
+          ""
+        ],
+        "position": 93
+      },
+      {
+        "author": [
+          "A",
+          93,
+          ""
+        ],
+        "position": 94
+      },
+      {
+        "author": [
+          "A",
+          94,
+          ""
+        ],
+        "position": 95
+      },
+      {
+        "author": [
+          "A",
+          95,
+          ""
+        ],
+        "position": 96
+      },
+      {
+        "author": [
+          "A",
+          96,
+          ""
+        ],
+        "position": 97
+      },
+      {
+        "author": [
+          "A",
+          97,
+          ""
+        ],
+        "position": 98
+      },
+      {
+        "author": [
+          "A",
+          98,
+          ""
+        ],
+        "position": 99
+      },
+      {
+        "author": [
+          "A",
+          99,
+          ""
+        ],
+        "position": 100
+      },
+      {
+        "author": [
+          "A",
+          100,
+          ""
+        ],
+        "position": 101
+      },
+      {
+        "author": [
+          "A",
+          101,
+          ""
+        ],
+        "position": 102
+      },
+      {
+        "author": [
+          "A",
+          102,
+          ""
+        ],
+        "position": 103
+      },
+      {
+        "author": [
+          "A",
+          103,
+          ""
+        ],
+        "position": 104
+      },
+      {
+        "author": [
+          "A",
+          104,
+          ""
+        ],
+        "position": 105
+      }
+    ],
+    "unmapped_polymer_residues": [],
+    "baseline": {
+      "accepted": true,
+      "reasons": [],
+      "all_atom_rmsd_angstrom": 0.0,
+      "ca_rmsd_angstrom": 0.0,
+      "backbone_rmsd_angstrom": 0.0,
+      "cofactor_rmsd_angstrom": 0.0,
+      "max_displacement_angstrom": 0.0,
+      "max_displacement_atom": {
+        "chain": "A",
+        "seq": 0,
+        "name": "C",
+        "insertion": ""
+      },
+      "max_bond_change_angstrom": 0.0,
+      "max_angle_change_degrees": 0.0,
+      "reference_clashes": 14,
+      "variant_clashes": 14,
+      "new_severe_clashes": 0,
+      "edited_rotamers": []
+    },
+    "screen_counts_including_noop": {
+      "accepted": 93,
+      "rejected": 4,
+      "reason:unacceptable chi1 rotamer": 1,
+      "reason:new severe clash": 3
+    },
+    "accepted_all_atom_rmsd_range_angstrom": [
+      0.0,
+      0.026350931471035854
+    ],
+    "limitations": "Heavy-atom geometry only. Ligand contacts within 4 \u00c5 and deposited links are protected; additional functional annotations require review."
+  },
+  "1JZF": {
+    "source": "reports/hopID/ticket-169/structures/1jzf.cif",
+    "sha256": "14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1",
+    "description": "Oxidized azurin with Ru(tpy)(phen) at His83 and Cu",
+    "source_revision": {
+      "ordinal": "5",
+      "data_content_type": "Structure model",
+      "major_revision": "2",
+      "minor_revision": "0",
+      "revision_date": "2026-08-12",
+      "part_number": "?"
+    },
+    "model": "first",
+    "assembly": "deposited asymmetric unit",
+    "exposure": "development",
+    "chains": [
+      "A"
+    ],
+    "atom_count": 1194,
+    "polymer_residues": 128,
+    "eligible_chi1_residues": [
+      [
+        "A",
+        4,
+        ""
+      ],
+      [
+        "A",
+        5,
+        ""
+      ],
+      [
+        "A",
+        7,
+        ""
+      ],
+      [
+        "A",
+        17,
+        ""
+      ],
+      [
+        "A",
+        20,
+        ""
+      ],
+      [
+        "A",
+        21,
+        ""
+      ],
+      [
+        "A",
+        22,
+        ""
+      ],
+      [
+        "A",
+        25,
+        ""
+      ],
+      [
+        "A",
+        30,
+        ""
+      ],
+      [
+        "A",
+        31,
+        ""
+      ],
+      [
+        "A",
+        33,
+        ""
+      ],
+      [
+        "A",
+        34,
+        ""
+      ],
+      [
+        "A",
+        39,
+        ""
+      ],
+      [
+        "A",
+        43,
+        ""
+      ],
+      [
+        "A",
+        49,
+        ""
+      ],
+      [
+        "A",
+        50,
+        ""
+      ],
+      [
+        "A",
+        51,
+        ""
+      ],
+      [
+        "A",
+        52,
+        ""
+      ],
+      [
+        "A",
+        59,
+        ""
+      ],
+      [
+        "A",
+        60,
+        ""
+      ],
+      [
+        "A",
+        61,
+        ""
+      ],
+      [
+        "A",
+        66,
+        ""
+      ],
+      [
+        "A",
+        68,
+        ""
+      ],
+      [
+        "A",
+        78,
+        ""
+      ],
+      [
+        "A",
+        84,
+        ""
+      ],
+      [
+        "A",
+        86,
+        ""
+      ],
+      [
+        "A",
+        87,
+        ""
+      ],
+      [
+        "A",
+        89,
+        ""
+      ],
+      [
+        "A",
+        94,
+        ""
+      ],
+      [
+        "A",
+        95,
+        ""
+      ],
+      [
+        "A",
+        96,
+        ""
+      ],
+      [
+        "A",
+        113,
+        ""
+      ],
+      [
+        "A",
+        118,
+        ""
+      ],
+      [
+        "A",
+        120,
+        ""
+      ],
+      [
+        "A",
+        124,
+        ""
+      ],
+      [
+        "A",
+        125,
+        ""
+      ],
+      [
+        "A",
+        126,
+        ""
+      ]
+    ],
+    "protected_residues": [
+      [
+        "A",
+        3,
+        ""
+      ],
+      [
+        "A",
+        24,
+        ""
+      ],
+      [
+        "A",
+        26,
+        ""
+      ],
+      [
+        "A",
+        27,
+        ""
+      ],
+      [
+        "A",
+        45,
+        ""
+      ],
+      [
+        "A",
+        46,
+        ""
+      ],
+      [
+        "A",
+        73,
+        ""
+      ],
+      [
+        "A",
+        74,
+        ""
+      ],
+      [
+        "A",
+        76,
+        ""
+      ],
+      [
+        "A",
+        77,
+        ""
+      ],
+      [
+        "A",
+        80,
+        ""
+      ],
+      [
+        "A",
+        81,
+        ""
+      ],
+      [
+        "A",
+        83,
+        ""
+      ],
+      [
+        "A",
+        99,
+        ""
+      ],
+      [
+        "A",
+        100,
+        ""
+      ],
+      [
+        "A",
+        102,
+        ""
+      ],
+      [
+        "A",
+        112,
+        ""
+      ],
+      [
+        "A",
+        114,
+        ""
+      ],
+      [
+        "A",
+        117,
+        ""
+      ],
+      [
+        "A",
+        121,
+        ""
+      ],
+      [
+        "A",
+        127,
+        ""
+      ],
+      [
+        "A",
+        901,
+        ""
+      ],
+      [
+        "A",
+        903,
+        ""
+      ]
+    ],
+    "protection_reasons": [
+      {
+        "residue": [
+          "A",
+          3,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          24,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          26,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          27,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          45,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          46,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          73,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          74,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          76,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          77,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          80,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          81,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          83,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          99,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          100,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          102,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          112,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          114,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          117,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link",
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          121,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          127,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          901,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          903,
+          ""
+        ],
+        "reasons": [
+          "deposited covalent or coordination link"
+        ]
+      }
+    ],
+    "screen_protocol": "Single chi1 edits, 0 then -5,+5,-10,+10,-15,+15 degrees; residue-key order. No combined edits.",
+    "validator": "Heavy-atom overlap >0.6 \u00c5; adjacent polymer residues excluded. Staggered chi1 within 40 degrees. Bond 0.01 \u00c5 and angle 1 degree tolerances.",
+    "coordination_note": "Deposited 1JZF links include His83 NE2\u2013Ru903 and Cu901 contacts O45, ND1 46, SG112, ND1 117.",
+    "polymer_positions": [
+      {
+        "author": [
+          "A",
+          1,
+          ""
+        ],
+        "position": 1
+      },
+      {
+        "author": [
+          "A",
+          2,
+          ""
+        ],
+        "position": 2
+      },
+      {
+        "author": [
+          "A",
+          3,
+          ""
+        ],
+        "position": 3
+      },
+      {
+        "author": [
+          "A",
+          4,
+          ""
+        ],
+        "position": 4
+      },
+      {
+        "author": [
+          "A",
+          5,
+          ""
+        ],
+        "position": 5
+      },
+      {
+        "author": [
+          "A",
+          6,
+          ""
+        ],
+        "position": 6
+      },
+      {
+        "author": [
+          "A",
+          7,
+          ""
+        ],
+        "position": 7
+      },
+      {
+        "author": [
+          "A",
+          8,
+          ""
+        ],
+        "position": 8
+      },
+      {
+        "author": [
+          "A",
+          9,
+          ""
+        ],
+        "position": 9
+      },
+      {
+        "author": [
+          "A",
+          10,
+          ""
+        ],
+        "position": 10
+      },
+      {
+        "author": [
+          "A",
+          11,
+          ""
+        ],
+        "position": 11
+      },
+      {
+        "author": [
+          "A",
+          12,
+          ""
+        ],
+        "position": 12
+      },
+      {
+        "author": [
+          "A",
+          13,
+          ""
+        ],
+        "position": 13
+      },
+      {
+        "author": [
+          "A",
+          14,
+          ""
+        ],
+        "position": 14
+      },
+      {
+        "author": [
+          "A",
+          15,
+          ""
+        ],
+        "position": 15
+      },
+      {
+        "author": [
+          "A",
+          16,
+          ""
+        ],
+        "position": 16
+      },
+      {
+        "author": [
+          "A",
+          17,
+          ""
+        ],
+        "position": 17
+      },
+      {
+        "author": [
+          "A",
+          18,
+          ""
+        ],
+        "position": 18
+      },
+      {
+        "author": [
+          "A",
+          19,
+          ""
+        ],
+        "position": 19
+      },
+      {
+        "author": [
+          "A",
+          20,
+          ""
+        ],
+        "position": 20
+      },
+      {
+        "author": [
+          "A",
+          21,
+          ""
+        ],
+        "position": 21
+      },
+      {
+        "author": [
+          "A",
+          22,
+          ""
+        ],
+        "position": 22
+      },
+      {
+        "author": [
+          "A",
+          23,
+          ""
+        ],
+        "position": 23
+      },
+      {
+        "author": [
+          "A",
+          24,
+          ""
+        ],
+        "position": 24
+      },
+      {
+        "author": [
+          "A",
+          25,
+          ""
+        ],
+        "position": 25
+      },
+      {
+        "author": [
+          "A",
+          26,
+          ""
+        ],
+        "position": 26
+      },
+      {
+        "author": [
+          "A",
+          27,
+          ""
+        ],
+        "position": 27
+      },
+      {
+        "author": [
+          "A",
+          28,
+          ""
+        ],
+        "position": 28
+      },
+      {
+        "author": [
+          "A",
+          29,
+          ""
+        ],
+        "position": 29
+      },
+      {
+        "author": [
+          "A",
+          30,
+          ""
+        ],
+        "position": 30
+      },
+      {
+        "author": [
+          "A",
+          31,
+          ""
+        ],
+        "position": 31
+      },
+      {
+        "author": [
+          "A",
+          32,
+          ""
+        ],
+        "position": 32
+      },
+      {
+        "author": [
+          "A",
+          33,
+          ""
+        ],
+        "position": 33
+      },
+      {
+        "author": [
+          "A",
+          34,
+          ""
+        ],
+        "position": 34
+      },
+      {
+        "author": [
+          "A",
+          35,
+          ""
+        ],
+        "position": 35
+      },
+      {
+        "author": [
+          "A",
+          36,
+          ""
+        ],
+        "position": 36
+      },
+      {
+        "author": [
+          "A",
+          37,
+          ""
+        ],
+        "position": 37
+      },
+      {
+        "author": [
+          "A",
+          38,
+          ""
+        ],
+        "position": 38
+      },
+      {
+        "author": [
+          "A",
+          39,
+          ""
+        ],
+        "position": 39
+      },
+      {
+        "author": [
+          "A",
+          40,
+          ""
+        ],
+        "position": 40
+      },
+      {
+        "author": [
+          "A",
+          41,
+          ""
+        ],
+        "position": 41
+      },
+      {
+        "author": [
+          "A",
+          42,
+          ""
+        ],
+        "position": 42
+      },
+      {
+        "author": [
+          "A",
+          43,
+          ""
+        ],
+        "position": 43
+      },
+      {
+        "author": [
+          "A",
+          44,
+          ""
+        ],
+        "position": 44
+      },
+      {
+        "author": [
+          "A",
+          45,
+          ""
+        ],
+        "position": 45
+      },
+      {
+        "author": [
+          "A",
+          46,
+          ""
+        ],
+        "position": 46
+      },
+      {
+        "author": [
+          "A",
+          47,
+          ""
+        ],
+        "position": 47
+      },
+      {
+        "author": [
+          "A",
+          48,
+          ""
+        ],
+        "position": 48
+      },
+      {
+        "author": [
+          "A",
+          49,
+          ""
+        ],
+        "position": 49
+      },
+      {
+        "author": [
+          "A",
+          50,
+          ""
+        ],
+        "position": 50
+      },
+      {
+        "author": [
+          "A",
+          51,
+          ""
+        ],
+        "position": 51
+      },
+      {
+        "author": [
+          "A",
+          52,
+          ""
+        ],
+        "position": 52
+      },
+      {
+        "author": [
+          "A",
+          53,
+          ""
+        ],
+        "position": 53
+      },
+      {
+        "author": [
+          "A",
+          54,
+          ""
+        ],
+        "position": 54
+      },
+      {
+        "author": [
+          "A",
+          55,
+          ""
+        ],
+        "position": 55
+      },
+      {
+        "author": [
+          "A",
+          56,
+          ""
+        ],
+        "position": 56
+      },
+      {
+        "author": [
+          "A",
+          57,
+          ""
+        ],
+        "position": 57
+      },
+      {
+        "author": [
+          "A",
+          58,
+          ""
+        ],
+        "position": 58
+      },
+      {
+        "author": [
+          "A",
+          59,
+          ""
+        ],
+        "position": 59
+      },
+      {
+        "author": [
+          "A",
+          60,
+          ""
+        ],
+        "position": 60
+      },
+      {
+        "author": [
+          "A",
+          61,
+          ""
+        ],
+        "position": 61
+      },
+      {
+        "author": [
+          "A",
+          62,
+          ""
+        ],
+        "position": 62
+      },
+      {
+        "author": [
+          "A",
+          63,
+          ""
+        ],
+        "position": 63
+      },
+      {
+        "author": [
+          "A",
+          64,
+          ""
+        ],
+        "position": 64
+      },
+      {
+        "author": [
+          "A",
+          65,
+          ""
+        ],
+        "position": 65
+      },
+      {
+        "author": [
+          "A",
+          66,
+          ""
+        ],
+        "position": 66
+      },
+      {
+        "author": [
+          "A",
+          67,
+          ""
+        ],
+        "position": 67
+      },
+      {
+        "author": [
+          "A",
+          68,
+          ""
+        ],
+        "position": 68
+      },
+      {
+        "author": [
+          "A",
+          69,
+          ""
+        ],
+        "position": 69
+      },
+      {
+        "author": [
+          "A",
+          70,
+          ""
+        ],
+        "position": 70
+      },
+      {
+        "author": [
+          "A",
+          71,
+          ""
+        ],
+        "position": 71
+      },
+      {
+        "author": [
+          "A",
+          72,
+          ""
+        ],
+        "position": 72
+      },
+      {
+        "author": [
+          "A",
+          73,
+          ""
+        ],
+        "position": 73
+      },
+      {
+        "author": [
+          "A",
+          74,
+          ""
+        ],
+        "position": 74
+      },
+      {
+        "author": [
+          "A",
+          75,
+          ""
+        ],
+        "position": 75
+      },
+      {
+        "author": [
+          "A",
+          76,
+          ""
+        ],
+        "position": 76
+      },
+      {
+        "author": [
+          "A",
+          77,
+          ""
+        ],
+        "position": 77
+      },
+      {
+        "author": [
+          "A",
+          78,
+          ""
+        ],
+        "position": 78
+      },
+      {
+        "author": [
+          "A",
+          79,
+          ""
+        ],
+        "position": 79
+      },
+      {
+        "author": [
+          "A",
+          80,
+          ""
+        ],
+        "position": 80
+      },
+      {
+        "author": [
+          "A",
+          81,
+          ""
+        ],
+        "position": 81
+      },
+      {
+        "author": [
+          "A",
+          82,
+          ""
+        ],
+        "position": 82
+      },
+      {
+        "author": [
+          "A",
+          83,
+          ""
+        ],
+        "position": 83
+      },
+      {
+        "author": [
+          "A",
+          84,
+          ""
+        ],
+        "position": 84
+      },
+      {
+        "author": [
+          "A",
+          85,
+          ""
+        ],
+        "position": 85
+      },
+      {
+        "author": [
+          "A",
+          86,
+          ""
+        ],
+        "position": 86
+      },
+      {
+        "author": [
+          "A",
+          87,
+          ""
+        ],
+        "position": 87
+      },
+      {
+        "author": [
+          "A",
+          88,
+          ""
+        ],
+        "position": 88
+      },
+      {
+        "author": [
+          "A",
+          89,
+          ""
+        ],
+        "position": 89
+      },
+      {
+        "author": [
+          "A",
+          90,
+          ""
+        ],
+        "position": 90
+      },
+      {
+        "author": [
+          "A",
+          91,
+          ""
+        ],
+        "position": 91
+      },
+      {
+        "author": [
+          "A",
+          92,
+          ""
+        ],
+        "position": 92
+      },
+      {
+        "author": [
+          "A",
+          93,
+          ""
+        ],
+        "position": 93
+      },
+      {
+        "author": [
+          "A",
+          94,
+          ""
+        ],
+        "position": 94
+      },
+      {
+        "author": [
+          "A",
+          95,
+          ""
+        ],
+        "position": 95
+      },
+      {
+        "author": [
+          "A",
+          96,
+          ""
+        ],
+        "position": 96
+      },
+      {
+        "author": [
+          "A",
+          97,
+          ""
+        ],
+        "position": 97
+      },
+      {
+        "author": [
+          "A",
+          98,
+          ""
+        ],
+        "position": 98
+      },
+      {
+        "author": [
+          "A",
+          99,
+          ""
+        ],
+        "position": 99
+      },
+      {
+        "author": [
+          "A",
+          100,
+          ""
+        ],
+        "position": 100
+      },
+      {
+        "author": [
+          "A",
+          101,
+          ""
+        ],
+        "position": 101
+      },
+      {
+        "author": [
+          "A",
+          102,
+          ""
+        ],
+        "position": 102
+      },
+      {
+        "author": [
+          "A",
+          103,
+          ""
+        ],
+        "position": 103
+      },
+      {
+        "author": [
+          "A",
+          104,
+          ""
+        ],
+        "position": 104
+      },
+      {
+        "author": [
+          "A",
+          105,
+          ""
+        ],
+        "position": 105
+      },
+      {
+        "author": [
+          "A",
+          106,
+          ""
+        ],
+        "position": 106
+      },
+      {
+        "author": [
+          "A",
+          107,
+          ""
+        ],
+        "position": 107
+      },
+      {
+        "author": [
+          "A",
+          108,
+          ""
+        ],
+        "position": 108
+      },
+      {
+        "author": [
+          "A",
+          109,
+          ""
+        ],
+        "position": 109
+      },
+      {
+        "author": [
+          "A",
+          110,
+          ""
+        ],
+        "position": 110
+      },
+      {
+        "author": [
+          "A",
+          111,
+          ""
+        ],
+        "position": 111
+      },
+      {
+        "author": [
+          "A",
+          112,
+          ""
+        ],
+        "position": 112
+      },
+      {
+        "author": [
+          "A",
+          113,
+          ""
+        ],
+        "position": 113
+      },
+      {
+        "author": [
+          "A",
+          114,
+          ""
+        ],
+        "position": 114
+      },
+      {
+        "author": [
+          "A",
+          115,
+          ""
+        ],
+        "position": 115
+      },
+      {
+        "author": [
+          "A",
+          116,
+          ""
+        ],
+        "position": 116
+      },
+      {
+        "author": [
+          "A",
+          117,
+          ""
+        ],
+        "position": 117
+      },
+      {
+        "author": [
+          "A",
+          118,
+          ""
+        ],
+        "position": 118
+      },
+      {
+        "author": [
+          "A",
+          119,
+          ""
+        ],
+        "position": 119
+      },
+      {
+        "author": [
+          "A",
+          120,
+          ""
+        ],
+        "position": 120
+      },
+      {
+        "author": [
+          "A",
+          121,
+          ""
+        ],
+        "position": 121
+      },
+      {
+        "author": [
+          "A",
+          122,
+          ""
+        ],
+        "position": 122
+      },
+      {
+        "author": [
+          "A",
+          123,
+          ""
+        ],
+        "position": 123
+      },
+      {
+        "author": [
+          "A",
+          124,
+          ""
+        ],
+        "position": 124
+      },
+      {
+        "author": [
+          "A",
+          125,
+          ""
+        ],
+        "position": 125
+      },
+      {
+        "author": [
+          "A",
+          126,
+          ""
+        ],
+        "position": 126
+      },
+      {
+        "author": [
+          "A",
+          127,
+          ""
+        ],
+        "position": 127
+      },
+      {
+        "author": [
+          "A",
+          128,
+          ""
+        ],
+        "position": 128
+      }
+    ],
+    "unmapped_polymer_residues": [],
+    "baseline": {
+      "accepted": true,
+      "reasons": [],
+      "all_atom_rmsd_angstrom": 0.0,
+      "ca_rmsd_angstrom": 0.0,
+      "backbone_rmsd_angstrom": 0.0,
+      "cofactor_rmsd_angstrom": 0.0,
+      "max_displacement_angstrom": 0.0,
+      "max_displacement_atom": {
+        "chain": "A",
+        "seq": 1,
+        "name": "C",
+        "insertion": ""
+      },
+      "max_bond_change_angstrom": 0.0,
+      "max_angle_change_degrees": 0.0,
+      "reference_clashes": 7,
+      "variant_clashes": 7,
+      "new_severe_clashes": 0,
+      "edited_rotamers": []
+    },
+    "screen_counts_including_noop": {
+      "accepted": 210,
+      "rejected": 13,
+      "reason:new severe clash": 5,
+      "reason:unacceptable chi1 rotamer": 8
+    },
+    "accepted_all_atom_rmsd_range_angstrom": [
+      0.0,
+      0.024001820793929693
+    ],
+    "limitations": "Heavy-atom geometry only. Ligand contacts within 4 \u00c5 and deposited links are protected; additional functional annotations require review."
+  },
+  "1UBQ": {
+    "source": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1UBQ.pdb",
+    "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+    "description": "Ubiquitin, non-metal control",
+    "source_revision": "REVDAT   6   14-FEB-24 1UBQ    1       REMARK",
+    "model": "first",
+    "assembly": "deposited asymmetric unit",
+    "exposure": "development",
+    "chains": [
+      "A"
+    ],
+    "atom_count": 660,
+    "polymer_residues": 76,
+    "eligible_chi1_residues": [
+      [
+        "A",
+        3,
+        ""
+      ],
+      [
+        "A",
+        5,
+        ""
+      ],
+      [
+        "A",
+        7,
+        ""
+      ],
+      [
+        "A",
+        8,
+        ""
+      ],
+      [
+        "A",
+        9,
+        ""
+      ],
+      [
+        "A",
+        12,
+        ""
+      ],
+      [
+        "A",
+        13,
+        ""
+      ],
+      [
+        "A",
+        14,
+        ""
+      ],
+      [
+        "A",
+        15,
+        ""
+      ],
+      [
+        "A",
+        17,
+        ""
+      ],
+      [
+        "A",
+        20,
+        ""
+      ],
+      [
+        "A",
+        22,
+        ""
+      ],
+      [
+        "A",
+        23,
+        ""
+      ],
+      [
+        "A",
+        26,
+        ""
+      ],
+      [
+        "A",
+        30,
+        ""
+      ],
+      [
+        "A",
+        36,
+        ""
+      ],
+      [
+        "A",
+        43,
+        ""
+      ],
+      [
+        "A",
+        44,
+        ""
+      ],
+      [
+        "A",
+        50,
+        ""
+      ],
+      [
+        "A",
+        55,
+        ""
+      ],
+      [
+        "A",
+        56,
+        ""
+      ],
+      [
+        "A",
+        57,
+        ""
+      ],
+      [
+        "A",
+        61,
+        ""
+      ],
+      [
+        "A",
+        65,
+        ""
+      ],
+      [
+        "A",
+        66,
+        ""
+      ],
+      [
+        "A",
+        67,
+        ""
+      ],
+      [
+        "A",
+        69,
+        ""
+      ],
+      [
+        "A",
+        70,
+        ""
+      ],
+      [
+        "A",
+        71,
+        ""
+      ],
+      [
+        "A",
+        73,
+        ""
+      ]
+    ],
+    "protected_residues": [],
+    "protection_reasons": [],
+    "screen_protocol": "Single chi1 edits, 0 then -5,+5,-10,+10,-15,+15 degrees; residue-key order. No combined edits.",
+    "validator": "Heavy-atom overlap >0.6 \u00c5; adjacent polymer residues excluded. Staggered chi1 within 40 degrees. Bond 0.01 \u00c5 and angle 1 degree tolerances.",
+    "coordination_note": null,
+    "polymer_positions": [
+      {
+        "author": [
+          "A",
+          1,
+          ""
+        ],
+        "position": 1
+      },
+      {
+        "author": [
+          "A",
+          2,
+          ""
+        ],
+        "position": 2
+      },
+      {
+        "author": [
+          "A",
+          3,
+          ""
+        ],
+        "position": 3
+      },
+      {
+        "author": [
+          "A",
+          4,
+          ""
+        ],
+        "position": 4
+      },
+      {
+        "author": [
+          "A",
+          5,
+          ""
+        ],
+        "position": 5
+      },
+      {
+        "author": [
+          "A",
+          6,
+          ""
+        ],
+        "position": 6
+      },
+      {
+        "author": [
+          "A",
+          7,
+          ""
+        ],
+        "position": 7
+      },
+      {
+        "author": [
+          "A",
+          8,
+          ""
+        ],
+        "position": 8
+      },
+      {
+        "author": [
+          "A",
+          9,
+          ""
+        ],
+        "position": 9
+      },
+      {
+        "author": [
+          "A",
+          10,
+          ""
+        ],
+        "position": 10
+      },
+      {
+        "author": [
+          "A",
+          11,
+          ""
+        ],
+        "position": 11
+      },
+      {
+        "author": [
+          "A",
+          12,
+          ""
+        ],
+        "position": 12
+      },
+      {
+        "author": [
+          "A",
+          13,
+          ""
+        ],
+        "position": 13
+      },
+      {
+        "author": [
+          "A",
+          14,
+          ""
+        ],
+        "position": 14
+      },
+      {
+        "author": [
+          "A",
+          15,
+          ""
+        ],
+        "position": 15
+      },
+      {
+        "author": [
+          "A",
+          16,
+          ""
+        ],
+        "position": 16
+      },
+      {
+        "author": [
+          "A",
+          17,
+          ""
+        ],
+        "position": 17
+      },
+      {
+        "author": [
+          "A",
+          18,
+          ""
+        ],
+        "position": 18
+      },
+      {
+        "author": [
+          "A",
+          19,
+          ""
+        ],
+        "position": 19
+      },
+      {
+        "author": [
+          "A",
+          20,
+          ""
+        ],
+        "position": 20
+      },
+      {
+        "author": [
+          "A",
+          21,
+          ""
+        ],
+        "position": 21
+      },
+      {
+        "author": [
+          "A",
+          22,
+          ""
+        ],
+        "position": 22
+      },
+      {
+        "author": [
+          "A",
+          23,
+          ""
+        ],
+        "position": 23
+      },
+      {
+        "author": [
+          "A",
+          24,
+          ""
+        ],
+        "position": 24
+      },
+      {
+        "author": [
+          "A",
+          25,
+          ""
+        ],
+        "position": 25
+      },
+      {
+        "author": [
+          "A",
+          26,
+          ""
+        ],
+        "position": 26
+      },
+      {
+        "author": [
+          "A",
+          27,
+          ""
+        ],
+        "position": 27
+      },
+      {
+        "author": [
+          "A",
+          28,
+          ""
+        ],
+        "position": 28
+      },
+      {
+        "author": [
+          "A",
+          29,
+          ""
+        ],
+        "position": 29
+      },
+      {
+        "author": [
+          "A",
+          30,
+          ""
+        ],
+        "position": 30
+      },
+      {
+        "author": [
+          "A",
+          31,
+          ""
+        ],
+        "position": 31
+      },
+      {
+        "author": [
+          "A",
+          32,
+          ""
+        ],
+        "position": 32
+      },
+      {
+        "author": [
+          "A",
+          33,
+          ""
+        ],
+        "position": 33
+      },
+      {
+        "author": [
+          "A",
+          34,
+          ""
+        ],
+        "position": 34
+      },
+      {
+        "author": [
+          "A",
+          35,
+          ""
+        ],
+        "position": 35
+      },
+      {
+        "author": [
+          "A",
+          36,
+          ""
+        ],
+        "position": 36
+      },
+      {
+        "author": [
+          "A",
+          37,
+          ""
+        ],
+        "position": 37
+      },
+      {
+        "author": [
+          "A",
+          38,
+          ""
+        ],
+        "position": 38
+      },
+      {
+        "author": [
+          "A",
+          39,
+          ""
+        ],
+        "position": 39
+      },
+      {
+        "author": [
+          "A",
+          40,
+          ""
+        ],
+        "position": 40
+      },
+      {
+        "author": [
+          "A",
+          41,
+          ""
+        ],
+        "position": 41
+      },
+      {
+        "author": [
+          "A",
+          42,
+          ""
+        ],
+        "position": 42
+      },
+      {
+        "author": [
+          "A",
+          43,
+          ""
+        ],
+        "position": 43
+      },
+      {
+        "author": [
+          "A",
+          44,
+          ""
+        ],
+        "position": 44
+      },
+      {
+        "author": [
+          "A",
+          45,
+          ""
+        ],
+        "position": 45
+      },
+      {
+        "author": [
+          "A",
+          46,
+          ""
+        ],
+        "position": 46
+      },
+      {
+        "author": [
+          "A",
+          47,
+          ""
+        ],
+        "position": 47
+      },
+      {
+        "author": [
+          "A",
+          48,
+          ""
+        ],
+        "position": 48
+      },
+      {
+        "author": [
+          "A",
+          49,
+          ""
+        ],
+        "position": 49
+      },
+      {
+        "author": [
+          "A",
+          50,
+          ""
+        ],
+        "position": 50
+      },
+      {
+        "author": [
+          "A",
+          51,
+          ""
+        ],
+        "position": 51
+      },
+      {
+        "author": [
+          "A",
+          52,
+          ""
+        ],
+        "position": 52
+      },
+      {
+        "author": [
+          "A",
+          53,
+          ""
+        ],
+        "position": 53
+      },
+      {
+        "author": [
+          "A",
+          54,
+          ""
+        ],
+        "position": 54
+      },
+      {
+        "author": [
+          "A",
+          55,
+          ""
+        ],
+        "position": 55
+      },
+      {
+        "author": [
+          "A",
+          56,
+          ""
+        ],
+        "position": 56
+      },
+      {
+        "author": [
+          "A",
+          57,
+          ""
+        ],
+        "position": 57
+      },
+      {
+        "author": [
+          "A",
+          58,
+          ""
+        ],
+        "position": 58
+      },
+      {
+        "author": [
+          "A",
+          59,
+          ""
+        ],
+        "position": 59
+      },
+      {
+        "author": [
+          "A",
+          60,
+          ""
+        ],
+        "position": 60
+      },
+      {
+        "author": [
+          "A",
+          61,
+          ""
+        ],
+        "position": 61
+      },
+      {
+        "author": [
+          "A",
+          62,
+          ""
+        ],
+        "position": 62
+      },
+      {
+        "author": [
+          "A",
+          63,
+          ""
+        ],
+        "position": 63
+      },
+      {
+        "author": [
+          "A",
+          64,
+          ""
+        ],
+        "position": 64
+      },
+      {
+        "author": [
+          "A",
+          65,
+          ""
+        ],
+        "position": 65
+      },
+      {
+        "author": [
+          "A",
+          66,
+          ""
+        ],
+        "position": 66
+      },
+      {
+        "author": [
+          "A",
+          67,
+          ""
+        ],
+        "position": 67
+      },
+      {
+        "author": [
+          "A",
+          68,
+          ""
+        ],
+        "position": 68
+      },
+      {
+        "author": [
+          "A",
+          69,
+          ""
+        ],
+        "position": 69
+      },
+      {
+        "author": [
+          "A",
+          70,
+          ""
+        ],
+        "position": 70
+      },
+      {
+        "author": [
+          "A",
+          71,
+          ""
+        ],
+        "position": 71
+      },
+      {
+        "author": [
+          "A",
+          72,
+          ""
+        ],
+        "position": 72
+      },
+      {
+        "author": [
+          "A",
+          73,
+          ""
+        ],
+        "position": 73
+      },
+      {
+        "author": [
+          "A",
+          74,
+          ""
+        ],
+        "position": 74
+      },
+      {
+        "author": [
+          "A",
+          75,
+          ""
+        ],
+        "position": 75
+      },
+      {
+        "author": [
+          "A",
+          76,
+          ""
+        ],
+        "position": 76
+      }
+    ],
+    "unmapped_polymer_residues": [],
+    "baseline": {
+      "accepted": true,
+      "reasons": [],
+      "all_atom_rmsd_angstrom": 0.0,
+      "ca_rmsd_angstrom": 0.0,
+      "backbone_rmsd_angstrom": 0.0,
+      "cofactor_rmsd_angstrom": null,
+      "max_displacement_angstrom": 0.0,
+      "max_displacement_atom": {
+        "chain": "A",
+        "seq": 1,
+        "name": "C",
+        "insertion": ""
+      },
+      "max_bond_change_angstrom": 0.0,
+      "max_angle_change_degrees": 0.0,
+      "reference_clashes": 4,
+      "variant_clashes": 4,
+      "new_severe_clashes": 0,
+      "edited_rotamers": []
+    },
+    "screen_counts_including_noop": {
+      "accepted": 160,
+      "rejected": 21,
+      "reason:unacceptable chi1 rotamer": 17,
+      "reason:new severe clash": 4
+    },
+    "accepted_all_atom_rmsd_range_angstrom": [
+      0.0,
+      0.03413549454004742
+    ],
+    "limitations": "Heavy-atom geometry only. Ligand contacts within 4 \u00c5 and deposited links are protected; additional functional annotations require review."
+  },
+  "4ZAU": {
+    "source": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/4ZAU.pdb",
+    "sha256": "b2056aeb5ef92055d3bb088682a8136f4be4ed855d2356f580c1bacb6098790c",
+    "description": "EGFR kinase with AZD9291; ligand contacts protected",
+    "source_revision": "REVDAT   5   27-SEP-23 4ZAU    1       HETSYN",
+    "model": "first",
+    "assembly": "deposited asymmetric unit",
+    "exposure": "development",
+    "chains": [
+      "A"
+    ],
+    "atom_count": 2218,
+    "polymer_residues": 283,
+    "eligible_chi1_residues": [
+      [
+        "A",
+        703,
+        ""
+      ],
+      [
+        "A",
+        704,
+        ""
+      ],
+      [
+        "A",
+        706,
+        ""
+      ],
+      [
+        "A",
+        707,
+        ""
+      ],
+      [
+        "A",
+        710,
+        ""
+      ],
+      [
+        "A",
+        715,
+        ""
+      ],
+      [
+        "A",
+        717,
+        ""
+      ],
+      [
+        "A",
+        720,
+        ""
+      ],
+      [
+        "A",
+        725,
+        ""
+      ],
+      [
+        "A",
+        730,
+        ""
+      ],
+      [
+        "A",
+        732,
+        ""
+      ],
+      [
+        "A",
+        738,
+        ""
+      ],
+      [
+        "A",
+        740,
+        ""
+      ],
+      [
+        "A",
+        742,
+        ""
+      ],
+      [
+        "A",
+        744,
+        ""
+      ],
+      [
+        "A",
+        759,
+        ""
+      ],
+      [
+        "A",
+        760,
+        ""
+      ],
+      [
+        "A",
+        765,
+        ""
+      ],
+      [
+        "A",
+        768,
+        ""
+      ],
+      [
+        "A",
+        769,
+        ""
+      ],
+      [
+        "A",
+        774,
+        ""
+      ],
+      [
+        "A",
+        777,
+        ""
+      ],
+      [
+        "A",
+        778,
+        ""
+      ],
+      [
+        "A",
+        780,
+        ""
+      ],
+      [
+        "A",
+        782,
+        ""
+      ],
+      [
+        "A",
+        783,
+        ""
+      ],
+      [
+        "A",
+        784,
+        ""
+      ],
+      [
+        "A",
+        785,
+        ""
+      ],
+      [
+        "A",
+        786,
+        ""
+      ],
+      [
+        "A",
+        788,
+        ""
+      ],
+      [
+        "A",
+        789,
+        ""
+      ],
+      [
+        "A",
+        790,
+        ""
+      ],
+      [
+        "A",
+        798,
+        ""
+      ],
+      [
+        "A",
+        799,
+        ""
+      ],
+      [
+        "A",
+        802,
+        ""
+      ],
+      [
+        "A",
+        809,
+        ""
+      ],
+      [
+        "A",
+        811,
+        ""
+      ],
+      [
+        "A",
+        814,
+        ""
+      ],
+      [
+        "A",
+        815,
+        ""
+      ],
+      [
+        "A",
+        819,
+        ""
+      ],
+      [
+        "A",
+        821,
+        ""
+      ],
+      [
+        "A",
+        828,
+        ""
+      ],
+      [
+        "A",
+        833,
+        ""
+      ],
+      [
+        "A",
+        834,
+        ""
+      ],
+      [
+        "A",
+        838,
+        ""
+      ],
+      [
+        "A",
+        843,
+        ""
+      ],
+      [
+        "A",
+        844,
+        ""
+      ],
+      [
+        "A",
+        845,
+        ""
+      ],
+      [
+        "A",
+        847,
+        ""
+      ],
+      [
+        "A",
+        851,
+        ""
+      ],
+      [
+        "A",
+        853,
+        ""
+      ],
+      [
+        "A",
+        854,
+        ""
+      ],
+      [
+        "A",
+        858,
+        ""
+      ],
+      [
+        "A",
+        861,
+        ""
+      ],
+      [
+        "A",
+        862,
+        ""
+      ],
+      [
+        "A",
+        876,
+        ""
+      ],
+      [
+        "A",
+        878,
+        ""
+      ],
+      [
+        "A",
+        883,
+        ""
+      ],
+      [
+        "A",
+        885,
+        ""
+      ],
+      [
+        "A",
+        886,
+        ""
+      ],
+      [
+        "A",
+        887,
+        ""
+      ],
+      [
+        "A",
+        890,
+        ""
+      ],
+      [
+        "A",
+        892,
+        ""
+      ],
+      [
+        "A",
+        895,
+        ""
+      ],
+      [
+        "A",
+        897,
+        ""
+      ],
+      [
+        "A",
+        899,
+        ""
+      ],
+      [
+        "A",
+        902,
+        ""
+      ],
+      [
+        "A",
+        903,
+        ""
+      ],
+      [
+        "A",
+        904,
+        ""
+      ],
+      [
+        "A",
+        907,
+        ""
+      ],
+      [
+        "A",
+        909,
+        ""
+      ],
+      [
+        "A",
+        912,
+        ""
+      ],
+      [
+        "A",
+        918,
+        ""
+      ],
+      [
+        "A",
+        921,
+        ""
+      ],
+      [
+        "A",
+        923,
+        ""
+      ],
+      [
+        "A",
+        924,
+        ""
+      ],
+      [
+        "A",
+        925,
+        ""
+      ],
+      [
+        "A",
+        926,
+        ""
+      ],
+      [
+        "A",
+        927,
+        ""
+      ],
+      [
+        "A",
+        933,
+        ""
+      ],
+      [
+        "A",
+        938,
+        ""
+      ],
+      [
+        "A",
+        940,
+        ""
+      ],
+      [
+        "A",
+        941,
+        ""
+      ],
+      [
+        "A",
+        943,
+        ""
+      ],
+      [
+        "A",
+        946,
+        ""
+      ],
+      [
+        "A",
+        948,
+        ""
+      ],
+      [
+        "A",
+        953,
+        ""
+      ],
+      [
+        "A",
+        957,
+        ""
+      ],
+      [
+        "A",
+        964,
+        ""
+      ],
+      [
+        "A",
+        965,
+        ""
+      ],
+      [
+        "A",
+        966,
+        ""
+      ],
+      [
+        "A",
+        969,
+        ""
+      ],
+      [
+        "A",
+        979,
+        ""
+      ],
+      [
+        "A",
+        980,
+        ""
+      ],
+      [
+        "A",
+        981,
+        ""
+      ],
+      [
+        "A",
+        1010,
+        ""
+      ],
+      [
+        "A",
+        1011,
+        ""
+      ],
+      [
+        "A",
+        1017,
+        ""
+      ]
+    ],
+    "protected_residues": [
+      [
+        "A",
+        718,
+        ""
+      ],
+      [
+        "A",
+        719,
+        ""
+      ],
+      [
+        "A",
+        726,
+        ""
+      ],
+      [
+        "A",
+        743,
+        ""
+      ],
+      [
+        "A",
+        791,
+        ""
+      ],
+      [
+        "A",
+        792,
+        ""
+      ],
+      [
+        "A",
+        793,
+        ""
+      ],
+      [
+        "A",
+        794,
+        ""
+      ],
+      [
+        "A",
+        796,
+        ""
+      ],
+      [
+        "A",
+        797,
+        ""
+      ]
+    ],
+    "protection_reasons": [
+      {
+        "residue": [
+          "A",
+          718,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          719,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          726,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          743,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          791,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          792,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          793,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          794,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          796,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      },
+      {
+        "residue": [
+          "A",
+          797,
+          ""
+        ],
+        "reasons": [
+          "within 4 \u00c5 of non-water heteroatom"
+        ]
+      }
+    ],
+    "screen_protocol": "Single chi1 edits, 0 then -5,+5,-10,+10,-15,+15 degrees; residue-key order. No combined edits.",
+    "validator": "Heavy-atom overlap >0.6 \u00c5; adjacent polymer residues excluded. Staggered chi1 within 40 degrees. Bond 0.01 \u00c5 and angle 1 degree tolerances.",
+    "coordination_note": null,
+    "polymer_positions": [
+      {
+        "author": [
+          "A",
+          698,
+          ""
+        ],
+        "position": 6
+      },
+      {
+        "author": [
+          "A",
+          699,
+          ""
+        ],
+        "position": 7
+      },
+      {
+        "author": [
+          "A",
+          700,
+          ""
+        ],
+        "position": 8
+      },
+      {
+        "author": [
+          "A",
+          701,
+          ""
+        ],
+        "position": 9
+      },
+      {
+        "author": [
+          "A",
+          702,
+          ""
+        ],
+        "position": 10
+      },
+      {
+        "author": [
+          "A",
+          703,
+          ""
+        ],
+        "position": 11
+      },
+      {
+        "author": [
+          "A",
+          704,
+          ""
+        ],
+        "position": 12
+      },
+      {
+        "author": [
+          "A",
+          705,
+          ""
+        ],
+        "position": 13
+      },
+      {
+        "author": [
+          "A",
+          706,
+          ""
+        ],
+        "position": 14
+      },
+      {
+        "author": [
+          "A",
+          707,
+          ""
+        ],
+        "position": 15
+      },
+      {
+        "author": [
+          "A",
+          708,
+          ""
+        ],
+        "position": 16
+      },
+      {
+        "author": [
+          "A",
+          709,
+          ""
+        ],
+        "position": 17
+      },
+      {
+        "author": [
+          "A",
+          710,
+          ""
+        ],
+        "position": 18
+      },
+      {
+        "author": [
+          "A",
+          711,
+          ""
+        ],
+        "position": 19
+      },
+      {
+        "author": [
+          "A",
+          712,
+          ""
+        ],
+        "position": 20
+      },
+      {
+        "author": [
+          "A",
+          713,
+          ""
+        ],
+        "position": 21
+      },
+      {
+        "author": [
+          "A",
+          714,
+          ""
+        ],
+        "position": 22
+      },
+      {
+        "author": [
+          "A",
+          715,
+          ""
+        ],
+        "position": 23
+      },
+      {
+        "author": [
+          "A",
+          716,
+          ""
+        ],
+        "position": 24
+      },
+      {
+        "author": [
+          "A",
+          717,
+          ""
+        ],
+        "position": 25
+      },
+      {
+        "author": [
+          "A",
+          718,
+          ""
+        ],
+        "position": 26
+      },
+      {
+        "author": [
+          "A",
+          719,
+          ""
+        ],
+        "position": 27
+      },
+      {
+        "author": [
+          "A",
+          720,
+          ""
+        ],
+        "position": 28
+      },
+      {
+        "author": [
+          "A",
+          721,
+          ""
+        ],
+        "position": 29
+      },
+      {
+        "author": [
+          "A",
+          722,
+          ""
+        ],
+        "position": 30
+      },
+      {
+        "author": [
+          "A",
+          723,
+          ""
+        ],
+        "position": 31
+      },
+      {
+        "author": [
+          "A",
+          724,
+          ""
+        ],
+        "position": 32
+      },
+      {
+        "author": [
+          "A",
+          725,
+          ""
+        ],
+        "position": 33
+      },
+      {
+        "author": [
+          "A",
+          726,
+          ""
+        ],
+        "position": 34
+      },
+      {
+        "author": [
+          "A",
+          727,
+          ""
+        ],
+        "position": 35
+      },
+      {
+        "author": [
+          "A",
+          728,
+          ""
+        ],
+        "position": 36
+      },
+      {
+        "author": [
+          "A",
+          729,
+          ""
+        ],
+        "position": 37
+      },
+      {
+        "author": [
+          "A",
+          730,
+          ""
+        ],
+        "position": 38
+      },
+      {
+        "author": [
+          "A",
+          731,
+          ""
+        ],
+        "position": 39
+      },
+      {
+        "author": [
+          "A",
+          732,
+          ""
+        ],
+        "position": 40
+      },
+      {
+        "author": [
+          "A",
+          733,
+          ""
+        ],
+        "position": 41
+      },
+      {
+        "author": [
+          "A",
+          734,
+          ""
+        ],
+        "position": 42
+      },
+      {
+        "author": [
+          "A",
+          735,
+          ""
+        ],
+        "position": 43
+      },
+      {
+        "author": [
+          "A",
+          736,
+          ""
+        ],
+        "position": 44
+      },
+      {
+        "author": [
+          "A",
+          737,
+          ""
+        ],
+        "position": 45
+      },
+      {
+        "author": [
+          "A",
+          738,
+          ""
+        ],
+        "position": 46
+      },
+      {
+        "author": [
+          "A",
+          739,
+          ""
+        ],
+        "position": 47
+      },
+      {
+        "author": [
+          "A",
+          740,
+          ""
+        ],
+        "position": 48
+      },
+      {
+        "author": [
+          "A",
+          741,
+          ""
+        ],
+        "position": 49
+      },
+      {
+        "author": [
+          "A",
+          742,
+          ""
+        ],
+        "position": 50
+      },
+      {
+        "author": [
+          "A",
+          743,
+          ""
+        ],
+        "position": 51
+      },
+      {
+        "author": [
+          "A",
+          744,
+          ""
+        ],
+        "position": 52
+      },
+      {
+        "author": [
+          "A",
+          745,
+          ""
+        ],
+        "position": 53
+      },
+      {
+        "author": [
+          "A",
+          746,
+          ""
+        ],
+        "position": 54
+      },
+      {
+        "author": [
+          "A",
+          756,
+          ""
+        ],
+        "position": 64
+      },
+      {
+        "author": [
+          "A",
+          757,
+          ""
+        ],
+        "position": 65
+      },
+      {
+        "author": [
+          "A",
+          758,
+          ""
+        ],
+        "position": 66
+      },
+      {
+        "author": [
+          "A",
+          759,
+          ""
+        ],
+        "position": 67
+      },
+      {
+        "author": [
+          "A",
+          760,
+          ""
+        ],
+        "position": 68
+      },
+      {
+        "author": [
+          "A",
+          761,
+          ""
+        ],
+        "position": 69
+      },
+      {
+        "author": [
+          "A",
+          762,
+          ""
+        ],
+        "position": 70
+      },
+      {
+        "author": [
+          "A",
+          763,
+          ""
+        ],
+        "position": 71
+      },
+      {
+        "author": [
+          "A",
+          764,
+          ""
+        ],
+        "position": 72
+      },
+      {
+        "author": [
+          "A",
+          765,
+          ""
+        ],
+        "position": 73
+      },
+      {
+        "author": [
+          "A",
+          766,
+          ""
+        ],
+        "position": 74
+      },
+      {
+        "author": [
+          "A",
+          767,
+          ""
+        ],
+        "position": 75
+      },
+      {
+        "author": [
+          "A",
+          768,
+          ""
+        ],
+        "position": 76
+      },
+      {
+        "author": [
+          "A",
+          769,
+          ""
+        ],
+        "position": 77
+      },
+      {
+        "author": [
+          "A",
+          770,
+          ""
+        ],
+        "position": 78
+      },
+      {
+        "author": [
+          "A",
+          771,
+          ""
+        ],
+        "position": 79
+      },
+      {
+        "author": [
+          "A",
+          772,
+          ""
+        ],
+        "position": 80
+      },
+      {
+        "author": [
+          "A",
+          773,
+          ""
+        ],
+        "position": 81
+      },
+      {
+        "author": [
+          "A",
+          774,
+          ""
+        ],
+        "position": 82
+      },
+      {
+        "author": [
+          "A",
+          775,
+          ""
+        ],
+        "position": 83
+      },
+      {
+        "author": [
+          "A",
+          776,
+          ""
+        ],
+        "position": 84
+      },
+      {
+        "author": [
+          "A",
+          777,
+          ""
+        ],
+        "position": 85
+      },
+      {
+        "author": [
+          "A",
+          778,
+          ""
+        ],
+        "position": 86
+      },
+      {
+        "author": [
+          "A",
+          779,
+          ""
+        ],
+        "position": 87
+      },
+      {
+        "author": [
+          "A",
+          780,
+          ""
+        ],
+        "position": 88
+      },
+      {
+        "author": [
+          "A",
+          781,
+          ""
+        ],
+        "position": 89
+      },
+      {
+        "author": [
+          "A",
+          782,
+          ""
+        ],
+        "position": 90
+      },
+      {
+        "author": [
+          "A",
+          783,
+          ""
+        ],
+        "position": 91
+      },
+      {
+        "author": [
+          "A",
+          784,
+          ""
+        ],
+        "position": 92
+      },
+      {
+        "author": [
+          "A",
+          785,
+          ""
+        ],
+        "position": 93
+      },
+      {
+        "author": [
+          "A",
+          786,
+          ""
+        ],
+        "position": 94
+      },
+      {
+        "author": [
+          "A",
+          787,
+          ""
+        ],
+        "position": 95
+      },
+      {
+        "author": [
+          "A",
+          788,
+          ""
+        ],
+        "position": 96
+      },
+      {
+        "author": [
+          "A",
+          789,
+          ""
+        ],
+        "position": 97
+      },
+      {
+        "author": [
+          "A",
+          790,
+          ""
+        ],
+        "position": 98
+      },
+      {
+        "author": [
+          "A",
+          791,
+          ""
+        ],
+        "position": 99
+      },
+      {
+        "author": [
+          "A",
+          792,
+          ""
+        ],
+        "position": 100
+      },
+      {
+        "author": [
+          "A",
+          793,
+          ""
+        ],
+        "position": 101
+      },
+      {
+        "author": [
+          "A",
+          794,
+          ""
+        ],
+        "position": 102
+      },
+      {
+        "author": [
+          "A",
+          795,
+          ""
+        ],
+        "position": 103
+      },
+      {
+        "author": [
+          "A",
+          796,
+          ""
+        ],
+        "position": 104
+      },
+      {
+        "author": [
+          "A",
+          797,
+          ""
+        ],
+        "position": 105
+      },
+      {
+        "author": [
+          "A",
+          798,
+          ""
+        ],
+        "position": 106
+      },
+      {
+        "author": [
+          "A",
+          799,
+          ""
+        ],
+        "position": 107
+      },
+      {
+        "author": [
+          "A",
+          800,
+          ""
+        ],
+        "position": 108
+      },
+      {
+        "author": [
+          "A",
+          801,
+          ""
+        ],
+        "position": 109
+      },
+      {
+        "author": [
+          "A",
+          802,
+          ""
+        ],
+        "position": 110
+      },
+      {
+        "author": [
+          "A",
+          803,
+          ""
+        ],
+        "position": 111
+      },
+      {
+        "author": [
+          "A",
+          804,
+          ""
+        ],
+        "position": 112
+      },
+      {
+        "author": [
+          "A",
+          805,
+          ""
+        ],
+        "position": 113
+      },
+      {
+        "author": [
+          "A",
+          806,
+          ""
+        ],
+        "position": 114
+      },
+      {
+        "author": [
+          "A",
+          807,
+          ""
+        ],
+        "position": 115
+      },
+      {
+        "author": [
+          "A",
+          808,
+          ""
+        ],
+        "position": 116
+      },
+      {
+        "author": [
+          "A",
+          809,
+          ""
+        ],
+        "position": 117
+      },
+      {
+        "author": [
+          "A",
+          810,
+          ""
+        ],
+        "position": 118
+      },
+      {
+        "author": [
+          "A",
+          811,
+          ""
+        ],
+        "position": 119
+      },
+      {
+        "author": [
+          "A",
+          812,
+          ""
+        ],
+        "position": 120
+      },
+      {
+        "author": [
+          "A",
+          813,
+          ""
+        ],
+        "position": 121
+      },
+      {
+        "author": [
+          "A",
+          814,
+          ""
+        ],
+        "position": 122
+      },
+      {
+        "author": [
+          "A",
+          815,
+          ""
+        ],
+        "position": 123
+      },
+      {
+        "author": [
+          "A",
+          816,
+          ""
+        ],
+        "position": 124
+      },
+      {
+        "author": [
+          "A",
+          817,
+          ""
+        ],
+        "position": 125
+      },
+      {
+        "author": [
+          "A",
+          818,
+          ""
+        ],
+        "position": 126
+      },
+      {
+        "author": [
+          "A",
+          819,
+          ""
+        ],
+        "position": 127
+      },
+      {
+        "author": [
+          "A",
+          820,
+          ""
+        ],
+        "position": 128
+      },
+      {
+        "author": [
+          "A",
+          821,
+          ""
+        ],
+        "position": 129
+      },
+      {
+        "author": [
+          "A",
+          822,
+          ""
+        ],
+        "position": 130
+      },
+      {
+        "author": [
+          "A",
+          823,
+          ""
+        ],
+        "position": 131
+      },
+      {
+        "author": [
+          "A",
+          824,
+          ""
+        ],
+        "position": 132
+      },
+      {
+        "author": [
+          "A",
+          825,
+          ""
+        ],
+        "position": 133
+      },
+      {
+        "author": [
+          "A",
+          826,
+          ""
+        ],
+        "position": 134
+      },
+      {
+        "author": [
+          "A",
+          827,
+          ""
+        ],
+        "position": 135
+      },
+      {
+        "author": [
+          "A",
+          828,
+          ""
+        ],
+        "position": 136
+      },
+      {
+        "author": [
+          "A",
+          829,
+          ""
+        ],
+        "position": 137
+      },
+      {
+        "author": [
+          "A",
+          830,
+          ""
+        ],
+        "position": 138
+      },
+      {
+        "author": [
+          "A",
+          831,
+          ""
+        ],
+        "position": 139
+      },
+      {
+        "author": [
+          "A",
+          832,
+          ""
+        ],
+        "position": 140
+      },
+      {
+        "author": [
+          "A",
+          833,
+          ""
+        ],
+        "position": 141
+      },
+      {
+        "author": [
+          "A",
+          834,
+          ""
+        ],
+        "position": 142
+      },
+      {
+        "author": [
+          "A",
+          835,
+          ""
+        ],
+        "position": 143
+      },
+      {
+        "author": [
+          "A",
+          836,
+          ""
+        ],
+        "position": 144
+      },
+      {
+        "author": [
+          "A",
+          837,
+          ""
+        ],
+        "position": 145
+      },
+      {
+        "author": [
+          "A",
+          838,
+          ""
+        ],
+        "position": 146
+      },
+      {
+        "author": [
+          "A",
+          839,
+          ""
+        ],
+        "position": 147
+      },
+      {
+        "author": [
+          "A",
+          840,
+          ""
+        ],
+        "position": 148
+      },
+      {
+        "author": [
+          "A",
+          841,
+          ""
+        ],
+        "position": 149
+      },
+      {
+        "author": [
+          "A",
+          842,
+          ""
+        ],
+        "position": 150
+      },
+      {
+        "author": [
+          "A",
+          843,
+          ""
+        ],
+        "position": 151
+      },
+      {
+        "author": [
+          "A",
+          844,
+          ""
+        ],
+        "position": 152
+      },
+      {
+        "author": [
+          "A",
+          845,
+          ""
+        ],
+        "position": 153
+      },
+      {
+        "author": [
+          "A",
+          846,
+          ""
+        ],
+        "position": 154
+      },
+      {
+        "author": [
+          "A",
+          847,
+          ""
+        ],
+        "position": 155
+      },
+      {
+        "author": [
+          "A",
+          848,
+          ""
+        ],
+        "position": 156
+      },
+      {
+        "author": [
+          "A",
+          849,
+          ""
+        ],
+        "position": 157
+      },
+      {
+        "author": [
+          "A",
+          850,
+          ""
+        ],
+        "position": 158
+      },
+      {
+        "author": [
+          "A",
+          851,
+          ""
+        ],
+        "position": 159
+      },
+      {
+        "author": [
+          "A",
+          852,
+          ""
+        ],
+        "position": 160
+      },
+      {
+        "author": [
+          "A",
+          853,
+          ""
+        ],
+        "position": 161
+      },
+      {
+        "author": [
+          "A",
+          854,
+          ""
+        ],
+        "position": 162
+      },
+      {
+        "author": [
+          "A",
+          855,
+          ""
+        ],
+        "position": 163
+      },
+      {
+        "author": [
+          "A",
+          856,
+          ""
+        ],
+        "position": 164
+      },
+      {
+        "author": [
+          "A",
+          857,
+          ""
+        ],
+        "position": 165
+      },
+      {
+        "author": [
+          "A",
+          858,
+          ""
+        ],
+        "position": 166
+      },
+      {
+        "author": [
+          "A",
+          859,
+          ""
+        ],
+        "position": 167
+      },
+      {
+        "author": [
+          "A",
+          860,
+          ""
+        ],
+        "position": 168
+      },
+      {
+        "author": [
+          "A",
+          861,
+          ""
+        ],
+        "position": 169
+      },
+      {
+        "author": [
+          "A",
+          862,
+          ""
+        ],
+        "position": 170
+      },
+      {
+        "author": [
+          "A",
+          866,
+          ""
+        ],
+        "position": 174
+      },
+      {
+        "author": [
+          "A",
+          867,
+          ""
+        ],
+        "position": 175
+      },
+      {
+        "author": [
+          "A",
+          868,
+          ""
+        ],
+        "position": 176
+      },
+      {
+        "author": [
+          "A",
+          869,
+          ""
+        ],
+        "position": 177
+      },
+      {
+        "author": [
+          "A",
+          870,
+          ""
+        ],
+        "position": 178
+      },
+      {
+        "author": [
+          "A",
+          871,
+          ""
+        ],
+        "position": 179
+      },
+      {
+        "author": [
+          "A",
+          872,
+          ""
+        ],
+        "position": 180
+      },
+      {
+        "author": [
+          "A",
+          875,
+          ""
+        ],
+        "position": 183
+      },
+      {
+        "author": [
+          "A",
+          876,
+          ""
+        ],
+        "position": 184
+      },
+      {
+        "author": [
+          "A",
+          877,
+          ""
+        ],
+        "position": 185
+      },
+      {
+        "author": [
+          "A",
+          878,
+          ""
+        ],
+        "position": 186
+      },
+      {
+        "author": [
+          "A",
+          879,
+          ""
+        ],
+        "position": 187
+      },
+      {
+        "author": [
+          "A",
+          880,
+          ""
+        ],
+        "position": 188
+      },
+      {
+        "author": [
+          "A",
+          881,
+          ""
+        ],
+        "position": 189
+      },
+      {
+        "author": [
+          "A",
+          882,
+          ""
+        ],
+        "position": 190
+      },
+      {
+        "author": [
+          "A",
+          883,
+          ""
+        ],
+        "position": 191
+      },
+      {
+        "author": [
+          "A",
+          884,
+          ""
+        ],
+        "position": 192
+      },
+      {
+        "author": [
+          "A",
+          885,
+          ""
+        ],
+        "position": 193
+      },
+      {
+        "author": [
+          "A",
+          886,
+          ""
+        ],
+        "position": 194
+      },
+      {
+        "author": [
+          "A",
+          887,
+          ""
+        ],
+        "position": 195
+      },
+      {
+        "author": [
+          "A",
+          888,
+          ""
+        ],
+        "position": 196
+      },
+      {
+        "author": [
+          "A",
+          889,
+          ""
+        ],
+        "position": 197
+      },
+      {
+        "author": [
+          "A",
+          890,
+          ""
+        ],
+        "position": 198
+      },
+      {
+        "author": [
+          "A",
+          891,
+          ""
+        ],
+        "position": 199
+      },
+      {
+        "author": [
+          "A",
+          892,
+          ""
+        ],
+        "position": 200
+      },
+      {
+        "author": [
+          "A",
+          893,
+          ""
+        ],
+        "position": 201
+      },
+      {
+        "author": [
+          "A",
+          894,
+          ""
+        ],
+        "position": 202
+      },
+      {
+        "author": [
+          "A",
+          895,
+          ""
+        ],
+        "position": 203
+      },
+      {
+        "author": [
+          "A",
+          896,
+          ""
+        ],
+        "position": 204
+      },
+      {
+        "author": [
+          "A",
+          897,
+          ""
+        ],
+        "position": 205
+      },
+      {
+        "author": [
+          "A",
+          898,
+          ""
+        ],
+        "position": 206
+      },
+      {
+        "author": [
+          "A",
+          899,
+          ""
+        ],
+        "position": 207
+      },
+      {
+        "author": [
+          "A",
+          900,
+          ""
+        ],
+        "position": 208
+      },
+      {
+        "author": [
+          "A",
+          901,
+          ""
+        ],
+        "position": 209
+      },
+      {
+        "author": [
+          "A",
+          902,
+          ""
+        ],
+        "position": 210
+      },
+      {
+        "author": [
+          "A",
+          903,
+          ""
+        ],
+        "position": 211
+      },
+      {
+        "author": [
+          "A",
+          904,
+          ""
+        ],
+        "position": 212
+      },
+      {
+        "author": [
+          "A",
+          905,
+          ""
+        ],
+        "position": 213
+      },
+      {
+        "author": [
+          "A",
+          906,
+          ""
+        ],
+        "position": 214
+      },
+      {
+        "author": [
+          "A",
+          907,
+          ""
+        ],
+        "position": 215
+      },
+      {
+        "author": [
+          "A",
+          908,
+          ""
+        ],
+        "position": 216
+      },
+      {
+        "author": [
+          "A",
+          909,
+          ""
+        ],
+        "position": 217
+      },
+      {
+        "author": [
+          "A",
+          910,
+          ""
+        ],
+        "position": 218
+      },
+      {
+        "author": [
+          "A",
+          911,
+          ""
+        ],
+        "position": 219
+      },
+      {
+        "author": [
+          "A",
+          912,
+          ""
+        ],
+        "position": 220
+      },
+      {
+        "author": [
+          "A",
+          913,
+          ""
+        ],
+        "position": 221
+      },
+      {
+        "author": [
+          "A",
+          914,
+          ""
+        ],
+        "position": 222
+      },
+      {
+        "author": [
+          "A",
+          915,
+          ""
+        ],
+        "position": 223
+      },
+      {
+        "author": [
+          "A",
+          916,
+          ""
+        ],
+        "position": 224
+      },
+      {
+        "author": [
+          "A",
+          917,
+          ""
+        ],
+        "position": 225
+      },
+      {
+        "author": [
+          "A",
+          918,
+          ""
+        ],
+        "position": 226
+      },
+      {
+        "author": [
+          "A",
+          919,
+          ""
+        ],
+        "position": 227
+      },
+      {
+        "author": [
+          "A",
+          920,
+          ""
+        ],
+        "position": 228
+      },
+      {
+        "author": [
+          "A",
+          921,
+          ""
+        ],
+        "position": 229
+      },
+      {
+        "author": [
+          "A",
+          922,
+          ""
+        ],
+        "position": 230
+      },
+      {
+        "author": [
+          "A",
+          923,
+          ""
+        ],
+        "position": 231
+      },
+      {
+        "author": [
+          "A",
+          924,
+          ""
+        ],
+        "position": 232
+      },
+      {
+        "author": [
+          "A",
+          925,
+          ""
+        ],
+        "position": 233
+      },
+      {
+        "author": [
+          "A",
+          926,
+          ""
+        ],
+        "position": 234
+      },
+      {
+        "author": [
+          "A",
+          927,
+          ""
+        ],
+        "position": 235
+      },
+      {
+        "author": [
+          "A",
+          928,
+          ""
+        ],
+        "position": 236
+      },
+      {
+        "author": [
+          "A",
+          929,
+          ""
+        ],
+        "position": 237
+      },
+      {
+        "author": [
+          "A",
+          930,
+          ""
+        ],
+        "position": 238
+      },
+      {
+        "author": [
+          "A",
+          931,
+          ""
+        ],
+        "position": 239
+      },
+      {
+        "author": [
+          "A",
+          932,
+          ""
+        ],
+        "position": 240
+      },
+      {
+        "author": [
+          "A",
+          933,
+          ""
+        ],
+        "position": 241
+      },
+      {
+        "author": [
+          "A",
+          934,
+          ""
+        ],
+        "position": 242
+      },
+      {
+        "author": [
+          "A",
+          935,
+          ""
+        ],
+        "position": 243
+      },
+      {
+        "author": [
+          "A",
+          936,
+          ""
+        ],
+        "position": 244
+      },
+      {
+        "author": [
+          "A",
+          937,
+          ""
+        ],
+        "position": 245
+      },
+      {
+        "author": [
+          "A",
+          938,
+          ""
+        ],
+        "position": 246
+      },
+      {
+        "author": [
+          "A",
+          939,
+          ""
+        ],
+        "position": 247
+      },
+      {
+        "author": [
+          "A",
+          940,
+          ""
+        ],
+        "position": 248
+      },
+      {
+        "author": [
+          "A",
+          941,
+          ""
+        ],
+        "position": 249
+      },
+      {
+        "author": [
+          "A",
+          942,
+          ""
+        ],
+        "position": 250
+      },
+      {
+        "author": [
+          "A",
+          943,
+          ""
+        ],
+        "position": 251
+      },
+      {
+        "author": [
+          "A",
+          944,
+          ""
+        ],
+        "position": 252
+      },
+      {
+        "author": [
+          "A",
+          945,
+          ""
+        ],
+        "position": 253
+      },
+      {
+        "author": [
+          "A",
+          946,
+          ""
+        ],
+        "position": 254
+      },
+      {
+        "author": [
+          "A",
+          947,
+          ""
+        ],
+        "position": 255
+      },
+      {
+        "author": [
+          "A",
+          948,
+          ""
+        ],
+        "position": 256
+      },
+      {
+        "author": [
+          "A",
+          949,
+          ""
+        ],
+        "position": 257
+      },
+      {
+        "author": [
+          "A",
+          950,
+          ""
+        ],
+        "position": 258
+      },
+      {
+        "author": [
+          "A",
+          951,
+          ""
+        ],
+        "position": 259
+      },
+      {
+        "author": [
+          "A",
+          952,
+          ""
+        ],
+        "position": 260
+      },
+      {
+        "author": [
+          "A",
+          953,
+          ""
+        ],
+        "position": 261
+      },
+      {
+        "author": [
+          "A",
+          954,
+          ""
+        ],
+        "position": 262
+      },
+      {
+        "author": [
+          "A",
+          955,
+          ""
+        ],
+        "position": 263
+      },
+      {
+        "author": [
+          "A",
+          956,
+          ""
+        ],
+        "position": 264
+      },
+      {
+        "author": [
+          "A",
+          957,
+          ""
+        ],
+        "position": 265
+      },
+      {
+        "author": [
+          "A",
+          958,
+          ""
+        ],
+        "position": 266
+      },
+      {
+        "author": [
+          "A",
+          959,
+          ""
+        ],
+        "position": 267
+      },
+      {
+        "author": [
+          "A",
+          960,
+          ""
+        ],
+        "position": 268
+      },
+      {
+        "author": [
+          "A",
+          961,
+          ""
+        ],
+        "position": 269
+      },
+      {
+        "author": [
+          "A",
+          962,
+          ""
+        ],
+        "position": 270
+      },
+      {
+        "author": [
+          "A",
+          963,
+          ""
+        ],
+        "position": 271
+      },
+      {
+        "author": [
+          "A",
+          964,
+          ""
+        ],
+        "position": 272
+      },
+      {
+        "author": [
+          "A",
+          965,
+          ""
+        ],
+        "position": 273
+      },
+      {
+        "author": [
+          "A",
+          966,
+          ""
+        ],
+        "position": 274
+      },
+      {
+        "author": [
+          "A",
+          967,
+          ""
+        ],
+        "position": 275
+      },
+      {
+        "author": [
+          "A",
+          968,
+          ""
+        ],
+        "position": 276
+      },
+      {
+        "author": [
+          "A",
+          969,
+          ""
+        ],
+        "position": 277
+      },
+      {
+        "author": [
+          "A",
+          970,
+          ""
+        ],
+        "position": 278
+      },
+      {
+        "author": [
+          "A",
+          971,
+          ""
+        ],
+        "position": 279
+      },
+      {
+        "author": [
+          "A",
+          972,
+          ""
+        ],
+        "position": 280
+      },
+      {
+        "author": [
+          "A",
+          973,
+          ""
+        ],
+        "position": 281
+      },
+      {
+        "author": [
+          "A",
+          974,
+          ""
+        ],
+        "position": 282
+      },
+      {
+        "author": [
+          "A",
+          975,
+          ""
+        ],
+        "position": 283
+      },
+      {
+        "author": [
+          "A",
+          976,
+          ""
+        ],
+        "position": 284
+      },
+      {
+        "author": [
+          "A",
+          977,
+          ""
+        ],
+        "position": 285
+      },
+      {
+        "author": [
+          "A",
+          978,
+          ""
+        ],
+        "position": 286
+      },
+      {
+        "author": [
+          "A",
+          979,
+          ""
+        ],
+        "position": 287
+      },
+      {
+        "author": [
+          "A",
+          980,
+          ""
+        ],
+        "position": 288
+      },
+      {
+        "author": [
+          "A",
+          981,
+          ""
+        ],
+        "position": 289
+      },
+      {
+        "author": [
+          "A",
+          982,
+          ""
+        ],
+        "position": 290
+      },
+      {
+        "author": [
+          "A",
+          983,
+          ""
+        ],
+        "position": 291
+      },
+      {
+        "author": [
+          "A",
+          984,
+          ""
+        ],
+        "position": 292
+      },
+      {
+        "author": [
+          "A",
+          1008,
+          ""
+        ],
+        "position": 316
+      },
+      {
+        "author": [
+          "A",
+          1009,
+          ""
+        ],
+        "position": 317
+      },
+      {
+        "author": [
+          "A",
+          1010,
+          ""
+        ],
+        "position": 318
+      },
+      {
+        "author": [
+          "A",
+          1011,
+          ""
+        ],
+        "position": 319
+      },
+      {
+        "author": [
+          "A",
+          1012,
+          ""
+        ],
+        "position": 320
+      },
+      {
+        "author": [
+          "A",
+          1013,
+          ""
+        ],
+        "position": 321
+      },
+      {
+        "author": [
+          "A",
+          1014,
+          ""
+        ],
+        "position": 322
+      },
+      {
+        "author": [
+          "A",
+          1015,
+          ""
+        ],
+        "position": 323
+      },
+      {
+        "author": [
+          "A",
+          1016,
+          ""
+        ],
+        "position": 324
+      },
+      {
+        "author": [
+          "A",
+          1017,
+          ""
+        ],
+        "position": 325
+      }
+    ],
+    "unmapped_polymer_residues": [],
+    "baseline": {
+      "accepted": true,
+      "reasons": [],
+      "all_atom_rmsd_angstrom": 0.0,
+      "ca_rmsd_angstrom": 0.0,
+      "backbone_rmsd_angstrom": 0.0,
+      "cofactor_rmsd_angstrom": 0.0,
+      "max_displacement_angstrom": 0.0,
+      "max_displacement_atom": {
+        "chain": "A",
+        "seq": 698,
+        "name": "C",
+        "insertion": ""
+      },
+      "max_bond_change_angstrom": 0.0,
+      "max_angle_change_degrees": 0.0,
+      "reference_clashes": 1,
+      "variant_clashes": 1,
+      "new_severe_clashes": 0,
+      "edited_rotamers": []
+    },
+    "screen_counts_including_noop": {
+      "accepted": 554,
+      "rejected": 23,
+      "reason:unacceptable chi1 rotamer": 20,
+      "reason:new severe clash": 3
+    },
+    "accepted_all_atom_rmsd_range_angstrom": [
+      0.0,
+      0.018217279487391533
+    ],
+    "limitations": "Heavy-atom geometry only. Ligand contacts within 4 \u00c5 and deposited links are protected; additional functional annotations require review."
+  },
+  "AF-P00914-F1": {
+    "source": "reports/hopID/ticket-184/predictions/AF-P00914-F1-model_v6.cif",
+    "sha256": "1a382ee705bfed8efa15ceff09b731b7e7a37fee82d9758791788c2cdd7aaa78",
+    "description": "AlphaFold v6 prediction, cofactor-free virtual geometry",
+    "source_revision": {
+      "data_content_type": "Structure model",
+      "major_revision": "6",
+      "minor_revision": "0",
+      "ordinal": "6",
+      "revision_date": "2025-08-01"
+    },
+    "model": "first",
+    "assembly": "deposited asymmetric unit",
+    "exposure": "development",
+    "chains": [
+      "A"
+    ],
+    "atom_count": 3790,
+    "polymer_residues": 472,
+    "eligible_chi1_residues": [
+      [
+        "A",
+        2,
+        ""
+      ],
+      [
+        "A",
+        3,
+        ""
+      ],
+      [
+        "A",
+        5,
+        ""
+      ],
+      [
+        "A",
+        6,
+        ""
+      ],
+      [
+        "A",
+        12,
+        ""
+      ],
+      [
+        "A",
+        14,
+        ""
+      ],
+      [
+        "A",
+        18,
+        ""
+      ],
+      [
+        "A",
+        20,
+        ""
+      ],
+      [
+        "A",
+        27,
+        ""
+      ],
+      [
+        "A",
+        28,
+        ""
+      ],
+      [
+        "A",
+        31,
+        ""
+      ],
+      [
+        "A",
+        32,
+        ""
+      ],
+      [
+        "A",
+        34,
+        ""
+      ],
+      [
+        "A",
+        36,
+        ""
+      ],
+      [
+        "A",
+        38,
+        ""
+      ],
+      [
+        "A",
+        44,
+        ""
+      ],
+      [
+        "A",
+        48,
+        ""
+      ],
+      [
+        "A",
+        54,
+        ""
+      ],
+      [
+        "A",
+        55,
+        ""
+      ],
+      [
+        "A",
+        59,
+        ""
+      ],
+      [
+        "A",
+        62,
+        ""
+      ],
+      [
+        "A",
+        64,
+        ""
+      ],
+      [
+        "A",
+        66,
+        ""
+      ],
+      [
+        "A",
+        71,
+        ""
+      ],
+      [
+        "A",
+        73,
+        ""
+      ],
+      [
+        "A",
+        74,
+        ""
+      ],
+      [
+        "A",
+        78,
+        ""
+      ],
+      [
+        "A",
+        82,
+        ""
+      ],
+      [
+        "A",
+        84,
+        ""
+      ],
+      [
+        "A",
+        85,
+        ""
+      ],
+      [
+        "A",
+        87,
+        ""
+      ],
+      [
+        "A",
+        88,
+        ""
+      ],
+      [
+        "A",
+        91,
+        ""
+      ],
+      [
+        "A",
+        96,
+        ""
+      ],
+      [
+        "A",
+        97,
+        ""
+      ],
+      [
+        "A",
+        98,
+        ""
+      ],
+      [
+        "A",
+        100,
+        ""
+      ],
+      [
+        "A",
+        108,
+        ""
+      ],
+      [
+        "A",
+        115,
+        ""
+      ],
+      [
+        "A",
+        117,
+        ""
+      ],
+      [
+        "A",
+        121,
+        ""
+      ],
+      [
+        "A",
+        124,
+        ""
+      ],
+      [
+        "A",
+        125,
+        ""
+      ],
+      [
+        "A",
+        132,
+        ""
+      ],
+      [
+        "A",
+        133,
+        ""
+      ],
+      [
+        "A",
+        134,
+        ""
+      ],
+      [
+        "A",
+        135,
+        ""
+      ],
+      [
+        "A",
+        140,
+        ""
+      ],
+      [
+        "A",
+        142,
+        ""
+      ],
+      [
+        "A",
+        150,
+        ""
+      ],
+      [
+        "A",
+        152,
+        ""
+      ],
+      [
+        "A",
+        159,
+        ""
+      ],
+      [
+        "A",
+        162,
+        ""
+      ],
+      [
+        "A",
+        170,
+        ""
+      ],
+      [
+        "A",
+        175,
+        ""
+      ],
+      [
+        "A",
+        177,
+        ""
+      ],
+      [
+        "A",
+        178,
+        ""
+      ],
+      [
+        "A",
+        180,
+        ""
+      ],
+      [
+        "A",
+        181,
+        ""
+      ],
+      [
+        "A",
+        184,
+        ""
+      ],
+      [
+        "A",
+        186,
+        ""
+      ],
+      [
+        "A",
+        187,
+        ""
+      ],
+      [
+        "A",
+        188,
+        ""
+      ],
+      [
+        "A",
+        189,
+        ""
+      ],
+      [
+        "A",
+        195,
+        ""
+      ],
+      [
+        "A",
+        198,
+        ""
+      ],
+      [
+        "A",
+        203,
+        ""
+      ],
+      [
+        "A",
+        209,
+        ""
+      ],
+      [
+        "A",
+        212,
+        ""
+      ],
+      [
+        "A",
+        232,
+        ""
+      ],
+      [
+        "A",
+        235,
+        ""
+      ],
+      [
+        "A",
+        236,
+        ""
+      ],
+      [
+        "A",
+        238,
+        ""
+      ],
+      [
+        "A",
+        239,
+        ""
+      ],
+      [
+        "A",
+        241,
+        ""
+      ],
+      [
+        "A",
+        242,
+        ""
+      ],
+      [
+        "A",
+        244,
+        ""
+      ],
+      [
+        "A",
+        247,
+        ""
+      ],
+      [
+        "A",
+        248,
+        ""
+      ],
+      [
+        "A",
+        253,
+        ""
+      ],
+      [
+        "A",
+        256,
+        ""
+      ],
+      [
+        "A",
+        257,
+        ""
+      ],
+      [
+        "A",
+        264,
+        ""
+      ],
+      [
+        "A",
+        270,
+        ""
+      ],
+      [
+        "A",
+        271,
+        ""
+      ],
+      [
+        "A",
+        273,
+        ""
+      ],
+      [
+        "A",
+        276,
+        ""
+      ],
+      [
+        "A",
+        277,
+        ""
+      ],
+      [
+        "A",
+        285,
+        ""
+      ],
+      [
+        "A",
+        286,
+        ""
+      ],
+      [
+        "A",
+        287,
+        ""
+      ],
+      [
+        "A",
+        291,
+        ""
+      ],
+      [
+        "A",
+        292,
+        ""
+      ],
+      [
+        "A",
+        299,
+        ""
+      ],
+      [
+        "A",
+        302,
+        ""
+      ],
+      [
+        "A",
+        305,
+        ""
+      ],
+      [
+        "A",
+        309,
+        ""
+      ],
+      [
+        "A",
+        314,
+        ""
+      ],
+      [
+        "A",
+        322,
+        ""
+      ],
+      [
+        "A",
+        326,
+        ""
+      ],
+      [
+        "A",
+        327,
+        ""
+      ],
+      [
+        "A",
+        334,
+        ""
+      ],
+      [
+        "A",
+        336,
+        ""
+      ],
+      [
+        "A",
+        337,
+        ""
+      ],
+      [
+        "A",
+        344,
+        ""
+      ],
+      [
+        "A",
+        347,
+        ""
+      ],
+      [
+        "A",
+        348,
+        ""
+      ],
+      [
+        "A",
+        350,
+        ""
+      ],
+      [
+        "A",
+        352,
+        ""
+      ],
+      [
+        "A",
+        353,
+        ""
+      ],
+      [
+        "A",
+        356,
+        ""
+      ],
+      [
+        "A",
+        357,
+        ""
+      ],
+      [
+        "A",
+        358,
+        ""
+      ],
+      [
+        "A",
+        369,
+        ""
+      ],
+      [
+        "A",
+        371,
+        ""
+      ],
+      [
+        "A",
+        372,
+        ""
+      ],
+      [
+        "A",
+        376,
+        ""
+      ],
+      [
+        "A",
+        388,
+        ""
+      ],
+      [
+        "A",
+        389,
+        ""
+      ],
+      [
+        "A",
+        391,
+        ""
+      ],
+      [
+        "A",
+        399,
+        ""
+      ],
+      [
+        "A",
+        403,
+        ""
+      ],
+      [
+        "A",
+        404,
+        ""
+      ],
+      [
+        "A",
+        416,
+        ""
+      ],
+      [
+        "A",
+        420,
+        ""
+      ],
+      [
+        "A",
+        423,
+        ""
+      ],
+      [
+        "A",
+        426,
+        ""
+      ],
+      [
+        "A",
+        430,
+        ""
+      ],
+      [
+        "A",
+        431,
+        ""
+      ],
+      [
+        "A",
+        443,
+        ""
+      ],
+      [
+        "A",
+        444,
+        ""
+      ],
+      [
+        "A",
+        445,
+        ""
+      ],
+      [
+        "A",
+        451,
+        ""
+      ],
+      [
+        "A",
+        452,
+        ""
+      ],
+      [
+        "A",
+        459,
+        ""
+      ],
+      [
+        "A",
+        461,
+        ""
+      ],
+      [
+        "A",
+        462,
+        ""
+      ]
+    ],
+    "protected_residues": [],
+    "protection_reasons": [],
+    "screen_protocol": "Single chi1 edits, 0 then -5,+5,-10,+10,-15,+15 degrees; residue-key order. No combined edits.",
+    "validator": "Heavy-atom overlap >0.6 \u00c5; adjacent polymer residues excluded. Staggered chi1 within 40 degrees. Bond 0.01 \u00c5 and angle 1 degree tolerances.",
+    "coordination_note": null,
+    "polymer_positions": [
+      {
+        "author": [
+          "A",
+          1,
+          ""
+        ],
+        "position": 1
+      },
+      {
+        "author": [
+          "A",
+          2,
+          ""
+        ],
+        "position": 2
+      },
+      {
+        "author": [
+          "A",
+          3,
+          ""
+        ],
+        "position": 3
+      },
+      {
+        "author": [
+          "A",
+          4,
+          ""
+        ],
+        "position": 4
+      },
+      {
+        "author": [
+          "A",
+          5,
+          ""
+        ],
+        "position": 5
+      },
+      {
+        "author": [
+          "A",
+          6,
+          ""
+        ],
+        "position": 6
+      },
+      {
+        "author": [
+          "A",
+          7,
+          ""
+        ],
+        "position": 7
+      },
+      {
+        "author": [
+          "A",
+          8,
+          ""
+        ],
+        "position": 8
+      },
+      {
+        "author": [
+          "A",
+          9,
+          ""
+        ],
+        "position": 9
+      },
+      {
+        "author": [
+          "A",
+          10,
+          ""
+        ],
+        "position": 10
+      },
+      {
+        "author": [
+          "A",
+          11,
+          ""
+        ],
+        "position": 11
+      },
+      {
+        "author": [
+          "A",
+          12,
+          ""
+        ],
+        "position": 12
+      },
+      {
+        "author": [
+          "A",
+          13,
+          ""
+        ],
+        "position": 13
+      },
+      {
+        "author": [
+          "A",
+          14,
+          ""
+        ],
+        "position": 14
+      },
+      {
+        "author": [
+          "A",
+          15,
+          ""
+        ],
+        "position": 15
+      },
+      {
+        "author": [
+          "A",
+          16,
+          ""
+        ],
+        "position": 16
+      },
+      {
+        "author": [
+          "A",
+          17,
+          ""
+        ],
+        "position": 17
+      },
+      {
+        "author": [
+          "A",
+          18,
+          ""
+        ],
+        "position": 18
+      },
+      {
+        "author": [
+          "A",
+          19,
+          ""
+        ],
+        "position": 19
+      },
+      {
+        "author": [
+          "A",
+          20,
+          ""
+        ],
+        "position": 20
+      },
+      {
+        "author": [
+          "A",
+          21,
+          ""
+        ],
+        "position": 21
+      },
+      {
+        "author": [
+          "A",
+          22,
+          ""
+        ],
+        "position": 22
+      },
+      {
+        "author": [
+          "A",
+          23,
+          ""
+        ],
+        "position": 23
+      },
+      {
+        "author": [
+          "A",
+          24,
+          ""
+        ],
+        "position": 24
+      },
+      {
+        "author": [
+          "A",
+          25,
+          ""
+        ],
+        "position": 25
+      },
+      {
+        "author": [
+          "A",
+          26,
+          ""
+        ],
+        "position": 26
+      },
+      {
+        "author": [
+          "A",
+          27,
+          ""
+        ],
+        "position": 27
+      },
+      {
+        "author": [
+          "A",
+          28,
+          ""
+        ],
+        "position": 28
+      },
+      {
+        "author": [
+          "A",
+          29,
+          ""
+        ],
+        "position": 29
+      },
+      {
+        "author": [
+          "A",
+          30,
+          ""
+        ],
+        "position": 30
+      },
+      {
+        "author": [
+          "A",
+          31,
+          ""
+        ],
+        "position": 31
+      },
+      {
+        "author": [
+          "A",
+          32,
+          ""
+        ],
+        "position": 32
+      },
+      {
+        "author": [
+          "A",
+          33,
+          ""
+        ],
+        "position": 33
+      },
+      {
+        "author": [
+          "A",
+          34,
+          ""
+        ],
+        "position": 34
+      },
+      {
+        "author": [
+          "A",
+          35,
+          ""
+        ],
+        "position": 35
+      },
+      {
+        "author": [
+          "A",
+          36,
+          ""
+        ],
+        "position": 36
+      },
+      {
+        "author": [
+          "A",
+          37,
+          ""
+        ],
+        "position": 37
+      },
+      {
+        "author": [
+          "A",
+          38,
+          ""
+        ],
+        "position": 38
+      },
+      {
+        "author": [
+          "A",
+          39,
+          ""
+        ],
+        "position": 39
+      },
+      {
+        "author": [
+          "A",
+          40,
+          ""
+        ],
+        "position": 40
+      },
+      {
+        "author": [
+          "A",
+          41,
+          ""
+        ],
+        "position": 41
+      },
+      {
+        "author": [
+          "A",
+          42,
+          ""
+        ],
+        "position": 42
+      },
+      {
+        "author": [
+          "A",
+          43,
+          ""
+        ],
+        "position": 43
+      },
+      {
+        "author": [
+          "A",
+          44,
+          ""
+        ],
+        "position": 44
+      },
+      {
+        "author": [
+          "A",
+          45,
+          ""
+        ],
+        "position": 45
+      },
+      {
+        "author": [
+          "A",
+          46,
+          ""
+        ],
+        "position": 46
+      },
+      {
+        "author": [
+          "A",
+          47,
+          ""
+        ],
+        "position": 47
+      },
+      {
+        "author": [
+          "A",
+          48,
+          ""
+        ],
+        "position": 48
+      },
+      {
+        "author": [
+          "A",
+          49,
+          ""
+        ],
+        "position": 49
+      },
+      {
+        "author": [
+          "A",
+          50,
+          ""
+        ],
+        "position": 50
+      },
+      {
+        "author": [
+          "A",
+          51,
+          ""
+        ],
+        "position": 51
+      },
+      {
+        "author": [
+          "A",
+          52,
+          ""
+        ],
+        "position": 52
+      },
+      {
+        "author": [
+          "A",
+          53,
+          ""
+        ],
+        "position": 53
+      },
+      {
+        "author": [
+          "A",
+          54,
+          ""
+        ],
+        "position": 54
+      },
+      {
+        "author": [
+          "A",
+          55,
+          ""
+        ],
+        "position": 55
+      },
+      {
+        "author": [
+          "A",
+          56,
+          ""
+        ],
+        "position": 56
+      },
+      {
+        "author": [
+          "A",
+          57,
+          ""
+        ],
+        "position": 57
+      },
+      {
+        "author": [
+          "A",
+          58,
+          ""
+        ],
+        "position": 58
+      },
+      {
+        "author": [
+          "A",
+          59,
+          ""
+        ],
+        "position": 59
+      },
+      {
+        "author": [
+          "A",
+          60,
+          ""
+        ],
+        "position": 60
+      },
+      {
+        "author": [
+          "A",
+          61,
+          ""
+        ],
+        "position": 61
+      },
+      {
+        "author": [
+          "A",
+          62,
+          ""
+        ],
+        "position": 62
+      },
+      {
+        "author": [
+          "A",
+          63,
+          ""
+        ],
+        "position": 63
+      },
+      {
+        "author": [
+          "A",
+          64,
+          ""
+        ],
+        "position": 64
+      },
+      {
+        "author": [
+          "A",
+          65,
+          ""
+        ],
+        "position": 65
+      },
+      {
+        "author": [
+          "A",
+          66,
+          ""
+        ],
+        "position": 66
+      },
+      {
+        "author": [
+          "A",
+          67,
+          ""
+        ],
+        "position": 67
+      },
+      {
+        "author": [
+          "A",
+          68,
+          ""
+        ],
+        "position": 68
+      },
+      {
+        "author": [
+          "A",
+          69,
+          ""
+        ],
+        "position": 69
+      },
+      {
+        "author": [
+          "A",
+          70,
+          ""
+        ],
+        "position": 70
+      },
+      {
+        "author": [
+          "A",
+          71,
+          ""
+        ],
+        "position": 71
+      },
+      {
+        "author": [
+          "A",
+          72,
+          ""
+        ],
+        "position": 72
+      },
+      {
+        "author": [
+          "A",
+          73,
+          ""
+        ],
+        "position": 73
+      },
+      {
+        "author": [
+          "A",
+          74,
+          ""
+        ],
+        "position": 74
+      },
+      {
+        "author": [
+          "A",
+          75,
+          ""
+        ],
+        "position": 75
+      },
+      {
+        "author": [
+          "A",
+          76,
+          ""
+        ],
+        "position": 76
+      },
+      {
+        "author": [
+          "A",
+          77,
+          ""
+        ],
+        "position": 77
+      },
+      {
+        "author": [
+          "A",
+          78,
+          ""
+        ],
+        "position": 78
+      },
+      {
+        "author": [
+          "A",
+          79,
+          ""
+        ],
+        "position": 79
+      },
+      {
+        "author": [
+          "A",
+          80,
+          ""
+        ],
+        "position": 80
+      },
+      {
+        "author": [
+          "A",
+          81,
+          ""
+        ],
+        "position": 81
+      },
+      {
+        "author": [
+          "A",
+          82,
+          ""
+        ],
+        "position": 82
+      },
+      {
+        "author": [
+          "A",
+          83,
+          ""
+        ],
+        "position": 83
+      },
+      {
+        "author": [
+          "A",
+          84,
+          ""
+        ],
+        "position": 84
+      },
+      {
+        "author": [
+          "A",
+          85,
+          ""
+        ],
+        "position": 85
+      },
+      {
+        "author": [
+          "A",
+          86,
+          ""
+        ],
+        "position": 86
+      },
+      {
+        "author": [
+          "A",
+          87,
+          ""
+        ],
+        "position": 87
+      },
+      {
+        "author": [
+          "A",
+          88,
+          ""
+        ],
+        "position": 88
+      },
+      {
+        "author": [
+          "A",
+          89,
+          ""
+        ],
+        "position": 89
+      },
+      {
+        "author": [
+          "A",
+          90,
+          ""
+        ],
+        "position": 90
+      },
+      {
+        "author": [
+          "A",
+          91,
+          ""
+        ],
+        "position": 91
+      },
+      {
+        "author": [
+          "A",
+          92,
+          ""
+        ],
+        "position": 92
+      },
+      {
+        "author": [
+          "A",
+          93,
+          ""
+        ],
+        "position": 93
+      },
+      {
+        "author": [
+          "A",
+          94,
+          ""
+        ],
+        "position": 94
+      },
+      {
+        "author": [
+          "A",
+          95,
+          ""
+        ],
+        "position": 95
+      },
+      {
+        "author": [
+          "A",
+          96,
+          ""
+        ],
+        "position": 96
+      },
+      {
+        "author": [
+          "A",
+          97,
+          ""
+        ],
+        "position": 97
+      },
+      {
+        "author": [
+          "A",
+          98,
+          ""
+        ],
+        "position": 98
+      },
+      {
+        "author": [
+          "A",
+          99,
+          ""
+        ],
+        "position": 99
+      },
+      {
+        "author": [
+          "A",
+          100,
+          ""
+        ],
+        "position": 100
+      },
+      {
+        "author": [
+          "A",
+          101,
+          ""
+        ],
+        "position": 101
+      },
+      {
+        "author": [
+          "A",
+          102,
+          ""
+        ],
+        "position": 102
+      },
+      {
+        "author": [
+          "A",
+          103,
+          ""
+        ],
+        "position": 103
+      },
+      {
+        "author": [
+          "A",
+          104,
+          ""
+        ],
+        "position": 104
+      },
+      {
+        "author": [
+          "A",
+          105,
+          ""
+        ],
+        "position": 105
+      },
+      {
+        "author": [
+          "A",
+          106,
+          ""
+        ],
+        "position": 106
+      },
+      {
+        "author": [
+          "A",
+          107,
+          ""
+        ],
+        "position": 107
+      },
+      {
+        "author": [
+          "A",
+          108,
+          ""
+        ],
+        "position": 108
+      },
+      {
+        "author": [
+          "A",
+          109,
+          ""
+        ],
+        "position": 109
+      },
+      {
+        "author": [
+          "A",
+          110,
+          ""
+        ],
+        "position": 110
+      },
+      {
+        "author": [
+          "A",
+          111,
+          ""
+        ],
+        "position": 111
+      },
+      {
+        "author": [
+          "A",
+          112,
+          ""
+        ],
+        "position": 112
+      },
+      {
+        "author": [
+          "A",
+          113,
+          ""
+        ],
+        "position": 113
+      },
+      {
+        "author": [
+          "A",
+          114,
+          ""
+        ],
+        "position": 114
+      },
+      {
+        "author": [
+          "A",
+          115,
+          ""
+        ],
+        "position": 115
+      },
+      {
+        "author": [
+          "A",
+          116,
+          ""
+        ],
+        "position": 116
+      },
+      {
+        "author": [
+          "A",
+          117,
+          ""
+        ],
+        "position": 117
+      },
+      {
+        "author": [
+          "A",
+          118,
+          ""
+        ],
+        "position": 118
+      },
+      {
+        "author": [
+          "A",
+          119,
+          ""
+        ],
+        "position": 119
+      },
+      {
+        "author": [
+          "A",
+          120,
+          ""
+        ],
+        "position": 120
+      },
+      {
+        "author": [
+          "A",
+          121,
+          ""
+        ],
+        "position": 121
+      },
+      {
+        "author": [
+          "A",
+          122,
+          ""
+        ],
+        "position": 122
+      },
+      {
+        "author": [
+          "A",
+          123,
+          ""
+        ],
+        "position": 123
+      },
+      {
+        "author": [
+          "A",
+          124,
+          ""
+        ],
+        "position": 124
+      },
+      {
+        "author": [
+          "A",
+          125,
+          ""
+        ],
+        "position": 125
+      },
+      {
+        "author": [
+          "A",
+          126,
+          ""
+        ],
+        "position": 126
+      },
+      {
+        "author": [
+          "A",
+          127,
+          ""
+        ],
+        "position": 127
+      },
+      {
+        "author": [
+          "A",
+          128,
+          ""
+        ],
+        "position": 128
+      },
+      {
+        "author": [
+          "A",
+          129,
+          ""
+        ],
+        "position": 129
+      },
+      {
+        "author": [
+          "A",
+          130,
+          ""
+        ],
+        "position": 130
+      },
+      {
+        "author": [
+          "A",
+          131,
+          ""
+        ],
+        "position": 131
+      },
+      {
+        "author": [
+          "A",
+          132,
+          ""
+        ],
+        "position": 132
+      },
+      {
+        "author": [
+          "A",
+          133,
+          ""
+        ],
+        "position": 133
+      },
+      {
+        "author": [
+          "A",
+          134,
+          ""
+        ],
+        "position": 134
+      },
+      {
+        "author": [
+          "A",
+          135,
+          ""
+        ],
+        "position": 135
+      },
+      {
+        "author": [
+          "A",
+          136,
+          ""
+        ],
+        "position": 136
+      },
+      {
+        "author": [
+          "A",
+          137,
+          ""
+        ],
+        "position": 137
+      },
+      {
+        "author": [
+          "A",
+          138,
+          ""
+        ],
+        "position": 138
+      },
+      {
+        "author": [
+          "A",
+          139,
+          ""
+        ],
+        "position": 139
+      },
+      {
+        "author": [
+          "A",
+          140,
+          ""
+        ],
+        "position": 140
+      },
+      {
+        "author": [
+          "A",
+          141,
+          ""
+        ],
+        "position": 141
+      },
+      {
+        "author": [
+          "A",
+          142,
+          ""
+        ],
+        "position": 142
+      },
+      {
+        "author": [
+          "A",
+          143,
+          ""
+        ],
+        "position": 143
+      },
+      {
+        "author": [
+          "A",
+          144,
+          ""
+        ],
+        "position": 144
+      },
+      {
+        "author": [
+          "A",
+          145,
+          ""
+        ],
+        "position": 145
+      },
+      {
+        "author": [
+          "A",
+          146,
+          ""
+        ],
+        "position": 146
+      },
+      {
+        "author": [
+          "A",
+          147,
+          ""
+        ],
+        "position": 147
+      },
+      {
+        "author": [
+          "A",
+          148,
+          ""
+        ],
+        "position": 148
+      },
+      {
+        "author": [
+          "A",
+          149,
+          ""
+        ],
+        "position": 149
+      },
+      {
+        "author": [
+          "A",
+          150,
+          ""
+        ],
+        "position": 150
+      },
+      {
+        "author": [
+          "A",
+          151,
+          ""
+        ],
+        "position": 151
+      },
+      {
+        "author": [
+          "A",
+          152,
+          ""
+        ],
+        "position": 152
+      },
+      {
+        "author": [
+          "A",
+          153,
+          ""
+        ],
+        "position": 153
+      },
+      {
+        "author": [
+          "A",
+          154,
+          ""
+        ],
+        "position": 154
+      },
+      {
+        "author": [
+          "A",
+          155,
+          ""
+        ],
+        "position": 155
+      },
+      {
+        "author": [
+          "A",
+          156,
+          ""
+        ],
+        "position": 156
+      },
+      {
+        "author": [
+          "A",
+          157,
+          ""
+        ],
+        "position": 157
+      },
+      {
+        "author": [
+          "A",
+          158,
+          ""
+        ],
+        "position": 158
+      },
+      {
+        "author": [
+          "A",
+          159,
+          ""
+        ],
+        "position": 159
+      },
+      {
+        "author": [
+          "A",
+          160,
+          ""
+        ],
+        "position": 160
+      },
+      {
+        "author": [
+          "A",
+          161,
+          ""
+        ],
+        "position": 161
+      },
+      {
+        "author": [
+          "A",
+          162,
+          ""
+        ],
+        "position": 162
+      },
+      {
+        "author": [
+          "A",
+          163,
+          ""
+        ],
+        "position": 163
+      },
+      {
+        "author": [
+          "A",
+          164,
+          ""
+        ],
+        "position": 164
+      },
+      {
+        "author": [
+          "A",
+          165,
+          ""
+        ],
+        "position": 165
+      },
+      {
+        "author": [
+          "A",
+          166,
+          ""
+        ],
+        "position": 166
+      },
+      {
+        "author": [
+          "A",
+          167,
+          ""
+        ],
+        "position": 167
+      },
+      {
+        "author": [
+          "A",
+          168,
+          ""
+        ],
+        "position": 168
+      },
+      {
+        "author": [
+          "A",
+          169,
+          ""
+        ],
+        "position": 169
+      },
+      {
+        "author": [
+          "A",
+          170,
+          ""
+        ],
+        "position": 170
+      },
+      {
+        "author": [
+          "A",
+          171,
+          ""
+        ],
+        "position": 171
+      },
+      {
+        "author": [
+          "A",
+          172,
+          ""
+        ],
+        "position": 172
+      },
+      {
+        "author": [
+          "A",
+          173,
+          ""
+        ],
+        "position": 173
+      },
+      {
+        "author": [
+          "A",
+          174,
+          ""
+        ],
+        "position": 174
+      },
+      {
+        "author": [
+          "A",
+          175,
+          ""
+        ],
+        "position": 175
+      },
+      {
+        "author": [
+          "A",
+          176,
+          ""
+        ],
+        "position": 176
+      },
+      {
+        "author": [
+          "A",
+          177,
+          ""
+        ],
+        "position": 177
+      },
+      {
+        "author": [
+          "A",
+          178,
+          ""
+        ],
+        "position": 178
+      },
+      {
+        "author": [
+          "A",
+          179,
+          ""
+        ],
+        "position": 179
+      },
+      {
+        "author": [
+          "A",
+          180,
+          ""
+        ],
+        "position": 180
+      },
+      {
+        "author": [
+          "A",
+          181,
+          ""
+        ],
+        "position": 181
+      },
+      {
+        "author": [
+          "A",
+          182,
+          ""
+        ],
+        "position": 182
+      },
+      {
+        "author": [
+          "A",
+          183,
+          ""
+        ],
+        "position": 183
+      },
+      {
+        "author": [
+          "A",
+          184,
+          ""
+        ],
+        "position": 184
+      },
+      {
+        "author": [
+          "A",
+          185,
+          ""
+        ],
+        "position": 185
+      },
+      {
+        "author": [
+          "A",
+          186,
+          ""
+        ],
+        "position": 186
+      },
+      {
+        "author": [
+          "A",
+          187,
+          ""
+        ],
+        "position": 187
+      },
+      {
+        "author": [
+          "A",
+          188,
+          ""
+        ],
+        "position": 188
+      },
+      {
+        "author": [
+          "A",
+          189,
+          ""
+        ],
+        "position": 189
+      },
+      {
+        "author": [
+          "A",
+          190,
+          ""
+        ],
+        "position": 190
+      },
+      {
+        "author": [
+          "A",
+          191,
+          ""
+        ],
+        "position": 191
+      },
+      {
+        "author": [
+          "A",
+          192,
+          ""
+        ],
+        "position": 192
+      },
+      {
+        "author": [
+          "A",
+          193,
+          ""
+        ],
+        "position": 193
+      },
+      {
+        "author": [
+          "A",
+          194,
+          ""
+        ],
+        "position": 194
+      },
+      {
+        "author": [
+          "A",
+          195,
+          ""
+        ],
+        "position": 195
+      },
+      {
+        "author": [
+          "A",
+          196,
+          ""
+        ],
+        "position": 196
+      },
+      {
+        "author": [
+          "A",
+          197,
+          ""
+        ],
+        "position": 197
+      },
+      {
+        "author": [
+          "A",
+          198,
+          ""
+        ],
+        "position": 198
+      },
+      {
+        "author": [
+          "A",
+          199,
+          ""
+        ],
+        "position": 199
+      },
+      {
+        "author": [
+          "A",
+          200,
+          ""
+        ],
+        "position": 200
+      },
+      {
+        "author": [
+          "A",
+          201,
+          ""
+        ],
+        "position": 201
+      },
+      {
+        "author": [
+          "A",
+          202,
+          ""
+        ],
+        "position": 202
+      },
+      {
+        "author": [
+          "A",
+          203,
+          ""
+        ],
+        "position": 203
+      },
+      {
+        "author": [
+          "A",
+          204,
+          ""
+        ],
+        "position": 204
+      },
+      {
+        "author": [
+          "A",
+          205,
+          ""
+        ],
+        "position": 205
+      },
+      {
+        "author": [
+          "A",
+          206,
+          ""
+        ],
+        "position": 206
+      },
+      {
+        "author": [
+          "A",
+          207,
+          ""
+        ],
+        "position": 207
+      },
+      {
+        "author": [
+          "A",
+          208,
+          ""
+        ],
+        "position": 208
+      },
+      {
+        "author": [
+          "A",
+          209,
+          ""
+        ],
+        "position": 209
+      },
+      {
+        "author": [
+          "A",
+          210,
+          ""
+        ],
+        "position": 210
+      },
+      {
+        "author": [
+          "A",
+          211,
+          ""
+        ],
+        "position": 211
+      },
+      {
+        "author": [
+          "A",
+          212,
+          ""
+        ],
+        "position": 212
+      },
+      {
+        "author": [
+          "A",
+          213,
+          ""
+        ],
+        "position": 213
+      },
+      {
+        "author": [
+          "A",
+          214,
+          ""
+        ],
+        "position": 214
+      },
+      {
+        "author": [
+          "A",
+          215,
+          ""
+        ],
+        "position": 215
+      },
+      {
+        "author": [
+          "A",
+          216,
+          ""
+        ],
+        "position": 216
+      },
+      {
+        "author": [
+          "A",
+          217,
+          ""
+        ],
+        "position": 217
+      },
+      {
+        "author": [
+          "A",
+          218,
+          ""
+        ],
+        "position": 218
+      },
+      {
+        "author": [
+          "A",
+          219,
+          ""
+        ],
+        "position": 219
+      },
+      {
+        "author": [
+          "A",
+          220,
+          ""
+        ],
+        "position": 220
+      },
+      {
+        "author": [
+          "A",
+          221,
+          ""
+        ],
+        "position": 221
+      },
+      {
+        "author": [
+          "A",
+          222,
+          ""
+        ],
+        "position": 222
+      },
+      {
+        "author": [
+          "A",
+          223,
+          ""
+        ],
+        "position": 223
+      },
+      {
+        "author": [
+          "A",
+          224,
+          ""
+        ],
+        "position": 224
+      },
+      {
+        "author": [
+          "A",
+          225,
+          ""
+        ],
+        "position": 225
+      },
+      {
+        "author": [
+          "A",
+          226,
+          ""
+        ],
+        "position": 226
+      },
+      {
+        "author": [
+          "A",
+          227,
+          ""
+        ],
+        "position": 227
+      },
+      {
+        "author": [
+          "A",
+          228,
+          ""
+        ],
+        "position": 228
+      },
+      {
+        "author": [
+          "A",
+          229,
+          ""
+        ],
+        "position": 229
+      },
+      {
+        "author": [
+          "A",
+          230,
+          ""
+        ],
+        "position": 230
+      },
+      {
+        "author": [
+          "A",
+          231,
+          ""
+        ],
+        "position": 231
+      },
+      {
+        "author": [
+          "A",
+          232,
+          ""
+        ],
+        "position": 232
+      },
+      {
+        "author": [
+          "A",
+          233,
+          ""
+        ],
+        "position": 233
+      },
+      {
+        "author": [
+          "A",
+          234,
+          ""
+        ],
+        "position": 234
+      },
+      {
+        "author": [
+          "A",
+          235,
+          ""
+        ],
+        "position": 235
+      },
+      {
+        "author": [
+          "A",
+          236,
+          ""
+        ],
+        "position": 236
+      },
+      {
+        "author": [
+          "A",
+          237,
+          ""
+        ],
+        "position": 237
+      },
+      {
+        "author": [
+          "A",
+          238,
+          ""
+        ],
+        "position": 238
+      },
+      {
+        "author": [
+          "A",
+          239,
+          ""
+        ],
+        "position": 239
+      },
+      {
+        "author": [
+          "A",
+          240,
+          ""
+        ],
+        "position": 240
+      },
+      {
+        "author": [
+          "A",
+          241,
+          ""
+        ],
+        "position": 241
+      },
+      {
+        "author": [
+          "A",
+          242,
+          ""
+        ],
+        "position": 242
+      },
+      {
+        "author": [
+          "A",
+          243,
+          ""
+        ],
+        "position": 243
+      },
+      {
+        "author": [
+          "A",
+          244,
+          ""
+        ],
+        "position": 244
+      },
+      {
+        "author": [
+          "A",
+          245,
+          ""
+        ],
+        "position": 245
+      },
+      {
+        "author": [
+          "A",
+          246,
+          ""
+        ],
+        "position": 246
+      },
+      {
+        "author": [
+          "A",
+          247,
+          ""
+        ],
+        "position": 247
+      },
+      {
+        "author": [
+          "A",
+          248,
+          ""
+        ],
+        "position": 248
+      },
+      {
+        "author": [
+          "A",
+          249,
+          ""
+        ],
+        "position": 249
+      },
+      {
+        "author": [
+          "A",
+          250,
+          ""
+        ],
+        "position": 250
+      },
+      {
+        "author": [
+          "A",
+          251,
+          ""
+        ],
+        "position": 251
+      },
+      {
+        "author": [
+          "A",
+          252,
+          ""
+        ],
+        "position": 252
+      },
+      {
+        "author": [
+          "A",
+          253,
+          ""
+        ],
+        "position": 253
+      },
+      {
+        "author": [
+          "A",
+          254,
+          ""
+        ],
+        "position": 254
+      },
+      {
+        "author": [
+          "A",
+          255,
+          ""
+        ],
+        "position": 255
+      },
+      {
+        "author": [
+          "A",
+          256,
+          ""
+        ],
+        "position": 256
+      },
+      {
+        "author": [
+          "A",
+          257,
+          ""
+        ],
+        "position": 257
+      },
+      {
+        "author": [
+          "A",
+          258,
+          ""
+        ],
+        "position": 258
+      },
+      {
+        "author": [
+          "A",
+          259,
+          ""
+        ],
+        "position": 259
+      },
+      {
+        "author": [
+          "A",
+          260,
+          ""
+        ],
+        "position": 260
+      },
+      {
+        "author": [
+          "A",
+          261,
+          ""
+        ],
+        "position": 261
+      },
+      {
+        "author": [
+          "A",
+          262,
+          ""
+        ],
+        "position": 262
+      },
+      {
+        "author": [
+          "A",
+          263,
+          ""
+        ],
+        "position": 263
+      },
+      {
+        "author": [
+          "A",
+          264,
+          ""
+        ],
+        "position": 264
+      },
+      {
+        "author": [
+          "A",
+          265,
+          ""
+        ],
+        "position": 265
+      },
+      {
+        "author": [
+          "A",
+          266,
+          ""
+        ],
+        "position": 266
+      },
+      {
+        "author": [
+          "A",
+          267,
+          ""
+        ],
+        "position": 267
+      },
+      {
+        "author": [
+          "A",
+          268,
+          ""
+        ],
+        "position": 268
+      },
+      {
+        "author": [
+          "A",
+          269,
+          ""
+        ],
+        "position": 269
+      },
+      {
+        "author": [
+          "A",
+          270,
+          ""
+        ],
+        "position": 270
+      },
+      {
+        "author": [
+          "A",
+          271,
+          ""
+        ],
+        "position": 271
+      },
+      {
+        "author": [
+          "A",
+          272,
+          ""
+        ],
+        "position": 272
+      },
+      {
+        "author": [
+          "A",
+          273,
+          ""
+        ],
+        "position": 273
+      },
+      {
+        "author": [
+          "A",
+          274,
+          ""
+        ],
+        "position": 274
+      },
+      {
+        "author": [
+          "A",
+          275,
+          ""
+        ],
+        "position": 275
+      },
+      {
+        "author": [
+          "A",
+          276,
+          ""
+        ],
+        "position": 276
+      },
+      {
+        "author": [
+          "A",
+          277,
+          ""
+        ],
+        "position": 277
+      },
+      {
+        "author": [
+          "A",
+          278,
+          ""
+        ],
+        "position": 278
+      },
+      {
+        "author": [
+          "A",
+          279,
+          ""
+        ],
+        "position": 279
+      },
+      {
+        "author": [
+          "A",
+          280,
+          ""
+        ],
+        "position": 280
+      },
+      {
+        "author": [
+          "A",
+          281,
+          ""
+        ],
+        "position": 281
+      },
+      {
+        "author": [
+          "A",
+          282,
+          ""
+        ],
+        "position": 282
+      },
+      {
+        "author": [
+          "A",
+          283,
+          ""
+        ],
+        "position": 283
+      },
+      {
+        "author": [
+          "A",
+          284,
+          ""
+        ],
+        "position": 284
+      },
+      {
+        "author": [
+          "A",
+          285,
+          ""
+        ],
+        "position": 285
+      },
+      {
+        "author": [
+          "A",
+          286,
+          ""
+        ],
+        "position": 286
+      },
+      {
+        "author": [
+          "A",
+          287,
+          ""
+        ],
+        "position": 287
+      },
+      {
+        "author": [
+          "A",
+          288,
+          ""
+        ],
+        "position": 288
+      },
+      {
+        "author": [
+          "A",
+          289,
+          ""
+        ],
+        "position": 289
+      },
+      {
+        "author": [
+          "A",
+          290,
+          ""
+        ],
+        "position": 290
+      },
+      {
+        "author": [
+          "A",
+          291,
+          ""
+        ],
+        "position": 291
+      },
+      {
+        "author": [
+          "A",
+          292,
+          ""
+        ],
+        "position": 292
+      },
+      {
+        "author": [
+          "A",
+          293,
+          ""
+        ],
+        "position": 293
+      },
+      {
+        "author": [
+          "A",
+          294,
+          ""
+        ],
+        "position": 294
+      },
+      {
+        "author": [
+          "A",
+          295,
+          ""
+        ],
+        "position": 295
+      },
+      {
+        "author": [
+          "A",
+          296,
+          ""
+        ],
+        "position": 296
+      },
+      {
+        "author": [
+          "A",
+          297,
+          ""
+        ],
+        "position": 297
+      },
+      {
+        "author": [
+          "A",
+          298,
+          ""
+        ],
+        "position": 298
+      },
+      {
+        "author": [
+          "A",
+          299,
+          ""
+        ],
+        "position": 299
+      },
+      {
+        "author": [
+          "A",
+          300,
+          ""
+        ],
+        "position": 300
+      },
+      {
+        "author": [
+          "A",
+          301,
+          ""
+        ],
+        "position": 301
+      },
+      {
+        "author": [
+          "A",
+          302,
+          ""
+        ],
+        "position": 302
+      },
+      {
+        "author": [
+          "A",
+          303,
+          ""
+        ],
+        "position": 303
+      },
+      {
+        "author": [
+          "A",
+          304,
+          ""
+        ],
+        "position": 304
+      },
+      {
+        "author": [
+          "A",
+          305,
+          ""
+        ],
+        "position": 305
+      },
+      {
+        "author": [
+          "A",
+          306,
+          ""
+        ],
+        "position": 306
+      },
+      {
+        "author": [
+          "A",
+          307,
+          ""
+        ],
+        "position": 307
+      },
+      {
+        "author": [
+          "A",
+          308,
+          ""
+        ],
+        "position": 308
+      },
+      {
+        "author": [
+          "A",
+          309,
+          ""
+        ],
+        "position": 309
+      },
+      {
+        "author": [
+          "A",
+          310,
+          ""
+        ],
+        "position": 310
+      },
+      {
+        "author": [
+          "A",
+          311,
+          ""
+        ],
+        "position": 311
+      },
+      {
+        "author": [
+          "A",
+          312,
+          ""
+        ],
+        "position": 312
+      },
+      {
+        "author": [
+          "A",
+          313,
+          ""
+        ],
+        "position": 313
+      },
+      {
+        "author": [
+          "A",
+          314,
+          ""
+        ],
+        "position": 314
+      },
+      {
+        "author": [
+          "A",
+          315,
+          ""
+        ],
+        "position": 315
+      },
+      {
+        "author": [
+          "A",
+          316,
+          ""
+        ],
+        "position": 316
+      },
+      {
+        "author": [
+          "A",
+          317,
+          ""
+        ],
+        "position": 317
+      },
+      {
+        "author": [
+          "A",
+          318,
+          ""
+        ],
+        "position": 318
+      },
+      {
+        "author": [
+          "A",
+          319,
+          ""
+        ],
+        "position": 319
+      },
+      {
+        "author": [
+          "A",
+          320,
+          ""
+        ],
+        "position": 320
+      },
+      {
+        "author": [
+          "A",
+          321,
+          ""
+        ],
+        "position": 321
+      },
+      {
+        "author": [
+          "A",
+          322,
+          ""
+        ],
+        "position": 322
+      },
+      {
+        "author": [
+          "A",
+          323,
+          ""
+        ],
+        "position": 323
+      },
+      {
+        "author": [
+          "A",
+          324,
+          ""
+        ],
+        "position": 324
+      },
+      {
+        "author": [
+          "A",
+          325,
+          ""
+        ],
+        "position": 325
+      },
+      {
+        "author": [
+          "A",
+          326,
+          ""
+        ],
+        "position": 326
+      },
+      {
+        "author": [
+          "A",
+          327,
+          ""
+        ],
+        "position": 327
+      },
+      {
+        "author": [
+          "A",
+          328,
+          ""
+        ],
+        "position": 328
+      },
+      {
+        "author": [
+          "A",
+          329,
+          ""
+        ],
+        "position": 329
+      },
+      {
+        "author": [
+          "A",
+          330,
+          ""
+        ],
+        "position": 330
+      },
+      {
+        "author": [
+          "A",
+          331,
+          ""
+        ],
+        "position": 331
+      },
+      {
+        "author": [
+          "A",
+          332,
+          ""
+        ],
+        "position": 332
+      },
+      {
+        "author": [
+          "A",
+          333,
+          ""
+        ],
+        "position": 333
+      },
+      {
+        "author": [
+          "A",
+          334,
+          ""
+        ],
+        "position": 334
+      },
+      {
+        "author": [
+          "A",
+          335,
+          ""
+        ],
+        "position": 335
+      },
+      {
+        "author": [
+          "A",
+          336,
+          ""
+        ],
+        "position": 336
+      },
+      {
+        "author": [
+          "A",
+          337,
+          ""
+        ],
+        "position": 337
+      },
+      {
+        "author": [
+          "A",
+          338,
+          ""
+        ],
+        "position": 338
+      },
+      {
+        "author": [
+          "A",
+          339,
+          ""
+        ],
+        "position": 339
+      },
+      {
+        "author": [
+          "A",
+          340,
+          ""
+        ],
+        "position": 340
+      },
+      {
+        "author": [
+          "A",
+          341,
+          ""
+        ],
+        "position": 341
+      },
+      {
+        "author": [
+          "A",
+          342,
+          ""
+        ],
+        "position": 342
+      },
+      {
+        "author": [
+          "A",
+          343,
+          ""
+        ],
+        "position": 343
+      },
+      {
+        "author": [
+          "A",
+          344,
+          ""
+        ],
+        "position": 344
+      },
+      {
+        "author": [
+          "A",
+          345,
+          ""
+        ],
+        "position": 345
+      },
+      {
+        "author": [
+          "A",
+          346,
+          ""
+        ],
+        "position": 346
+      },
+      {
+        "author": [
+          "A",
+          347,
+          ""
+        ],
+        "position": 347
+      },
+      {
+        "author": [
+          "A",
+          348,
+          ""
+        ],
+        "position": 348
+      },
+      {
+        "author": [
+          "A",
+          349,
+          ""
+        ],
+        "position": 349
+      },
+      {
+        "author": [
+          "A",
+          350,
+          ""
+        ],
+        "position": 350
+      },
+      {
+        "author": [
+          "A",
+          351,
+          ""
+        ],
+        "position": 351
+      },
+      {
+        "author": [
+          "A",
+          352,
+          ""
+        ],
+        "position": 352
+      },
+      {
+        "author": [
+          "A",
+          353,
+          ""
+        ],
+        "position": 353
+      },
+      {
+        "author": [
+          "A",
+          354,
+          ""
+        ],
+        "position": 354
+      },
+      {
+        "author": [
+          "A",
+          355,
+          ""
+        ],
+        "position": 355
+      },
+      {
+        "author": [
+          "A",
+          356,
+          ""
+        ],
+        "position": 356
+      },
+      {
+        "author": [
+          "A",
+          357,
+          ""
+        ],
+        "position": 357
+      },
+      {
+        "author": [
+          "A",
+          358,
+          ""
+        ],
+        "position": 358
+      },
+      {
+        "author": [
+          "A",
+          359,
+          ""
+        ],
+        "position": 359
+      },
+      {
+        "author": [
+          "A",
+          360,
+          ""
+        ],
+        "position": 360
+      },
+      {
+        "author": [
+          "A",
+          361,
+          ""
+        ],
+        "position": 361
+      },
+      {
+        "author": [
+          "A",
+          362,
+          ""
+        ],
+        "position": 362
+      },
+      {
+        "author": [
+          "A",
+          363,
+          ""
+        ],
+        "position": 363
+      },
+      {
+        "author": [
+          "A",
+          364,
+          ""
+        ],
+        "position": 364
+      },
+      {
+        "author": [
+          "A",
+          365,
+          ""
+        ],
+        "position": 365
+      },
+      {
+        "author": [
+          "A",
+          366,
+          ""
+        ],
+        "position": 366
+      },
+      {
+        "author": [
+          "A",
+          367,
+          ""
+        ],
+        "position": 367
+      },
+      {
+        "author": [
+          "A",
+          368,
+          ""
+        ],
+        "position": 368
+      },
+      {
+        "author": [
+          "A",
+          369,
+          ""
+        ],
+        "position": 369
+      },
+      {
+        "author": [
+          "A",
+          370,
+          ""
+        ],
+        "position": 370
+      },
+      {
+        "author": [
+          "A",
+          371,
+          ""
+        ],
+        "position": 371
+      },
+      {
+        "author": [
+          "A",
+          372,
+          ""
+        ],
+        "position": 372
+      },
+      {
+        "author": [
+          "A",
+          373,
+          ""
+        ],
+        "position": 373
+      },
+      {
+        "author": [
+          "A",
+          374,
+          ""
+        ],
+        "position": 374
+      },
+      {
+        "author": [
+          "A",
+          375,
+          ""
+        ],
+        "position": 375
+      },
+      {
+        "author": [
+          "A",
+          376,
+          ""
+        ],
+        "position": 376
+      },
+      {
+        "author": [
+          "A",
+          377,
+          ""
+        ],
+        "position": 377
+      },
+      {
+        "author": [
+          "A",
+          378,
+          ""
+        ],
+        "position": 378
+      },
+      {
+        "author": [
+          "A",
+          379,
+          ""
+        ],
+        "position": 379
+      },
+      {
+        "author": [
+          "A",
+          380,
+          ""
+        ],
+        "position": 380
+      },
+      {
+        "author": [
+          "A",
+          381,
+          ""
+        ],
+        "position": 381
+      },
+      {
+        "author": [
+          "A",
+          382,
+          ""
+        ],
+        "position": 382
+      },
+      {
+        "author": [
+          "A",
+          383,
+          ""
+        ],
+        "position": 383
+      },
+      {
+        "author": [
+          "A",
+          384,
+          ""
+        ],
+        "position": 384
+      },
+      {
+        "author": [
+          "A",
+          385,
+          ""
+        ],
+        "position": 385
+      },
+      {
+        "author": [
+          "A",
+          386,
+          ""
+        ],
+        "position": 386
+      },
+      {
+        "author": [
+          "A",
+          387,
+          ""
+        ],
+        "position": 387
+      },
+      {
+        "author": [
+          "A",
+          388,
+          ""
+        ],
+        "position": 388
+      },
+      {
+        "author": [
+          "A",
+          389,
+          ""
+        ],
+        "position": 389
+      },
+      {
+        "author": [
+          "A",
+          390,
+          ""
+        ],
+        "position": 390
+      },
+      {
+        "author": [
+          "A",
+          391,
+          ""
+        ],
+        "position": 391
+      },
+      {
+        "author": [
+          "A",
+          392,
+          ""
+        ],
+        "position": 392
+      },
+      {
+        "author": [
+          "A",
+          393,
+          ""
+        ],
+        "position": 393
+      },
+      {
+        "author": [
+          "A",
+          394,
+          ""
+        ],
+        "position": 394
+      },
+      {
+        "author": [
+          "A",
+          395,
+          ""
+        ],
+        "position": 395
+      },
+      {
+        "author": [
+          "A",
+          396,
+          ""
+        ],
+        "position": 396
+      },
+      {
+        "author": [
+          "A",
+          397,
+          ""
+        ],
+        "position": 397
+      },
+      {
+        "author": [
+          "A",
+          398,
+          ""
+        ],
+        "position": 398
+      },
+      {
+        "author": [
+          "A",
+          399,
+          ""
+        ],
+        "position": 399
+      },
+      {
+        "author": [
+          "A",
+          400,
+          ""
+        ],
+        "position": 400
+      },
+      {
+        "author": [
+          "A",
+          401,
+          ""
+        ],
+        "position": 401
+      },
+      {
+        "author": [
+          "A",
+          402,
+          ""
+        ],
+        "position": 402
+      },
+      {
+        "author": [
+          "A",
+          403,
+          ""
+        ],
+        "position": 403
+      },
+      {
+        "author": [
+          "A",
+          404,
+          ""
+        ],
+        "position": 404
+      },
+      {
+        "author": [
+          "A",
+          405,
+          ""
+        ],
+        "position": 405
+      },
+      {
+        "author": [
+          "A",
+          406,
+          ""
+        ],
+        "position": 406
+      },
+      {
+        "author": [
+          "A",
+          407,
+          ""
+        ],
+        "position": 407
+      },
+      {
+        "author": [
+          "A",
+          408,
+          ""
+        ],
+        "position": 408
+      },
+      {
+        "author": [
+          "A",
+          409,
+          ""
+        ],
+        "position": 409
+      },
+      {
+        "author": [
+          "A",
+          410,
+          ""
+        ],
+        "position": 410
+      },
+      {
+        "author": [
+          "A",
+          411,
+          ""
+        ],
+        "position": 411
+      },
+      {
+        "author": [
+          "A",
+          412,
+          ""
+        ],
+        "position": 412
+      },
+      {
+        "author": [
+          "A",
+          413,
+          ""
+        ],
+        "position": 413
+      },
+      {
+        "author": [
+          "A",
+          414,
+          ""
+        ],
+        "position": 414
+      },
+      {
+        "author": [
+          "A",
+          415,
+          ""
+        ],
+        "position": 415
+      },
+      {
+        "author": [
+          "A",
+          416,
+          ""
+        ],
+        "position": 416
+      },
+      {
+        "author": [
+          "A",
+          417,
+          ""
+        ],
+        "position": 417
+      },
+      {
+        "author": [
+          "A",
+          418,
+          ""
+        ],
+        "position": 418
+      },
+      {
+        "author": [
+          "A",
+          419,
+          ""
+        ],
+        "position": 419
+      },
+      {
+        "author": [
+          "A",
+          420,
+          ""
+        ],
+        "position": 420
+      },
+      {
+        "author": [
+          "A",
+          421,
+          ""
+        ],
+        "position": 421
+      },
+      {
+        "author": [
+          "A",
+          422,
+          ""
+        ],
+        "position": 422
+      },
+      {
+        "author": [
+          "A",
+          423,
+          ""
+        ],
+        "position": 423
+      },
+      {
+        "author": [
+          "A",
+          424,
+          ""
+        ],
+        "position": 424
+      },
+      {
+        "author": [
+          "A",
+          425,
+          ""
+        ],
+        "position": 425
+      },
+      {
+        "author": [
+          "A",
+          426,
+          ""
+        ],
+        "position": 426
+      },
+      {
+        "author": [
+          "A",
+          427,
+          ""
+        ],
+        "position": 427
+      },
+      {
+        "author": [
+          "A",
+          428,
+          ""
+        ],
+        "position": 428
+      },
+      {
+        "author": [
+          "A",
+          429,
+          ""
+        ],
+        "position": 429
+      },
+      {
+        "author": [
+          "A",
+          430,
+          ""
+        ],
+        "position": 430
+      },
+      {
+        "author": [
+          "A",
+          431,
+          ""
+        ],
+        "position": 431
+      },
+      {
+        "author": [
+          "A",
+          432,
+          ""
+        ],
+        "position": 432
+      },
+      {
+        "author": [
+          "A",
+          433,
+          ""
+        ],
+        "position": 433
+      },
+      {
+        "author": [
+          "A",
+          434,
+          ""
+        ],
+        "position": 434
+      },
+      {
+        "author": [
+          "A",
+          435,
+          ""
+        ],
+        "position": 435
+      },
+      {
+        "author": [
+          "A",
+          436,
+          ""
+        ],
+        "position": 436
+      },
+      {
+        "author": [
+          "A",
+          437,
+          ""
+        ],
+        "position": 437
+      },
+      {
+        "author": [
+          "A",
+          438,
+          ""
+        ],
+        "position": 438
+      },
+      {
+        "author": [
+          "A",
+          439,
+          ""
+        ],
+        "position": 439
+      },
+      {
+        "author": [
+          "A",
+          440,
+          ""
+        ],
+        "position": 440
+      },
+      {
+        "author": [
+          "A",
+          441,
+          ""
+        ],
+        "position": 441
+      },
+      {
+        "author": [
+          "A",
+          442,
+          ""
+        ],
+        "position": 442
+      },
+      {
+        "author": [
+          "A",
+          443,
+          ""
+        ],
+        "position": 443
+      },
+      {
+        "author": [
+          "A",
+          444,
+          ""
+        ],
+        "position": 444
+      },
+      {
+        "author": [
+          "A",
+          445,
+          ""
+        ],
+        "position": 445
+      },
+      {
+        "author": [
+          "A",
+          446,
+          ""
+        ],
+        "position": 446
+      },
+      {
+        "author": [
+          "A",
+          447,
+          ""
+        ],
+        "position": 447
+      },
+      {
+        "author": [
+          "A",
+          448,
+          ""
+        ],
+        "position": 448
+      },
+      {
+        "author": [
+          "A",
+          449,
+          ""
+        ],
+        "position": 449
+      },
+      {
+        "author": [
+          "A",
+          450,
+          ""
+        ],
+        "position": 450
+      },
+      {
+        "author": [
+          "A",
+          451,
+          ""
+        ],
+        "position": 451
+      },
+      {
+        "author": [
+          "A",
+          452,
+          ""
+        ],
+        "position": 452
+      },
+      {
+        "author": [
+          "A",
+          453,
+          ""
+        ],
+        "position": 453
+      },
+      {
+        "author": [
+          "A",
+          454,
+          ""
+        ],
+        "position": 454
+      },
+      {
+        "author": [
+          "A",
+          455,
+          ""
+        ],
+        "position": 455
+      },
+      {
+        "author": [
+          "A",
+          456,
+          ""
+        ],
+        "position": 456
+      },
+      {
+        "author": [
+          "A",
+          457,
+          ""
+        ],
+        "position": 457
+      },
+      {
+        "author": [
+          "A",
+          458,
+          ""
+        ],
+        "position": 458
+      },
+      {
+        "author": [
+          "A",
+          459,
+          ""
+        ],
+        "position": 459
+      },
+      {
+        "author": [
+          "A",
+          460,
+          ""
+        ],
+        "position": 460
+      },
+      {
+        "author": [
+          "A",
+          461,
+          ""
+        ],
+        "position": 461
+      },
+      {
+        "author": [
+          "A",
+          462,
+          ""
+        ],
+        "position": 462
+      },
+      {
+        "author": [
+          "A",
+          463,
+          ""
+        ],
+        "position": 463
+      },
+      {
+        "author": [
+          "A",
+          464,
+          ""
+        ],
+        "position": 464
+      },
+      {
+        "author": [
+          "A",
+          465,
+          ""
+        ],
+        "position": 465
+      },
+      {
+        "author": [
+          "A",
+          466,
+          ""
+        ],
+        "position": 466
+      },
+      {
+        "author": [
+          "A",
+          467,
+          ""
+        ],
+        "position": 467
+      },
+      {
+        "author": [
+          "A",
+          468,
+          ""
+        ],
+        "position": 468
+      },
+      {
+        "author": [
+          "A",
+          469,
+          ""
+        ],
+        "position": 469
+      },
+      {
+        "author": [
+          "A",
+          470,
+          ""
+        ],
+        "position": 470
+      },
+      {
+        "author": [
+          "A",
+          471,
+          ""
+        ],
+        "position": 471
+      },
+      {
+        "author": [
+          "A",
+          472,
+          ""
+        ],
+        "position": 472
+      }
+    ],
+    "unmapped_polymer_residues": [],
+    "baseline": {
+      "accepted": true,
+      "reasons": [],
+      "all_atom_rmsd_angstrom": 0.0,
+      "ca_rmsd_angstrom": 0.0,
+      "backbone_rmsd_angstrom": 0.0,
+      "cofactor_rmsd_angstrom": null,
+      "max_displacement_angstrom": 0.0,
+      "max_displacement_atom": {
+        "chain": "A",
+        "seq": 1,
+        "name": "C",
+        "insertion": ""
+      },
+      "max_bond_change_angstrom": 0.0,
+      "max_angle_change_degrees": 0.0,
+      "reference_clashes": 0,
+      "variant_clashes": 0,
+      "new_severe_clashes": 0,
+      "edited_rotamers": []
+    },
+    "screen_counts_including_noop": {
+      "accepted": 810,
+      "rejected": 13,
+      "reason:unacceptable chi1 rotamer": 4,
+      "reason:new severe clash": 9
+    },
+    "accepted_all_atom_rmsd_range_angstrom": [
+      0.0,
+      0.013993553576947919
+    ],
+    "limitations": "Heavy-atom geometry only. Ligand contacts within 4 \u00c5 and deposited links are protected; additional functional annotations require review."
+  }
+}

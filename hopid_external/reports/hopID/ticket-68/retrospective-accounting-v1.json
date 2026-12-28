@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "ticket": "hopID-68",
+  "revision": "hopid-retrospective-e8-accounting 1.0.0",
+  "outcome": "no_run",
+  "comparison_run": false,
+  "matched_budget_status": "not_assessed",
+  "no_run_reason": "The archive lacks matched runnable signed-metadata, static-response, and HopID arms carrying the same encrypted bytes. T61 preserves aggregate E8 accounting but no raw response records; T64/T65 provide manifest verification, not a matched payload-carrier runner; T65 fixtures are synthetic and are not provenance evidence.",
+  "historical_e8": {
+    "source": "reports/hopID/ticket-61/evidence/e8-audit.json",
+    "host_bytes": 111213,
+    "host_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+    "meaningful_message_bytes": 13,
+    "encrypted_frame_bytes": 53,
+    "gross_frame_bits": 424,
+    "sidecar_count": 424,
+    "sidecar_object_bytes": 1384838,
+    "envelope_bytes": 880,
+    "companion_wire_bytes": 1385718,
+    "paired_package_bytes_if_host_is_sent": 1496931,
+    "binary_hmac_bytes": 13568,
+    "hmac_hex_ascii_bytes_within_sidecars": 27136,
+    "recorded_run_elapsed_seconds": 7.643971959001647,
+    "elapsed_scope": "aggregate T61 allocation over 18 conditions on one unchanged host; not an arm-specific or per-frame matched timing",
+    "conditions": 18,
+    "distinct_hosts": 1,
+    "clean_exact_recoveries": 18,
+    "clean_exact_recovery_scope": "all 18 archived E8 conditions; repeated conditions on one host, not 18 independent hosts",
+    "encrypted_tamper_rejections": 12,
+    "encrypted_tamper_attempts": 12,
+    "non_ecc_first_sidecar_loss_failures": 12,
+    "non_ecc_first_sidecar_loss_attempts": 12,
+    "hamming_control_exact_recoveries": 6,
+    "hamming_control_attempts": 6,
+    "population_confidence_interval": null,
+    "raw_response_records_archived": false,
+    "historical_key_available": false
+  },
+  "comparative_metrics": {
+    "arm_wire_bytes": null,
+    "arm_encode_seconds": null,
+    "arm_verify_decode_seconds": null,
+    "arm_exact_recovery": null,
+    "host_fidelity_comparison": null,
+    "false_accepts": null,
+    "loss_corruption_comparison": null,
+    "paired_recovery": {
+      "exact_recoveries": null,
+      "ties": null,
+      "metadata_only_successes": null,
+      "static_only_successes": null,
+      "hopid_only_successes": null,
+      "per_arm_losses": null
+    },
+    "confidence_intervals": null
+  },
+  "separate_retrospective_result": {
+    "scope": "T61 E8 historical single-host byte accounting only",
+    "interpretation": "The recorded 53-byte encrypted frame used 424 one-bit sidecars. Their compact JSON objects occupy 1,384,838 bytes and the outer envelope occupies 880 bytes, totaling 1,385,718 companion-wire bytes. Adding the 111,213-byte unchanged PDB gives 1,496,931 bytes if the host is transmitted. The 13,568 binary HMAC bytes and their 27,136 hex characters are already included in the sidecar serialization and are not added again.",
+    "not_a_comparison": true
+  },
+  "evidence_exclusions": [
+    "T65 verifier fixtures and their prior twelve synthetic ties are software tests, not real carrier or provenance evidence.",
+    "T61's unchanged-host E8 exact recoveries are a historical external-sidecar demonstration, not a matched-carrier advantage result.",
+    "T66 contains retrospective public-source records and no real issuer-signed generation manifests or same-frame comparator."
+  ],
+  "source_files": [
+    {
+      "path": "reports/hopID/ticket-61/evidence/e8-audit.json",
+      "sha256": "3a9a0b34c9243274528931361976bfb70fcfea909b0c3bf27f588485879dc83a"
+    },
+    {
+      "path": "reports/hopID/ticket-61/evidence/e8-results.json",
+      "sha256": "de8f9b10d7d6ab724aebc4b855bbec18ec11fbdfd5b4eaa641fd195a2648cc5f"
+    },
+    {
+      "path": "reports/hopID/ticket-61/evidence/frozen-protocol.json",
+      "sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4"
+    },
+    {
+      "path": "reports/hopID/ticket-64/public-manifest-schema-v1.json",
+      "sha256": "8e5725d7b6deefe1590543e29e898b52936cab7a571a4b40608d4aa19a1e931c"
+    },
+    {
+      "path": "reports/hopID/ticket-65/README.md",
+      "sha256": "9de230e5bd0dc53d677d1be6c1035ccf94d09e3756eb56eb3c8057b17cf83daf"
+    },
+    {
+      "path": "reports/hopID/ticket-66/README.md",
+      "sha256": "66ee1a243a2df65670935bdda057dcfefb79d44446eddec36596838f8d61ef42"
+    }
+  ]
+}

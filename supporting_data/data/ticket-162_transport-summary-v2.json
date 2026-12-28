@@ -1,0 +1,23 @@
+{
+  "e8_clean_recoveries": 25,
+  "elapsed_seconds": 1.598397333000321,
+  "freeze_sha256": "d089b29f8fe8c45f0f247dc57fa43f1a1ff91b93ff70a743d53d27be29413388",
+  "independent_protein_groups": 0,
+  "keys_saved": false,
+  "negative_controls": 150,
+  "negative_controls_passed": 150,
+  "paired_message_host_frames": 25,
+  "physical_electron_transfer_measured": false,
+  "previously_exposed_hosts": [
+    "1HRC",
+    "1UBQ",
+    "1TSR",
+    "4ZAU",
+    "6PXV"
+  ],
+  "protocol_version": "hopID-T162-transport-v2",
+  "same_logical_frame_count": 25,
+  "static_arm_note": "local compact HMAC-authenticated opaque frame carrier; not the T68 static-response method",
+  "static_clean_recoveries": 25,
+  "unique_nonce_count": 25
+}

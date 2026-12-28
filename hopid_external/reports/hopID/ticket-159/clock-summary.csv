@@ -1,0 +1,21 @@
+distance_A,label,clock,rate_k_s-1,tau_s,max_trace_difference_vs_5A_same_clock,max_scaled_trace_error_vs_5A,gap_between_labels_at_index32,interpretation
+4,0,absolute,73607.1609202,6.79281735294e-06,0.13518809951,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+4,0,scaled,73607.1609202,6.79281735294e-06,5.55111512313e-17,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+4,1,absolute,73607.1609202,6.79281735294e-06,0.13518809951,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+4,1,scaled,73607.1609202,6.79281735294e-06,1.11022302463e-16,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+5,0,absolute,24501.6954235,2.04067510986e-05,0,0,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+5,0,scaled,24501.6954235,2.04067510986e-05,0,0,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+5,1,absolute,24501.6954235,2.04067510986e-05,0,0,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+5,1,scaled,24501.6954235,2.04067510986e-05,0,0,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+6,0,absolute,8155.90590805,6.13052683095e-05,0.0584313617521,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+6,0,scaled,8155.90590805,6.13052683095e-05,5.55111512313e-17,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+6,1,absolute,8155.90590805,6.13052683095e-05,0.0584313617521,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+6,1,scaled,8155.90590805,6.13052683095e-05,1.11022302463e-16,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+8,0,absolute,903.700133918,0.00055328087408,0.0869598770131,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+8,0,scaled,903.700133918,0.00055328087408,5.55111512313e-17,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+8,1,absolute,903.700133918,0.00055328087408,0.0869598770131,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+8,1,scaled,903.700133918,0.00055328087408,1.11022302463e-16,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+10,0,absolute,100.132829051,0.00499336735755,0.0902261132887,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+10,0,scaled,100.132829051,0.00499336735755,5.55111512313e-17,5.55111512313e-17,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+10,1,absolute,100.132829051,0.00499336735755,0.0902261132887,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate
+10,1,scaled,100.132829051,0.00499336735755,1.11022302463e-16,1.11022302463e-16,0.902957885501,scaled traces collapse; fixed-time traces vary with assumed rate

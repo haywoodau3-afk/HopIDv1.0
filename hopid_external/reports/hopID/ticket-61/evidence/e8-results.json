@@ -1,0 +1,1034 @@
+{
+  "activation_status": "activated",
+  "allocation": {
+    "cases": 18,
+    "clean_exact_recoveries": 18,
+    "clean_round_trip_attempts": 18,
+    "confidence_intervals": null,
+    "elapsed_seconds": 7.643971959001647,
+    "payload_classes": 3,
+    "payload_seed": 37037,
+    "peak_tracemalloc_bytes": 16349799,
+    "process_peak_rss_bytes": 134135808,
+    "tamper_control_attempts": 12,
+    "tamper_control_rejections": 12
+  },
+  "arms": {
+    "aes_gcm": {
+      "description": "optional zlib then AES-256-GCM; nonce and ciphertext/tag use ordered one-bit sidecars",
+      "encrypted": true,
+      "fec_kind": "none"
+    },
+    "aes_gcm_hamming74": {
+      "description": "optional zlib, AES-256-GCM, then Hamming(7,4) over the binary payload frame",
+      "encrypted": true,
+      "fec_kind": "hamming-7-4"
+    },
+    "plaintext": {
+      "description": "optional zlib then unciphered frame bits; each v1 record remains HMAC-authenticated",
+      "encrypted": false,
+      "fec_kind": "none"
+    }
+  },
+  "case_results": {
+    "compressible/aes_gcm/compress=false": {
+      "actual_wire_sha256": "f9c7b374612aeaacd0f5b22b9d0b6549243b03a98c1ff2e530c96ca23555bbc1",
+      "arm": "aes_gcm",
+      "ciphertext_and_tag_hex": "c0dd7b677712aef3582e1e3e2ba34ed00a69ff29a9f5070cf16009e5358e5a3610bbfe8056b05752e3e291830a107172ca287dd5f6e7da36bff6f6b8f79bf8f8eb05a5fed4193e21949dddc2389264ce54073325df29b096ad64c0ee9283922941c944a9b514661ea61ccfd4cff747e9f15f5a7097af79a14ba9311ca68222f17959e331c6f0d60c0ba1a8ffb7f07111",
+      "ciphertext_preview_hex": "c0dd7b677712aef3582e1e3e2ba34ed0",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": true,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 43036,
+        "encoded_payload_bits": 1344,
+        "frame_bytes": 1808,
+        "hmac_binary_bytes": 43008,
+        "net_payload_bits": 1024,
+        "net_payload_bytes_ceil": 128,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 4386324,
+        "tag_bytes": 16,
+        "transmitted_bits": 35105056,
+        "transmitted_bytes": 4388132
+      },
+      "logical_frame_bytes": 168,
+      "logical_frame_sha256": "ba04fce281401b6a291b605da9efc947864432c2923011e48f343adadefb6229",
+      "nonce_hex": "8d673da2203efd3b7fa5193a",
+      "outer_frame_bytes": 1808,
+      "payload_class": "compressible",
+      "pre_encryption_bytes": 128,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm\",\"ciphertext_and_tag_bytes\":144,\"compression\":\"none\",\"encoded_sidecar_count\":1344,\"fec\":\"none\",\"gcm_tag_bytes\":16,\"host_sha256\":\"7d215",
+      "sidecar_bytes": 4386324,
+      "sidecar_count": 1344,
+      "source_payload_bytes": 128,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 4388132
+    },
+    "compressible/aes_gcm/compress=true": {
+      "actual_wire_sha256": "3f63b69052cd87f38ae5b37f88e6b232bbabe291ad487abd68f5e90bb07c8936",
+      "arm": "aes_gcm",
+      "ciphertext_and_tag_hex": "1b4c957d148a5a7b7a9b5affba9c02e0fcefe936365cc1072bfdd35a1bdf516aa636b3870f84bce89d",
+      "ciphertext_preview_hex": "1b4c957d148a5a7b7a9b5affba9c02e0",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": -103,
+      "encrypted": true,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 16668,
+        "encoded_payload_bits": 520,
+        "frame_bytes": 981,
+        "hmac_binary_bytes": 16640,
+        "net_payload_bits": 1024,
+        "net_payload_bytes_ceil": 128,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 1696214,
+        "tag_bytes": 16,
+        "transmitted_bits": 13577560,
+        "transmitted_bytes": 1697195
+      },
+      "logical_frame_bytes": 65,
+      "logical_frame_sha256": "f7ec55546c27844b77531a829bbd95fdb1e9dc1a44ea29ca9ede251c0e048247",
+      "nonce_hex": "305defc0dadfaf7d663ca4bb",
+      "outer_frame_bytes": 981,
+      "payload_class": "compressible",
+      "pre_encryption_bytes": 25,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm\",\"ciphertext_and_tag_bytes\":41,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":520,\"fec\":\"none\",\"gcm_tag_bytes\":16,\"host_sha256\":\"7d215",
+      "sidecar_bytes": 1696214,
+      "sidecar_count": 520,
+      "source_payload_bytes": 128,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 1697195
+    },
+    "compressible/aes_gcm_hamming74/compress=false": {
+      "actual_wire_sha256": "c336d4d08b069b457d0bcd0433c6ab8ea189774ead3bc6ed70ded47419bb446b",
+      "arm": "aes_gcm_hamming74",
+      "ciphertext_and_tag_hex": "c360fdbbd27f0b9a4ac9522599f64df3afcd126d4d841b8ed7e8ba6324d48a1100193dc43a9074dcbe0a236ba0ccc79a0ac996b65b4e4ea041ec1bab7e773d4f14b7979ee0f0a20cf340aa93430ca41ad104cea6964f0fd8ccf5e6f5117fd68c93bc4b2a6055981fd77f545bfeadfe6333dda11083f93be29674c5cb14eaeaad41955c563763d7fee4619dc9f946253c",
+      "ciphertext_preview_hex": "c360fdbbd27f0b9a4ac9522599f64df3",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": true,
+      "erasure_control": {
+        "erased_sidecars": 336,
+        "exact_plaintext_recovery": true,
+        "one_erasure_per_hamming_block": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 75292,
+        "encoded_payload_bits": 2352,
+        "frame_bytes": 2833,
+        "hmac_binary_bytes": 75264,
+        "net_payload_bits": 1024,
+        "net_payload_bytes_ceil": 128,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 1008,
+        "sidecar_bytes": 7676518,
+        "tag_bytes": 16,
+        "transmitted_bits": 61434808,
+        "transmitted_bytes": 7679351
+      },
+      "logical_frame_bytes": 168,
+      "logical_frame_sha256": "f6f756cedc472fc0f06d4a037becde1c0f5b80ef50a8831de679ee8c4ff8c303",
+      "nonce_hex": "b57eba13a0bc85455de2364d",
+      "outer_frame_bytes": 2833,
+      "payload_class": "compressible",
+      "pre_encryption_bytes": 128,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm_hamming74\",\"ciphertext_and_tag_bytes\":144,\"compression\":\"none\",\"encoded_sidecar_count\":2352,\"fec\":\"hamming-7-4\",\"gcm_tag_bytes\":16,\"ho",
+      "sidecar_bytes": 7676518,
+      "sidecar_count": 2352,
+      "source_payload_bytes": 128,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 7679351
+    },
+    "compressible/aes_gcm_hamming74/compress=true": {
+      "actual_wire_sha256": "84ab01d1d4e7a937e0e2f7c9e7e80bdb473a5da585c36f229fcd0e7140613582",
+      "arm": "aes_gcm_hamming74",
+      "ciphertext_and_tag_hex": "484f19dbfc55b0ee2797c5c0022ff90437317c4a78134f721b07ddec28e56a76fbaa52c5c3796a2d81",
+      "ciphertext_preview_hex": "484f19dbfc55b0ee2797c5c0022ff904",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": -103,
+      "encrypted": true,
+      "erasure_control": {
+        "erased_sidecars": 130,
+        "exact_plaintext_recovery": true,
+        "one_erasure_per_hamming_block": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 29148,
+        "encoded_payload_bits": 910,
+        "frame_bytes": 1388,
+        "hmac_binary_bytes": 29120,
+        "net_payload_bits": 1024,
+        "net_payload_bytes_ceil": 128,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 390,
+        "sidecar_bytes": 2971060,
+        "tag_bytes": 16,
+        "transmitted_bits": 23779584,
+        "transmitted_bytes": 2972448
+      },
+      "logical_frame_bytes": 65,
+      "logical_frame_sha256": "6d01b03e03266b0ac2c3fcdb9a3e57f0e1c0abd74527ab27aef01af38139558c",
+      "nonce_hex": "401e47a37f50187434640bdd",
+      "outer_frame_bytes": 1388,
+      "payload_class": "compressible",
+      "pre_encryption_bytes": 25,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm_hamming74\",\"ciphertext_and_tag_bytes\":41,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":910,\"fec\":\"hamming-7-4\",\"gcm_tag_bytes\":16,\"ho",
+      "sidecar_bytes": 2971060,
+      "sidecar_count": 910,
+      "source_payload_bytes": 128,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 2972448
+    },
+    "compressible/plaintext/compress=false": {
+      "actual_wire_sha256": "04e86fbe35b83973eee3a5ec948580307668b635c42b27de0f6eb0dd18167b9b",
+      "arm": "plaintext",
+      "ciphertext_and_tag_hex": null,
+      "ciphertext_preview_hex": null,
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": false,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 35840,
+        "encoded_payload_bits": 1120,
+        "frame_bytes": 1584,
+        "hmac_binary_bytes": 35840,
+        "net_payload_bits": 1024,
+        "net_payload_bytes_ceil": 128,
+        "nonce_bytes": 0,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 3663716,
+        "tag_bytes": 0,
+        "transmitted_bits": 29322400,
+        "transmitted_bytes": 3665300
+      },
+      "logical_frame_bytes": 140,
+      "logical_frame_sha256": "6a35eee85980e6565550a6c4cf30e1bd5ccae64bff3e433549cc44d1045a0e55",
+      "nonce_hex": null,
+      "outer_frame_bytes": 1584,
+      "payload_class": "compressible",
+      "pre_encryption_bytes": 128,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"plaintext\",\"ciphertext_and_tag_bytes\":128,\"compression\":\"none\",\"encoded_sidecar_count\":1120,\"fec\":\"none\",\"gcm_tag_bytes\":0,\"host_sha256\":\"7d21",
+      "sidecar_bytes": 3663716,
+      "sidecar_count": 1120,
+      "source_payload_bytes": 128,
+      "tamper_control": {
+        "attempts": 0,
+        "authentication_rejection_observed": null,
+        "failed_decryption_count": 0
+      },
+      "transmitted_bytes": 3665300
+    },
+    "compressible/plaintext/compress=true": {
+      "actual_wire_sha256": "8fb548503a1ede6a51dc738c9c153da0bbfc313698e1cd1e371bcb9a218fe4c5",
+      "arm": "plaintext",
+      "ciphertext_and_tag_hex": null,
+      "ciphertext_preview_hex": null,
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": -103,
+      "encrypted": false,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 9472,
+        "encoded_payload_bits": 296,
+        "frame_bytes": 757,
+        "hmac_binary_bytes": 9472,
+        "net_payload_bits": 1024,
+        "net_payload_bytes_ceil": 128,
+        "nonce_bytes": 0,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 966964,
+        "tag_bytes": 0,
+        "transmitted_bits": 7741768,
+        "transmitted_bytes": 967721
+      },
+      "logical_frame_bytes": 37,
+      "logical_frame_sha256": "46359d630a88d4e6e79e55ee9a07e06f89bde1222121bf0d1a69492082fee3f6",
+      "nonce_hex": null,
+      "outer_frame_bytes": 757,
+      "payload_class": "compressible",
+      "pre_encryption_bytes": 25,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"plaintext\",\"ciphertext_and_tag_bytes\":25,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":296,\"fec\":\"none\",\"gcm_tag_bytes\":0,\"host_sha256\":\"7d21",
+      "sidecar_bytes": 966964,
+      "sidecar_count": 296,
+      "source_payload_bytes": 128,
+      "tamper_control": {
+        "attempts": 0,
+        "authentication_rejection_observed": null,
+        "failed_decryption_count": 0
+      },
+      "transmitted_bytes": 967721
+    },
+    "meaningful/aes_gcm/compress=false": {
+      "actual_wire_sha256": "2873104aece60f5e47392008c77a65051db63d031a788e68d5e6dc8afe91141b",
+      "arm": "aes_gcm",
+      "ciphertext_and_tag_hex": "7d679f5c2b949712a140e0f10113364d15185ed4df7c1da4b543f05f8c",
+      "ciphertext_preview_hex": "7d679f5c2b949712a140e0f10113364d",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": true,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 13596,
+        "encoded_payload_bits": 424,
+        "frame_bytes": 880,
+        "hmac_binary_bytes": 13568,
+        "net_payload_bits": 104,
+        "net_payload_bytes_ceil": 13,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 1384838,
+        "tag_bytes": 16,
+        "transmitted_bits": 11085744,
+        "transmitted_bytes": 1385718
+      },
+      "logical_frame_bytes": 53,
+      "logical_frame_sha256": "00ef79897c4bd2a8a830a555bc88a3f59f31c0e7b72a65dc14a36df33b71a5f5",
+      "nonce_hex": "a2f9e54fd29719acba30239e",
+      "outer_frame_bytes": 880,
+      "payload_class": "meaningful",
+      "pre_encryption_bytes": 13,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm\",\"ciphertext_and_tag_bytes\":29,\"compression\":\"none\",\"encoded_sidecar_count\":424,\"fec\":\"none\",\"gcm_tag_bytes\":16,\"host_sha256\":\"7d2156a",
+      "sidecar_bytes": 1384838,
+      "sidecar_count": 424,
+      "source_payload_bytes": 13,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 1385718
+    },
+    "meaningful/aes_gcm/compress=true": {
+      "actual_wire_sha256": "ff8a95f64809327f7752465f7f6fb907d53a5c439bcc4ec373cda5375706aff1",
+      "arm": "aes_gcm",
+      "ciphertext_and_tag_hex": "215e271e6f28da78ab80d5befe16be18d5fb674bebc22769e3335177b584ec06637f7062bf",
+      "ciphertext_preview_hex": "215e271e6f28da78ab80d5befe16be18",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": 8,
+      "encrypted": true,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 15644,
+        "encoded_payload_bits": 488,
+        "frame_bytes": 946,
+        "hmac_binary_bytes": 15616,
+        "net_payload_bits": 104,
+        "net_payload_bytes_ceil": 13,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 1592340,
+        "tag_bytes": 16,
+        "transmitted_bits": 12746288,
+        "transmitted_bytes": 1593286
+      },
+      "logical_frame_bytes": 61,
+      "logical_frame_sha256": "87abeede0c71052fef189b65f9b86e242e242fa3cd5147e189df9d12722bb142",
+      "nonce_hex": "a39695ce975b0c3d5251ce77",
+      "outer_frame_bytes": 946,
+      "payload_class": "meaningful",
+      "pre_encryption_bytes": 21,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm\",\"ciphertext_and_tag_bytes\":37,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":488,\"fec\":\"none\",\"gcm_tag_bytes\":16,\"host_sha256\":\"7d215",
+      "sidecar_bytes": 1592340,
+      "sidecar_count": 488,
+      "source_payload_bytes": 13,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 1593286
+    },
+    "meaningful/aes_gcm_hamming74/compress=false": {
+      "actual_wire_sha256": "5336c34667234418d20f28e7569c8da04b1e05811df02b3527d2c0b96b2ddaf8",
+      "arm": "aes_gcm_hamming74",
+      "ciphertext_and_tag_hex": "1aaa944df01aeb73ec55620ce89f03a4fd894585a8b13d1708466b30c2",
+      "ciphertext_preview_hex": "1aaa944df01aeb73ec55620ce89f03a4",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": true,
+      "erasure_control": {
+        "erased_sidecars": 106,
+        "exact_plaintext_recovery": true,
+        "one_erasure_per_hamming_block": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 23772,
+        "encoded_payload_bits": 742,
+        "frame_bytes": 1215,
+        "hmac_binary_bytes": 23744,
+        "net_payload_bits": 104,
+        "net_payload_bytes_ceil": 13,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 318,
+        "sidecar_bytes": 2423856,
+        "tag_bytes": 16,
+        "transmitted_bits": 19400568,
+        "transmitted_bytes": 2425071
+      },
+      "logical_frame_bytes": 53,
+      "logical_frame_sha256": "2aca2d8e4a31f71c5e4b3d8e47245006d37742f769a53a9d22c083c006874063",
+      "nonce_hex": "6e2e3c1ce19e92c603310a8a",
+      "outer_frame_bytes": 1215,
+      "payload_class": "meaningful",
+      "pre_encryption_bytes": 13,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm_hamming74\",\"ciphertext_and_tag_bytes\":29,\"compression\":\"none\",\"encoded_sidecar_count\":742,\"fec\":\"hamming-7-4\",\"gcm_tag_bytes\":16,\"host",
+      "sidecar_bytes": 2423856,
+      "sidecar_count": 742,
+      "source_payload_bytes": 13,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 2425071
+    },
+    "meaningful/aes_gcm_hamming74/compress=true": {
+      "actual_wire_sha256": "26010378c777e0ce7aac5d40fc9001bac7d1108181a41e49d181eccd124a710f",
+      "arm": "aes_gcm_hamming74",
+      "ciphertext_and_tag_hex": "2aca42490e72fab1c1ced3976792b8f0da4708720197d4750b2c227fdf6c65f378e257937a",
+      "ciphertext_preview_hex": "2aca42490e72fab1c1ced3976792b8f0",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": 8,
+      "encrypted": true,
+      "erasure_control": {
+        "erased_sidecars": 122,
+        "exact_plaintext_recovery": true,
+        "one_erasure_per_hamming_block": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 27356,
+        "encoded_payload_bits": 854,
+        "frame_bytes": 1329,
+        "hmac_binary_bytes": 27328,
+        "net_payload_bits": 104,
+        "net_payload_bytes_ceil": 13,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 366,
+        "sidecar_bytes": 2788440,
+        "tag_bytes": 16,
+        "transmitted_bits": 22318152,
+        "transmitted_bytes": 2789769
+      },
+      "logical_frame_bytes": 61,
+      "logical_frame_sha256": "687f133a485fa7f1df5ef950845b9fcab532bca4f2ca3a428529a45ff99ee5d9",
+      "nonce_hex": "671ad1b2498194c0c2e7095b",
+      "outer_frame_bytes": 1329,
+      "payload_class": "meaningful",
+      "pre_encryption_bytes": 21,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm_hamming74\",\"ciphertext_and_tag_bytes\":37,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":854,\"fec\":\"hamming-7-4\",\"gcm_tag_bytes\":16,\"ho",
+      "sidecar_bytes": 2788440,
+      "sidecar_count": 854,
+      "source_payload_bytes": 13,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 2789769
+    },
+    "meaningful/plaintext/compress=false": {
+      "actual_wire_sha256": "c3bf4d52e0b050b0176870599edec0efb2fcdb484616588294fb4ad0e84a94e7",
+      "arm": "plaintext",
+      "ciphertext_and_tag_hex": null,
+      "ciphertext_preview_hex": null,
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": false,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 6400,
+        "encoded_payload_bits": 200,
+        "frame_bytes": 656,
+        "hmac_binary_bytes": 6400,
+        "net_payload_bits": 104,
+        "net_payload_bytes_ceil": 13,
+        "nonce_bytes": 0,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 654932,
+        "tag_bytes": 0,
+        "transmitted_bits": 5244704,
+        "transmitted_bytes": 655588
+      },
+      "logical_frame_bytes": 25,
+      "logical_frame_sha256": "dd0476fd81dcc10db499065a2548c329be6d802a7566b608819bd718c709495f",
+      "nonce_hex": null,
+      "outer_frame_bytes": 656,
+      "payload_class": "meaningful",
+      "pre_encryption_bytes": 13,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"plaintext\",\"ciphertext_and_tag_bytes\":13,\"compression\":\"none\",\"encoded_sidecar_count\":200,\"fec\":\"none\",\"gcm_tag_bytes\":0,\"host_sha256\":\"7d2156",
+      "sidecar_bytes": 654932,
+      "sidecar_count": 200,
+      "source_payload_bytes": 13,
+      "tamper_control": {
+        "attempts": 0,
+        "authentication_rejection_observed": null,
+        "failed_decryption_count": 0
+      },
+      "transmitted_bytes": 655588
+    },
+    "meaningful/plaintext/compress=true": {
+      "actual_wire_sha256": "14fb70a467d8e9ce4abc157b7e7e902a6b9aded96c854dd25ade9fa9318dbce9",
+      "arm": "plaintext",
+      "ciphertext_and_tag_hex": null,
+      "ciphertext_preview_hex": null,
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": 8,
+      "encrypted": false,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 8448,
+        "encoded_payload_bits": 264,
+        "frame_bytes": 722,
+        "hmac_binary_bytes": 8448,
+        "net_payload_bits": 104,
+        "net_payload_bytes_ceil": 13,
+        "nonce_bytes": 0,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 863746,
+        "tag_bytes": 0,
+        "transmitted_bits": 6915744,
+        "transmitted_bytes": 864468
+      },
+      "logical_frame_bytes": 33,
+      "logical_frame_sha256": "aed39768670da7d047c5d5c642bd2a598c15f7b3f9f8a57b2ca00c09626204b4",
+      "nonce_hex": null,
+      "outer_frame_bytes": 722,
+      "payload_class": "meaningful",
+      "pre_encryption_bytes": 21,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"plaintext\",\"ciphertext_and_tag_bytes\":21,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":264,\"fec\":\"none\",\"gcm_tag_bytes\":0,\"host_sha256\":\"7d21",
+      "sidecar_bytes": 863746,
+      "sidecar_count": 264,
+      "source_payload_bytes": 13,
+      "tamper_control": {
+        "attempts": 0,
+        "authentication_rejection_observed": null,
+        "failed_decryption_count": 0
+      },
+      "transmitted_bytes": 864468
+    },
+    "random/aes_gcm/compress=false": {
+      "actual_wire_sha256": "b2e1403ed4bacf654ff875cdc6a1c4d1eaded67a70fc21014c34d996ac27542e",
+      "arm": "aes_gcm",
+      "ciphertext_and_tag_hex": "6cad4cf9bf973285fd539a6665ff66cba9b6a75109cbf1bf98257a92babaeb4dd38949e0bf9452074bb8c7b070fd1098",
+      "ciphertext_preview_hex": "6cad4cf9bf973285fd539a6665ff66cb",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": true,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 18460,
+        "encoded_payload_bits": 576,
+        "frame_bytes": 1028,
+        "hmac_binary_bytes": 18432,
+        "net_payload_bits": 256,
+        "net_payload_bytes_ceil": 32,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 1880146,
+        "tag_bytes": 16,
+        "transmitted_bits": 15049392,
+        "transmitted_bytes": 1881174
+      },
+      "logical_frame_bytes": 72,
+      "logical_frame_sha256": "3a89913518de68f97b024ceb7b6dba7fea7c9392ac3b8575d7016f118840f9cf",
+      "nonce_hex": "2cb4b5814730618a79a59e62",
+      "outer_frame_bytes": 1028,
+      "payload_class": "random",
+      "pre_encryption_bytes": 32,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm\",\"ciphertext_and_tag_bytes\":48,\"compression\":\"none\",\"encoded_sidecar_count\":576,\"fec\":\"none\",\"gcm_tag_bytes\":16,\"host_sha256\":\"7d2156a",
+      "sidecar_bytes": 1880146,
+      "sidecar_count": 576,
+      "source_payload_bytes": 32,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 1881174
+    },
+    "random/aes_gcm/compress=true": {
+      "actual_wire_sha256": "273cf939bf594e1e4320720892bf846d2db04860a942bfcf0a2191b5f5a0170e",
+      "arm": "aes_gcm",
+      "ciphertext_and_tag_hex": "fd13828df4f036925d3990c565082958e59847251cc02b4b11b3337b4d9ffebdb1c92d6de4cfb6b1bae3810c202887885841af31c32e78c90f",
+      "ciphertext_preview_hex": "fd13828df4f036925d3990c565082958",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": 9,
+      "encrypted": true,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 20764,
+        "encoded_payload_bits": 648,
+        "frame_bytes": 1102,
+        "hmac_binary_bytes": 20736,
+        "net_payload_bits": 256,
+        "net_payload_bytes_ceil": 32,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 2117204,
+        "tag_bytes": 16,
+        "transmitted_bits": 16946448,
+        "transmitted_bytes": 2118306
+      },
+      "logical_frame_bytes": 81,
+      "logical_frame_sha256": "4aeca460e13d7e8ab0029276c406ca3e2095163e9ce658bb8571ba7876f0aa9b",
+      "nonce_hex": "8b8a57ae008a791600396717",
+      "outer_frame_bytes": 1102,
+      "payload_class": "random",
+      "pre_encryption_bytes": 41,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm\",\"ciphertext_and_tag_bytes\":57,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":648,\"fec\":\"none\",\"gcm_tag_bytes\":16,\"host_sha256\":\"7d215",
+      "sidecar_bytes": 2117204,
+      "sidecar_count": 648,
+      "source_payload_bytes": 32,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 2118306
+    },
+    "random/aes_gcm_hamming74/compress=false": {
+      "actual_wire_sha256": "e46584fa8c319723c14702c2196717d173c3ecaef5876f881886763f22d9c3ad",
+      "arm": "aes_gcm_hamming74",
+      "ciphertext_and_tag_hex": "3a84fcb4a7464788955f22afae0bc28215dc59975dc4873796e77a2ab34a4f32130cc19d8d6a354a5448f2e96b334a42",
+      "ciphertext_preview_hex": "3a84fcb4a7464788955f22afae0bc282",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": true,
+      "erasure_control": {
+        "erased_sidecars": 144,
+        "exact_plaintext_recovery": true,
+        "one_erasure_per_hamming_block": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 32284,
+        "encoded_payload_bits": 1008,
+        "frame_bytes": 1478,
+        "hmac_binary_bytes": 32256,
+        "net_payload_bits": 256,
+        "net_payload_bytes_ceil": 32,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 432,
+        "sidecar_bytes": 3290768,
+        "tag_bytes": 16,
+        "transmitted_bits": 26337968,
+        "transmitted_bytes": 3292246
+      },
+      "logical_frame_bytes": 72,
+      "logical_frame_sha256": "377ff138624ba6e2244bb9daa50d4435bc2fa4b58a842e3a7558d857f96b4686",
+      "nonce_hex": "4cebe70e86923a9abe106a4f",
+      "outer_frame_bytes": 1478,
+      "payload_class": "random",
+      "pre_encryption_bytes": 32,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm_hamming74\",\"ciphertext_and_tag_bytes\":48,\"compression\":\"none\",\"encoded_sidecar_count\":1008,\"fec\":\"hamming-7-4\",\"gcm_tag_bytes\":16,\"hos",
+      "sidecar_bytes": 3290768,
+      "sidecar_count": 1008,
+      "source_payload_bytes": 32,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 3292246
+    },
+    "random/aes_gcm_hamming74/compress=true": {
+      "actual_wire_sha256": "cccc47cea02be4b338b9719002ea13cac2e1e107726f213a754d69263165f0be",
+      "arm": "aes_gcm_hamming74",
+      "ciphertext_and_tag_hex": "5f31be13743fff0ba6b7dc35fca0791d09b8a2d60fef010f95b85d74203565761e438854bf74c91af0e3d6f9ad4d2f1b410931158d39574ab6",
+      "ciphertext_preview_hex": "5f31be13743fff0ba6b7dc35fca0791d",
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": 9,
+      "encrypted": true,
+      "erasure_control": {
+        "erased_sidecars": 162,
+        "exact_plaintext_recovery": true,
+        "one_erasure_per_hamming_block": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 36316,
+        "encoded_payload_bits": 1134,
+        "frame_bytes": 1606,
+        "hmac_binary_bytes": 36288,
+        "net_payload_bits": 256,
+        "net_payload_bytes_ceil": 32,
+        "nonce_bytes": 12,
+        "padding_bits": 0,
+        "parity_bits": 486,
+        "sidecar_bytes": 3700474,
+        "tag_bytes": 16,
+        "transmitted_bits": 29616640,
+        "transmitted_bytes": 3702080
+      },
+      "logical_frame_bytes": 81,
+      "logical_frame_sha256": "a3f818da8f8c52fd83f9449aceeac7386128f4a3c798a9bd976ed25bbc545625",
+      "nonce_hex": "acbe4f8301896d49f5dd97fd",
+      "outer_frame_bytes": 1606,
+      "payload_class": "random",
+      "pre_encryption_bytes": 41,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"aes_gcm_hamming74\",\"ciphertext_and_tag_bytes\":57,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":1134,\"fec\":\"hamming-7-4\",\"gcm_tag_bytes\":16,\"h",
+      "sidecar_bytes": 3700474,
+      "sidecar_count": 1134,
+      "source_payload_bytes": 32,
+      "tamper_control": {
+        "attempts": 1,
+        "authentication_rejection_observed": true,
+        "failed_decryption_count": 1
+      },
+      "transmitted_bytes": 3702080
+    },
+    "random/plaintext/compress=false": {
+      "actual_wire_sha256": "d8d1c733f9f92ef771bb79782218894ffbeb05c872cc5a89b48ce83af412379c",
+      "arm": "plaintext",
+      "ciphertext_and_tag_hex": null,
+      "ciphertext_preview_hex": null,
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "none",
+      "compression_delta_bytes": 0,
+      "encrypted": false,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 11264,
+        "encoded_payload_bits": 352,
+        "frame_bytes": 804,
+        "hmac_binary_bytes": 11264,
+        "net_payload_bits": 256,
+        "net_payload_bytes_ceil": 32,
+        "nonce_bytes": 0,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 1149994,
+        "tag_bytes": 0,
+        "transmitted_bits": 9206384,
+        "transmitted_bytes": 1150798
+      },
+      "logical_frame_bytes": 44,
+      "logical_frame_sha256": "f37fa33b2348671b2f12c83c322888ab8b2864f9e49342654253e01ab588d095",
+      "nonce_hex": null,
+      "outer_frame_bytes": 804,
+      "payload_class": "random",
+      "pre_encryption_bytes": 32,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"plaintext\",\"ciphertext_and_tag_bytes\":32,\"compression\":\"none\",\"encoded_sidecar_count\":352,\"fec\":\"none\",\"gcm_tag_bytes\":0,\"host_sha256\":\"7d2156",
+      "sidecar_bytes": 1149994,
+      "sidecar_count": 352,
+      "source_payload_bytes": 32,
+      "tamper_control": {
+        "attempts": 0,
+        "authentication_rejection_observed": null,
+        "failed_decryption_count": 0
+      },
+      "transmitted_bytes": 1150798
+    },
+    "random/plaintext/compress=true": {
+      "actual_wire_sha256": "5658b833116fc65d58d26a595aefafb8320cd8e0580f1093a5634e249e3fc893",
+      "arm": "plaintext",
+      "ciphertext_and_tag_hex": null,
+      "ciphertext_preview_hex": null,
+      "clean_round_trip": {
+        "exact_plaintext_recovery": true,
+        "failed_decryption_count": 0
+      },
+      "compression": "zlib-9",
+      "compression_delta_bytes": 9,
+      "encrypted": false,
+      "erasure_control": {
+        "first_record_erased": true,
+        "reconstruction_or_decryption_failed": true
+      },
+      "ledger": {
+        "cryptographic_overhead_bytes": 13568,
+        "encoded_payload_bits": 424,
+        "frame_bytes": 878,
+        "hmac_binary_bytes": 13568,
+        "net_payload_bits": 256,
+        "net_payload_bytes_ceil": 32,
+        "nonce_bytes": 0,
+        "padding_bits": 0,
+        "parity_bits": 0,
+        "sidecar_bytes": 1384100,
+        "tag_bytes": 0,
+        "transmitted_bits": 11079824,
+        "transmitted_bytes": 1384978
+      },
+      "logical_frame_bytes": 53,
+      "logical_frame_sha256": "df15d4676ef5559da3ec464a3cb2b530fdbc26676d33e147da19a8c997099556",
+      "nonce_hex": null,
+      "outer_frame_bytes": 878,
+      "payload_class": "random",
+      "pre_encryption_bytes": 41,
+      "sample_wire_prefix": "{\"header\":{\"arm\":\"plaintext\",\"ciphertext_and_tag_bytes\":41,\"compression\":\"zlib-9\",\"encoded_sidecar_count\":424,\"fec\":\"none\",\"gcm_tag_bytes\":0,\"host_sha256\":\"7d21",
+      "sidecar_bytes": 1384100,
+      "sidecar_count": 424,
+      "source_payload_bytes": 32,
+      "tamper_control": {
+        "attempts": 0,
+        "authentication_rejection_observed": null,
+        "failed_decryption_count": 0
+      },
+      "transmitted_bytes": 1384978
+    }
+  },
+  "claims": {
+    "confidentiality_established": false,
+    "encryption_security_established": false,
+    "physical_electron_transfer_inferred": false
+  },
+  "figure": {
+    "ciphertext_preview_hex": "7d679f5c2b949712a140e0f10113364d",
+    "nonce_hex": "a2f9e54fd29719acba30239e",
+    "png": "figures/e8-1hrc-encrypted-payload.png",
+    "svg": "figures/e8-1hrc-encrypted-payload.svg"
+  },
+  "model": {
+    "model_version": "hopID-hypothetical-marcus-v1",
+    "parameters": {
+      "beta_per_angstrom": 1.1,
+      "coupling_reference_ev": 0.0001,
+      "reference_distance_angstrom": 3.0,
+      "reorganization_energy_ev": 0.7,
+      "temperature_kelvin": 298.15
+    },
+    "physical_electron_transfer_measured": false,
+    "relaxation_time_seconds": 2.0934161827682283e-05,
+    "sample_count": 64,
+    "step_driving_forces_ev": [
+      0.0
+    ]
+  },
+  "nonce_uniqueness": {
+    "all_unique_under_run_key": true,
+    "encryption_count": 12,
+    "keys_saved": false,
+    "unique_count": 12
+  },
+  "payload_classes": {
+    "compressible": {
+      "bytes": 128,
+      "sha256": "7efd78782b23ce1847fd95897d2fa0336f11cf71c93aecdf192c2b1ea997b955",
+      "source": "repeated synthetic ASCII sequence"
+    },
+    "meaningful": {
+      "bytes": 13,
+      "sha256": "c4ac3d009e3a06f16b11a7d5b5c4f57859dcc28a9a765a2465627ddf39a91d1a",
+      "source": "UTF-8 demonstration text"
+    },
+    "random": {
+      "bytes": 32,
+      "sha256": "2275b7dfb00566e23cc3be417a8901317c5bb091014c280a34ad6ca29056f1b4",
+      "source": "random.Random(seed=37037).randbytes"
+    }
+  },
+  "protocol_version": "hopID-37-E8-1.1",
+  "provenance": {
+    "codec_sha256": "16b71f31747c5e519629425ea788d582f7378e99c940f30952965f09dde2e6f5",
+    "host_path": "experiments/hopID/ticket-37/inputs/1hrc.pdb",
+    "host_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+    "protocol_freeze_commit": "dded13d9595858dddd971d772b38a3ca96383cac",
+    "protocol_path": "experiments/hopID/ticket-37/frozen-protocol.json",
+    "protocol_sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4",
+    "runner_sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de",
+    "structure_adapter_sha256": "44af7151f0791f8c6b39a6c785ba5a355c6b9639a98f3f736e4fead345fa9366",
+    "watermark_sha256": "8ea228bb0c4eaef5b25a35296212c8f90abc61789800805daca9779035c4fdf0"
+  },
+  "schema_version": 1,
+  "single_artifact": {
+    "minimum_sidecars_per_source_byte_before_framing": 8,
+    "multi_byte_payload_fits_single_artifact": false,
+    "one_bit_sidecar_payload_bits": 1,
+    "reason": "v1 carries one decoded bit per sidecar; multi-byte payloads require ordered streams"
+  },
+  "structural_utility": {
+    "carrier": "external ordered response-sidecar stream",
+    "primary_sequence_bytes_modified": false,
+    "protein_utility_metric_applicable": false,
+    "protein_utility_metric_measured": false,
+    "source_pdb_bytes_modified": false
+  },
+  "structure": {
+    "experimental_method": "X-ray diffraction",
+    "heme_fe_coordinates_angstrom": [
+      44.63,
+      28.127,
+      5.911
+    ],
+    "heme_fe_role": "shown for structural context; excluded from the two-site hopping model",
+    "host_bytes": 111213,
+    "host_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+    "pdb_entry": "1HRC",
+    "resolution_angstrom": 1.9,
+    "selected_sites": [
+      "A:CA:62",
+      "A:CA:65"
+    ],
+    "site_coordinates_angstrom": [
+      [
+        43.419,
+        11.667,
+        4.541
+      ],
+      [
+        42.64,
+        15.546,
+        1.446
+      ]
+    ],
+    "site_distance_angstrom": 5.0231968904274495,
+    "site_interpretation": "actual deposited C-alpha positions used as hypothetical virtual anchors; not metal assignments",
+    "site_rule": "nearest C-alpha pair to 5 A within 4\u20136 A, with residue-ID tie-break",
+    "title": "High-resolution three-dimensional structure of horse heart cytochrome c"
+  },
+  "threat_model": {
+    "confidentiality_claim": "AES-256-GCM is used to encrypt payload bytes under a recipient-held key with unique nonces; the finite software round-trip does not establish system-level confidentiality or key-management security",
+    "hmac_authentication_is_encryption": false,
+    "intended_recipient_holds_separate_keys": [
+      "32-byte AES-256-GCM encryption key",
+      "32-byte HMAC-SHA256 v1 sidecar authentication key"
+    ],
+    "keys_in_repository_or_report": false,
+    "keys_saved": false,
+    "observer_can_read_structure_and_sidecars": true,
+    "public_observer_can_read": [
+      "unchanged PDB structure bytes",
+      "outer JSON envelope and every ordered response sidecar",
+      "frame ordering and lengths",
+      "clear canonical metadata header",
+      "AES-GCM nonce"
+    ],
+    "recipient_has_separate_keys": true
+  },
+  "ticket": "hopID-37"
+}

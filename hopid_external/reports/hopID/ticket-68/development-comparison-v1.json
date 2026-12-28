@@ -1,0 +1,339 @@
+{
+  "budget": {
+    "actual_carrier_sizes_equal": false,
+    "all_arms_within_candidate_cap": false,
+    "candidate_cap_bytes": 1385718,
+    "cap_source": "T61 meaningful uncompressed AES-GCM companion total; historical reference only",
+    "carrier_wire_bytes_by_arm": {
+      "hopid_response": 1386559,
+      "signed_metadata": 790,
+      "static_response": 341
+    },
+    "common_host_charged_separately": true,
+    "host_bytes": 111213,
+    "matched_budget_status": "unequal; at least one carrier exceeds historical candidate ceiling",
+    "paired_package_bytes_by_arm": {
+      "hopid_response": 1497772,
+      "signed_metadata": 112003,
+      "static_response": 111554
+    },
+    "setup_material_bytes": {
+      "reader_private_signer_key": 0,
+      "recipient_aes256_key_common": 32,
+      "shared_static_hopid_hmac_key": 32,
+      "signed_metadata_public_trust_record": 289,
+      "signed_metadata_trust_store_file": 360
+    }
+  },
+  "denominator": {
+    "arm_attempts": 3,
+    "clean_recovery_attempts_per_arm": 1,
+    "false_accept_attempts": 6,
+    "independent_hosts": 1,
+    "negative_controls_per_arm": 6,
+    "paired_units": 1,
+    "unit_interpretation": "one fresh cryptographic frame paired across three arms on one development host; not independent host observations"
+  },
+  "development_protocol": {
+    "file": "reports/hopID/ticket-68/development-protocol-v1.json",
+    "sha256": "7082351d4a62b2b1bac26718710e95c642a7708a2405187efa77035312fec5ba"
+  },
+  "environment": {
+    "hardware": "arm64",
+    "implementation": "cpython",
+    "openssl_version": "OpenSSL 3.6.3 9 Jun 2026 (Library: OpenSSL 3.6.3 9 Jun 2026)",
+    "platform": "darwin",
+    "python_version": "3.12.16",
+    "setup_excluded_from_arm_times": "common frame/key and trust setup excluded identically; Ed25519 signing is included in signed-arm encoding time"
+  },
+  "host": {
+    "bytes": 111213,
+    "coordinate_selection": {
+      "atom_name": "CA",
+      "distance_angstrom": 5.0231968904274495,
+      "interpretation": "actual deposited coordinates used as hypothetical virtual model anchors",
+      "residues": [
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 62
+        },
+        {
+          "chain": "A",
+          "insertion": "",
+          "residue_number": 65
+        }
+      ],
+      "selection_rule": "nearest C-alpha pair to 5 A within 4–6 A, with residue-ID tie-break"
+    },
+    "exact_bytes_preserved": true,
+    "file": "reports/hopID/ticket-61/evidence/1hrc.pdb",
+    "sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c"
+  },
+  "input_freeze": {
+    "aes_gcm_associated_data_utf8": "hopID-ticket-68-shared-frame-v1",
+    "encrypted_frame_bytes": 53,
+    "frame_layout": "12-byte HOPID-E8-v1 newline marker || 12-byte nonce || 13-byte AES-GCM ciphertext || 16-byte GCM tag",
+    "frame_sha256": "e8fcd1027b4dcbfacabb2ef73262c9f27066d22948732be4a6ea0494316d29e6",
+    "fresh_random_message_key_nonce_per_run": true,
+    "message_bytes": 13,
+    "nonce_bytes": 12,
+    "private_input_file": "reports/hopID/ticket-68/fixtures/development-v1/private-development-inputs-v1.json",
+    "private_input_sha256": "ab69ea90131a5546a2df749df3d5cbb141126e069445fb9862330aba8b6d6e51",
+    "recipient_key_bytes": 32,
+    "same_frame_across_arms": true,
+    "same_recipient_key_across_arms": true
+  },
+  "population_claim": false,
+  "population_confidence_interval": null,
+  "question_status": "The shared-frame three-arm reader path runs; one host and one synthetic pair cannot establish comparative or population advantage.",
+  "revision": "hopid-paired-carriers-development 1.0.0",
+  "run_scope": "synthetic_single_host_development_only",
+  "run_status": "development_only_completed; comparative_claim_open",
+  "schema_version": 1,
+  "source_files": [
+    {
+      "path": "reports/hopID/ticket-68/run_development_comparison.py",
+      "sha256": "646023b5c669008f77a7faffc1f69542340e7b18fe71f7eaa379b8b202421063"
+    },
+    {
+      "path": "reports/hopID/ticket-68/validate_development.py",
+      "sha256": "2bf0d0631e982c4ae4e44c15aa7c7b00a0b623d979e31dfe32ea13f94de78737"
+    },
+    {
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/run_e8.py",
+      "sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de"
+    },
+    {
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/ticket37.py",
+      "sha256": "16b71f31747c5e519629425ea788d582f7378e99c940f30952965f09dde2e6f5"
+    },
+    {
+      "path": "src/markgray/hopID/offline.py",
+      "sha256": "49b57bbfb1eea4688aa908ce3b7a1f7d54b37737ff7f2be150004fd60f29ce32"
+    },
+    {
+      "path": "src/markgray/hopID/attestations.py",
+      "sha256": "9c268c4804eb21d6fed8c3a697049975406ec6d9a65396f781120fda5e5dcc9e"
+    }
+  ],
+  "summary": {
+    "all_arm_exact_recovery_ties": 1,
+    "clean_exact_recovery_by_arm": {
+      "hopid_response": {
+        "denominator": 1,
+        "successes": 1
+      },
+      "signed_metadata": {
+        "denominator": 1,
+        "successes": 1
+      },
+      "static_response": {
+        "denominator": 1,
+        "successes": 1
+      }
+    },
+    "false_accepts": {
+      "count": 0,
+      "definition": "full authenticated recovery under a wrong recipient key or on the same carrier bytes with an unmarked host",
+      "denominator": 6,
+      "per_arm": {
+        "hopid_response": {
+          "count": 0,
+          "denominator": 2
+        },
+        "signed_metadata": {
+          "count": 0,
+          "denominator": 2
+        },
+        "static_response": {
+          "count": 0,
+          "denominator": 2
+        }
+      }
+    },
+    "hopid_only_successes": 0,
+    "interval_reason": "One synthetic pair on one host; no population or host-level interval is estimable.",
+    "metadata_only_successes": 0,
+    "per_arm_losses": {
+      "hopid_response": 0,
+      "signed_metadata": 0,
+      "static_response": 0
+    },
+    "population_confidence_interval": null,
+    "required_negative_controls_all_rejected": true,
+    "static_only_successes": 0
+  },
+  "ticket": "hopID-68",
+  "units": [
+    {
+      "arms": {
+        "hopid_response": {
+          "authentication_setup": "same 32-byte development HMAC key provisioned before the paired run",
+          "carrier_file": "reports/hopID/ticket-68/fixtures/development-v1/unit-001/hopid_response.jsonl",
+          "carrier_sha256": "8e095c5da4438885759d27df860d5e5fc51938b1c2c40770e4bcd028e60dc779",
+          "carrier_wire_bytes": 1386559,
+          "encode_seconds": 0.015051374997710809,
+          "exact_recovery": true,
+          "frame_sha256": "e8fcd1027b4dcbfacabb2ef73262c9f27066d22948732be4a6ea0494316d29e6",
+          "host_exact": true,
+          "plaintext_sha256": "42137b68fc95a576eb007bfac577212b60ea5381f1a35dd9fb881f8eb88d28c5",
+          "verify_decode_seconds": 0.023440582997864112
+        },
+        "signed_metadata": {
+          "authentication_setup": "T64 Ed25519 issuer trust provisioned before the paired run",
+          "carrier_file": "reports/hopID/ticket-68/fixtures/development-v1/unit-001/signed_metadata.jsonl",
+          "carrier_sha256": "81ba4ef22eafbbd6e537d36b7e3130beddb94186782cdffc4e7b72212c06aba0",
+          "carrier_wire_bytes": 790,
+          "encode_seconds": 0.005091750004794449,
+          "exact_recovery": true,
+          "frame_sha256": "e8fcd1027b4dcbfacabb2ef73262c9f27066d22948732be4a6ea0494316d29e6",
+          "host_exact": true,
+          "plaintext_sha256": "42137b68fc95a576eb007bfac577212b60ea5381f1a35dd9fb881f8eb88d28c5",
+          "verify_decode_seconds": 0.0057705000072019175
+        },
+        "static_response": {
+          "authentication_setup": "shared 32-byte development HMAC key provisioned before the paired run",
+          "carrier_file": "reports/hopID/ticket-68/fixtures/development-v1/unit-001/static_response.jsonl",
+          "carrier_sha256": "6083814b952600d0ebc12184049ac0fd9db37a9e3211ce8e2b61632483e5c127",
+          "carrier_wire_bytes": 341,
+          "encode_seconds": 6.70000008540228e-05,
+          "exact_recovery": true,
+          "frame_sha256": "e8fcd1027b4dcbfacabb2ef73262c9f27066d22948732be4a6ea0494316d29e6",
+          "host_exact": true,
+          "plaintext_sha256": "42137b68fc95a576eb007bfac577212b60ea5381f1a35dd9fb881f8eb88d28c5",
+          "verify_decode_seconds": 9.39579913392663e-05
+        }
+      },
+      "controls": {
+        "arm_authentication_corruption": {
+          "arms": {
+            "hopid_response": {
+              "exact_recovery": false,
+              "failure_reason": "key authentication failed",
+              "outer_authentication_verified": false
+            },
+            "signed_metadata": {
+              "exact_recovery": false,
+              "failure_reason": "T65 offline verification did not verify host and frame binding",
+              "outer_authentication_verified": false
+            },
+            "static_response": {
+              "exact_recovery": false,
+              "failure_reason": "static response HMAC failed",
+              "outer_authentication_verified": false
+            }
+          },
+          "injection": "flip the first signature/HMAC authentication bit without re-authentication"
+        },
+        "full_carrier_loss": {
+          "arms": {
+            "hopid_response": {
+              "exact_recovery": false,
+              "failure_reason": "carrier is absent",
+              "outer_authentication_verified": false
+            },
+            "signed_metadata": {
+              "exact_recovery": false,
+              "failure_reason": "carrier is absent",
+              "outer_authentication_verified": false
+            },
+            "static_response": {
+              "exact_recovery": false,
+              "failure_reason": "carrier is absent",
+              "outer_authentication_verified": false
+            }
+          },
+          "injection": "all serialized carrier bytes absent"
+        },
+        "gcm_tag_bit_corruption": {
+          "arms": {
+            "hopid_response": {
+              "exact_recovery": false,
+              "failure_reason": "AES-GCM authentication failed",
+              "outer_authentication_verified": true
+            },
+            "signed_metadata": {
+              "exact_recovery": false,
+              "failure_reason": "AES-GCM authentication failed",
+              "outer_authentication_verified": true
+            },
+            "static_response": {
+              "exact_recovery": false,
+              "failure_reason": "AES-GCM authentication failed",
+              "outer_authentication_verified": true
+            }
+          },
+          "injection": "flip logical frame byte 52 bit 7 and validly re-authenticate each outer carrier"
+        },
+        "logical_frame_bit_0_erasure": {
+          "arms": {
+            "hopid_response": {
+              "exact_recovery": false,
+              "failure_reason": "sidecar stream contains a missing record",
+              "outer_authentication_verified": false
+            },
+            "signed_metadata": {
+              "exact_recovery": false,
+              "failure_reason": "T65 offline verification did not verify host and frame binding",
+              "outer_authentication_verified": false
+            },
+            "static_response": {
+              "exact_recovery": false,
+              "failure_reason": "static response HMAC failed",
+              "outer_authentication_verified": false
+            }
+          },
+          "injection": {
+            "hopid_response": "native erasure: ordered sidecar[0] is null",
+            "signed_metadata": "companion field unavailable; T65 reports its required companion absent",
+            "static_response": "frame field unavailable at the byte carrier boundary"
+          }
+        },
+        "unmarked_host": {
+          "arms": {
+            "hopid_response": {
+              "exact_recovery": false,
+              "failure_reason": "HopID response host or version binding failed",
+              "outer_authentication_verified": false
+            },
+            "signed_metadata": {
+              "exact_recovery": false,
+              "failure_reason": "T65 offline verification did not verify host and frame binding",
+              "outer_authentication_verified": false
+            },
+            "static_response": {
+              "exact_recovery": false,
+              "failure_reason": "static response host or version binding failed",
+              "outer_authentication_verified": false
+            }
+          },
+          "injection": "append a fixed development marker to the host while retaining carrier bytes"
+        },
+        "wrong_recipient_key": {
+          "arms": {
+            "hopid_response": {
+              "exact_recovery": false,
+              "failure_reason": "AES-GCM authentication failed",
+              "outer_authentication_verified": true
+            },
+            "signed_metadata": {
+              "exact_recovery": false,
+              "failure_reason": "AES-GCM authentication failed",
+              "outer_authentication_verified": true
+            },
+            "static_response": {
+              "exact_recovery": false,
+              "failure_reason": "AES-GCM authentication failed",
+              "outer_authentication_verified": true
+            }
+          },
+          "injection": "replace the shared AES-256-GCM recipient key with an independent random key"
+        }
+      },
+      "frame_sha256": "e8fcd1027b4dcbfacabb2ef73262c9f27066d22948732be4a6ea0494316d29e6",
+      "plaintext_sha256": "42137b68fc95a576eb007bfac577212b60ea5381f1a35dd9fb881f8eb88d28c5",
+      "unit_id": "pair-001"
+    }
+  ]
+}

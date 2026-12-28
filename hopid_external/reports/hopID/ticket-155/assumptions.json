@@ -1,0 +1,15 @@
+{
+  "model": "two-state continuous-time Markov chain",
+  "equal_rate_equation": "dp1/dt = k(1-p1) - k p1 = k(1-2p1)",
+  "relaxation_rate_s-1": "2k",
+  "relaxation_time_s": "1/(2k), for k > 0",
+  "state_1_occupancy": "1/2 + (b-1/2) exp(-t/tau)",
+  "initial_label": "b in {0,1}",
+  "driving_force": "zero",
+  "observation": "expected occupancy, not sampled molecular trajectory",
+  "scaled_time": "u=t/tau; physical timestamps are a separate reader field",
+  "precision_example": "round each state-1 occupancy to d decimal places; symmetric tie at 0.5",
+  "unequal_rates": "a forward and r reverse; stationary occupancy a/(a+r); relaxation rate a+r",
+  "population_claim": false,
+  "physical_electron_transfer_measured": false
+}

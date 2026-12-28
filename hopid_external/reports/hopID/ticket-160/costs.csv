@@ -1,0 +1,5 @@
+reader,occupancy_observations_per_symbol,float64_value_bytes,template_candidates,measured_aggregate_reader_seconds,timing_field_used,note
+scalar,1,8,2,0.012135126,clock-dependent,synthetic classifier only
+full threshold,64,512,0,0.005396200,clock-dependent,mean signed displacement
+fixed 5A template,64,512,2,0.024629781,clock-dependent,cannot inspect the case rate or distance
+rate-aware 5-distance grid,64,512,10,0.173500166,clock-dependent,joint label and distance template; synthetic runtime only

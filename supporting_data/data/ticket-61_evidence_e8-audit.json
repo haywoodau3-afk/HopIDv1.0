@@ -1,0 +1,36 @@
+{
+  "case_count": 18,
+  "clean_exact_recoveries": 18,
+  "companion_removal": {
+    "available_sidecars_after_removal": 0,
+    "exact_message_recovery": false,
+    "recoverable_bits_after_removal": 0,
+    "required_sidecars": 424
+  },
+  "hamming_erasure_controls": {
+    "cases": 6,
+    "erased_sidecars": 1000,
+    "exact_recoveries": 6
+  },
+  "meaningful_aes_gcm_no_compression": {
+    "companion_wire_bytes": 1385718,
+    "envelope_bytes": 880,
+    "gross_bits": 424,
+    "host_pdb_bytes": 111213,
+    "paired_package_bytes_if_host_is_sent": 1496931,
+    "payload_bytes": 13,
+    "sidecar_bytes": 1384838,
+    "sidecar_count": 424
+  },
+  "protocol_version": "hopID-37-E8-1.1",
+  "source_host_bytes": 111213,
+  "source_host_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+  "tamper_controls": {
+    "attempts": 12,
+    "rejections": 12
+  },
+  "uncorrected_erasure_controls": {
+    "attempts": 12,
+    "failures": 12
+  }
+}

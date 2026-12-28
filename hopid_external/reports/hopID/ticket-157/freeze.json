@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "bytes": 5557,
+      "path": "reports/hopID/ticket-157/protocol.md",
+      "sha256": "1b30932ce109ec2634025e31982f55168b047c87c576614c6cba5d5012cba6f7"
+    },
+    {
+      "bytes": 1625,
+      "path": "reports/hopID/ticket-157/design.csv",
+      "sha256": "cf81f620f0adf913f646e06c4ca019c834fc02b54403fd613fc8a2c46006d066"
+    },
+    {
+      "bytes": 1492,
+      "path": "reports/hopID/ticket-157/analysis-plan.json",
+      "sha256": "42c976aa1ee08bb945af9a8af35c2c9970837cc02434f644faff4794759b2f6a"
+    },
+    {
+      "bytes": 1507,
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-36/short-id-config.json",
+      "sha256": "21297e8dc35572c0879a180fd5c97708f6d4dae8dcd136b3af0f7f0380cf23d6"
+    },
+    {
+      "bytes": 6323,
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/frozen-protocol.json",
+      "sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4"
+    },
+    {
+      "bytes": 34279,
+      "path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/run_e8.py",
+      "sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de"
+    },
+    {
+      "bytes": 3622,
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/structure.py",
+      "sha256": "44af7151f0791f8c6b39a6c785ba5a355c6b9639a98f3f736e4fead345fa9366"
+    },
+    {
+      "bytes": 7410,
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/hopping.py",
+      "sha256": "d354b1f4b5a37d47ca582e94a411b89feda81927dd07019e78d25d57fef4629d"
+    },
+    {
+      "bytes": 5377,
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/ticket37.py",
+      "sha256": "16b71f31747c5e519629425ea788d582f7378e99c940f30952965f09dde2e6f5"
+    },
+    {
+      "bytes": 10252,
+      "path": "reports/hopID/ticket-61/replay/src/markgray/hopID/watermark.py",
+      "sha256": "8ea228bb0c4eaef5b25a35296212c8f90abc61789800805daca9779035c4fdf0"
+    }
+  ],
+  "freeze_date_utc": "2026-12-22",
+  "frozen_before_outcome_generation": true,
+  "manifest_sha256": "118acf88bb5a8d41b034250946a3529d1baa232fd225cbc9afe6e4ea3d093562",
+  "outcomes_present_at_freeze": false,
+  "protocol_version": "hopID-153-157-v1",
+  "schema_version": 1,
+  "scope_note": "Five-message by five prior-exposed development-host transport matrix plus synthetic two-state clock/noise investigations."
+}

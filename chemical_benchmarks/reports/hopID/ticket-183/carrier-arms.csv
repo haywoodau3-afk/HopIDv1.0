@@ -1,0 +1,6 @@
+arm,record_bytes,message_recovered,host_identity_authenticated,task_success,chemical_fields,absolute_rate_scale,median_encode_ms,median_decode_ms,repetitions,host_sha256,input_precision_significant_digits
+A_message_only,361,True,True,True,no explicit ET fields,not stored,0.061375,0.0615,500,14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1,6
+B_static_ET,504,True,True,True,distance and assumed directional rates explicit,explicit assumed rates,0.062917,0.063209,500,14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1,6
+C_physical_trace,1512,True,True,True,sampled response; parameters require fitting,recoverable by physical-time model fit,0.09039549999999999,0.077167,500,14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1,6
+D_normalized_trace,1513,True,True,True,equilibrium and rate ratio; no absolute scale,not identifiable,0.089916,0.077,500,14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1,6
+E_compact_parameters,503,True,True,True,initial occupancy and directional rates; distance is in host/frame,explicit assumed rates,0.06275,0.063208,500,14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1,6

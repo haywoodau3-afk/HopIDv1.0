@@ -1,0 +1,2 @@
+case,host_sha256,frame_bytes,message_only_record_bytes,et_descriptor_record_bytes,extra_descriptor_bytes,message_decode_ok,et_message_decode_ok,et_descriptor_decode_ok,wrong_coordinate_rejected,repetitions,message_only_encode_ms,message_only_decode_ms,et_record_encode_ms,et_record_decode_ms
+1jzf-1jzg-reference-pair,14d2f5e93e4e7d4bc32b2f54289359c6049959f33a591f16e60def2fe02688f1,67,390,526,136,True,True,True,True,500,0.06175,0.061625,0.063042,0.063459

@@ -1,0 +1,2 @@
+sample_count,precision_significant_digits,compact_encode_ms,compact_decode_ms,trace_encode_ms,trace_decode_ms,repetitions
+50,6,0.0635,0.063792,0.091292,0.077459,500

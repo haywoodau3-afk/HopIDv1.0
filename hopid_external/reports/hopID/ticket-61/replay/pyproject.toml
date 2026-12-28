@@ -1,0 +1,34 @@
+[project]
+name = "markgray"
+version = "0.1.0"
+description = "Local synthetic geometry research"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy",
+  "scipy",
+  "sympy",
+  "scikit-learn",
+  "matplotlib",
+]
+
+[dependency-groups]
+dev = ["cryptography", "pytest"]
+neural = ["torch==2.15.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/markgray"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

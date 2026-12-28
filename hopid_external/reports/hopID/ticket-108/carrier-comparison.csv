@@ -1,0 +1,17 @@
+run_id,run_status,host_id,component,arm,host_bytes,historical_carrier_bytes,replay_carrier_bytes,wire_delta_bytes,paired_package_bytes,carrier_cap_bytes,within_cap,encode_seconds,verify_decode_seconds,authenticated_recovery,exact_recovery,control_attempts,control_rejections,false_accept_attempts,false_accepts,error
+completed-retry,completed,1UBQ,core-controls,hopid_response,78570,1387309,1388343,1034,1466913,1400000,True,0.014408124989131466,0.02207895799074322,True,True,6,6,2,0,
+completed-retry,completed,1UBQ,core-controls,signed_metadata,78570,816,816,0,79386,1400000,True,0.0046435410040430725,0.005104957992443815,True,True,6,6,2,0,
+completed-retry,completed,1UBQ,core-controls,static_response,78570,341,341,0,78911,1400000,True,5.5374985095113516e-05,6.354099605232477e-05,True,True,6,6,2,0,
+completed-retry,completed,1HRC,core-controls,hopid_response,111213,1385493,1386395,902,1497608,1400000,True,0.013843624998116866,0.02253562500118278,True,True,6,6,2,0,
+completed-retry,completed,1HRC,core-controls,signed_metadata,111213,816,816,0,112029,1400000,True,0.005227457993896678,0.00545487497583963,True,True,6,6,2,0,
+completed-retry,completed,1HRC,core-controls,static_response,111213,341,341,0,111554,1400000,True,5.449997843243182e-05,6.908300565555692e-05,True,True,6,6,2,0,
+completed-retry,completed,1TSR,lung-egfr-tp53-context,hopid_response,526419,1388397,1387440,-957,1913859,1400000,True,0.014372333011124283,0.032548332994338125,True,True,6,6,2,0,
+completed-retry,completed,1TSR,lung-egfr-tp53-context,signed_metadata,526419,834,834,0,527253,1400000,True,0.005447999981697649,0.005603333003818989,True,True,6,6,2,0,
+completed-retry,completed,1TSR,lung-egfr-tp53-context,static_response,526419,341,341,0,526760,1400000,True,0.00017300000763498247,0.00018920798902399838,True,True,6,6,2,0,
+completed-retry,completed,4ZAU,lung-egfr-tp53-context,hopid_response,404757,1389245,1388288,-957,1793045,1400000,True,0.014543875004164875,0.025166084000375122,True,True,6,6,2,0,
+completed-retry,completed,4ZAU,lung-egfr-tp53-context,signed_metadata,404757,834,834,0,405591,1400000,True,0.00538999997661449,0.005396332999225706,True,True,6,6,2,0,
+completed-retry,completed,4ZAU,lung-egfr-tp53-context,static_response,404757,341,341,0,405098,1400000,True,0.00013887500972487032,0.00015425001038238406,True,True,6,6,2,0,
+completed-retry,completed,6PXV,insulin-receptor-cross-disease,hopid_response,1647540,1388257,1388345,88,3035885,1400000,True,0.015322624996770173,0.11419525000383146,True,True,6,6,2,0,
+completed-retry,completed,6PXV,insulin-receptor-cross-disease,signed_metadata,1647540,850,850,0,1648390,1400000,True,0.005488458991749212,0.0053502089867834,True,True,6,6,2,0,
+completed-retry,completed,6PXV,insulin-receptor-cross-disease,static_response,1647540,341,341,0,1647881,1400000,True,0.0004992499889340252,0.0005123750015627593,True,True,6,6,2,0,
+aborted-first-launch,partial outcome unavailable,1UBQ,core-controls,signed_metadata,78570,,,,,1400000,,,,,,0,,0,,ValueError: '/private/tmp/hopid-t108-t68.Bqfu5r/output/fixtures/development-v2/carriers/core-controls/1UBQ/signed_metadata.jsonl' is not in the subpath of '/private/tmp/hopid-ticket-108'

@@ -1,0 +1,80 @@
+{
+  "protocol_version": "hopID-37-E8-1.1",
+  "frozen_before_run": true,
+  "scope": "finite digital payload and response-sidecar demonstration on PDB 1HRC",
+  "structural_utility": {
+    "source_bytes": "The source PDB bytes and any corresponding primary-sequence bytes remain unchanged; E8 reads the deposited PDB and emits a separate response-sidecar stream.",
+    "carrier": "ordered external JSONL response-sidecar records paired with the unchanged source structure",
+    "metric": "No protein structural utility metric is applicable to this digital sidecar demonstration, and none is measured."
+  },
+  "threat_model": {
+    "public_observer_can_read": ["unchanged PDB structure bytes", "outer JSON envelope and every ordered response sidecar", "frame ordering and lengths", "clear canonical metadata header", "AES-GCM nonce"],
+    "intended_recipient_holds_separate_keys": ["32-byte AES-256-GCM encryption key", "32-byte HMAC-SHA256 v1 sidecar authentication key"],
+    "keys_in_repository_or_report": false,
+    "confidentiality_claim": "AES-256-GCM is used to encrypt payload bytes under a recipient-held key with unique nonces; the finite software round-trip does not establish system-level confidentiality or key-management security"
+  },
+  "structure": {
+    "entry": "1HRC",
+    "source": "https://files.rcsb.org/download/1HRC.pdb",
+    "sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+    "bytes": 111213,
+    "adapter": "markgray.hopID.structure.select_nearest_ca_pair, using the shared public parser markgray.hopID.structure.parse_pdb_ca_atoms; nearest C-alpha pair to 5 A within 4–6 A",
+    "selected_sites": ["A:CA:62", "A:CA:65"],
+    "model_site_distance_angstrom": 5.0231968904274495,
+    "site_interpretation": "actual deposited C-alpha coordinates used as hypothetical virtual anchors; not physical redox-metal assignments"
+  },
+  "site_response": {
+    "encoder_decoder": "public v1 encode_bit/verify_bit",
+    "sidecars_per_symbol": 1,
+    "payload_per_sidecar_bits": 1,
+    "model": "hopID-hypothetical-marcus-v1; 2-state path, zero driving force, parameters from ticket 36",
+    "sample_count": 64,
+    "sample_times": "linear from 0.001 to 0.2 times the assumed two-state relaxation time",
+    "sidecar_authentication": "HMAC-SHA256 with a separate 32-byte ephemeral key; authentication does not encrypt"
+  },
+  "payloads": {
+    "meaningful": {"bytes_utf8": "MEET AT 09:30", "seed": null},
+    "compressible": {"construction": "UTF-8 bytes of ALANINE-GLYCINE- repeated 8 times", "seed": null},
+    "random": {"bytes": 32, "generator": "random.Random(37037).randbytes", "seed": 37037}
+  },
+  "arms": ["plaintext", "aes_gcm", "aes_gcm_hamming74"],
+  "compression": "run both zlib level-9 disabled and enabled for each payload class and arm; apply compression before encryption; in the combined AES-GCM plus Hamming arm, apply error correction to the binary payload frame after encryption, not to the JSON envelope or metadata header",
+  "aes_gcm": {
+    "primitive": "cryptography AESGCM AES-256-GCM",
+    "key_bytes": 32,
+    "nonce_bytes": 12,
+    "tag_bytes": 16,
+    "nonce_rule": "one fresh secrets.token_bytes nonce per encryption under one fresh key; duplicates are checked and rejected",
+    "aad": "exact canonical UTF-8 JSON header bytes; the clear header is carried in the outer JSON envelope and authenticated as AES-GCM associated data",
+    "encrypted_frame": "MAGIC || 12-byte nonce || ciphertext || 16-byte GCM tag",
+    "plaintext_frame": "MAGIC || unencrypted (optionally compressed) payload bytes",
+    "outer_envelope": "canonical compact JSON object with header and ordered response-sidecar records, followed by one newline; there is no binary length prefix"
+  },
+  "hamming_7_4": {
+    "mapping": "systematic parity positions 1,2,4; data positions 3,5,6,7",
+    "order": "one-bit v1 sidecar per coded bit, preserving increasing bit index from the binary payload frame",
+    "padding": "zero-pad final data nibble to four bits and report padding",
+    "erasure_channel": "a missing sidecar or HMAC-invalid sidecar is a known erasure; the deterministic control injects one erasure at coded position 2 in every 7-bit block",
+    "uncorrectable_case": "more than the declared correction capability or an ambiguous block is a decode failure"
+  },
+  "accounting": {
+    "net_payload": "original UTF-8 or seeded random source bytes; report exact bits and bytes",
+    "gross_carrier": "one-bit v1 response sidecars encode MAGIC, nonce, ciphertext/tag, and Hamming parity/padding; the clear header is sent separately in the outer JSON envelope and counted as framing overhead",
+    "sidecar_bytes": "sum of compact sorted-key UTF-8 JSON sidecar objects including 64 ASCII hex characters for each HMAC field",
+    "frame_bytes": "actual compact JSONL envelope/order bytes and newline, less the exact embedded sidecar-object bytes",
+    "transmitted_bytes": "sidecar_bytes + frame_bytes; each byte counted once",
+    "single_artifact": "one v1 sidecar carries one modeled bit; each compact JSON record includes a 64-character hexadecimal HMAC field; any multi-byte payload requires multiple ordered sidecars and cannot fit in one artifact"
+  },
+  "outcomes": {
+    "clean": "exact byte-for-byte plaintext after optional decompression; count AES-GCM failures separately",
+    "no_ecc_loss": "erase the first transmitted sidecar and record failure to reconstruct/decrypt",
+    "ecc_loss": "erase one record at the same coded position in every Hamming block; record exact recovery or failure",
+    "intervals": "no population interval is estimable or appropriate for this finite software demonstration; fresh cryptographic randomness changes ciphertext bit patterns and exact serialized sidecar byte totals between runs, so report realized per-run byte and wall-clock costs"
+  },
+  "reproducibility": {
+    "payload_rng_seed": 37037,
+    "keys_and_nonces": "one fresh ephemeral AES-256-GCM key and one separate fresh HMAC-SHA256 key per run; a distinct fresh 12-byte nonce per encrypted case; none are persisted",
+    "command": "MPLCONFIGDIR=/tmp/hopid-mpl MPLBACKEND=Agg PYTHONPATH=src uv run --frozen --group dev python experiments/hopID/ticket-37/run_e8.py",
+    "cryptography": "cryptography==51.0.1 in the development dependency group and uv.lock"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ticket": "hopID-36",
+  "master_seed": 36036,
+  "identifier_space": ["00", "01", "10", "11"],
+  "repeats_per_identifier_host": 3,
+  "synthetic_host_count": 3,
+  "held_out_synthetic_host_count": 1,
+  "one_bit_repeats_per_label_host": 3,
+  "controls_per_host": 1,
+  "sidecar_version": "hopID-response-v1",
+  "sample_count_per_bit_sidecar": 64,
+  "sample_time_grid": {
+    "kind": "linear_relative_to_two_state_relaxation",
+    "start": 0.001,
+    "stop": 0.2
+  },
+  "virtual_site_path": {
+    "state_count": 2,
+    "synthetic_host_fixture_spacing_angstrom": 5.0,
+    "step_driving_force_ev": 0.0,
+    "interpretation": "hypothetical virtual sites and assumed CTMC inputs; not physical electron transfer or metal occupancy"
+  },
+  "marcus_parameters": {
+    "reorganization_energy_ev": 0.7,
+    "coupling_reference_ev": 0.0001,
+    "reference_distance_angstrom": 3.0,
+    "beta_per_angstrom": 1.1,
+    "temperature_kelvin": 298.15
+  },
+  "resource_budget": {
+    "scalar_samples_per_bit_sidecar": 64,
+    "scalar_channels_per_bit_sidecar": 1,
+    "bit_sidecars_per_two_bit_identifier": 2,
+    "scalar_samples_per_two_bit_identifier": 128,
+    "learned_parameters": 0,
+    "reader": "fixed nearest-template verify_bit; no fitted parameters"
+  },
+  "uncertainty_plan": {
+    "scope": "finite fixture only",
+    "population_interval": null,
+    "reason": "one independently sourced AlphaDesign structure group; synthetic host-byte fixtures are not independent protein structures"
+  }
+}

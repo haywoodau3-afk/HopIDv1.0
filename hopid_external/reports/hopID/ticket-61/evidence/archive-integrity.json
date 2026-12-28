@@ -1,0 +1,48 @@
+{
+  "all_hashes_match": true,
+  "files": [
+    {
+      "archived_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+      "field": "host_sha256",
+      "matches": true,
+      "path": "evidence/1hrc.pdb",
+      "recorded_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c"
+    },
+    {
+      "archived_sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4",
+      "field": "protocol_sha256",
+      "matches": true,
+      "path": "replay/experiments/hopID/ticket-37/frozen-protocol.json",
+      "recorded_sha256": "a9e028afd2e3f74495092f87b391926f5cae3fb9bcdab9cb8e6242b1ca22e8d4"
+    },
+    {
+      "archived_sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de",
+      "field": "runner_sha256",
+      "matches": true,
+      "path": "replay/experiments/hopID/ticket-37/run_e8.py",
+      "recorded_sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de"
+    },
+    {
+      "archived_sha256": "44af7151f0791f8c6b39a6c785ba5a355c6b9639a98f3f736e4fead345fa9366",
+      "field": "structure_adapter_sha256",
+      "matches": true,
+      "path": "replay/src/markgray/hopID/structure.py",
+      "recorded_sha256": "44af7151f0791f8c6b39a6c785ba5a355c6b9639a98f3f736e4fead345fa9366"
+    },
+    {
+      "archived_sha256": "16b71f31747c5e519629425ea788d582f7378e99c940f30952965f09dde2e6f5",
+      "field": "codec_sha256",
+      "matches": true,
+      "path": "replay/src/markgray/hopID/ticket37.py",
+      "recorded_sha256": "16b71f31747c5e519629425ea788d582f7378e99c940f30952965f09dde2e6f5"
+    },
+    {
+      "archived_sha256": "8ea228bb0c4eaef5b25a35296212c8f90abc61789800805daca9779035c4fdf0",
+      "field": "watermark_sha256",
+      "matches": true,
+      "path": "replay/src/markgray/hopID/watermark.py",
+      "recorded_sha256": "8ea228bb0c4eaef5b25a35296212c8f90abc61789800805daca9779035c4fdf0"
+    }
+  ],
+  "protocol_version": "hopID-37-E8-1.1"
+}

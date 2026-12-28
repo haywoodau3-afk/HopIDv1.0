@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "protocol_id": "hopid-ticket-68-development-selected-panel",
+  "revision": "2.0.0",
+  "status": "frozen_before_trial",
+  "frozen_at_utc": "2026-12-20T14:06:00Z",
+  "scope": "selected T63 development structures only; five host attempts in three frozen leakage components; descriptive recovery and realized carrier accounting only",
+  "population_claim": false,
+  "held_out_claim": false,
+  "panel_source": {
+    "path": "reports/hopID/ticket-63/reference-panel-v1.json",
+    "sha256": "1998527f8d94840f4e47435600747d0c78793d77f49c40df9775dd7e6310b1ca",
+    "sampling_design": "T63 curator-selected standard subset; no random-sample, sequence-identity threshold, holdout, or generalization claim",
+    "selected_accessions": ["1UBQ", "1HRC", "1TSR", "4ZAU", "6PXV"]
+  },
+  "panel_structures": ["1HRC", "1TSR", "1UBQ", "4ZAU", "6PXV"],
+  "group_mapping": {
+    "core-controls": ["1UBQ", "1HRC"],
+    "lung-egfr-tp53-context": ["1TSR", "4ZAU"],
+    "insulin-receptor-cross-disease": ["6PXV"]
+  },
+  "group_rule": "Use the T63 leakage_components assignment verbatim. 1UBQ/1HRC and 1TSR/4ZAU share one frame per component and count as one group each. Preserve each host attempt; no runtime failure may remove a host or group.",
+  "host_sources": [
+    {"accession": "1UBQ", "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1UBQ.pdb", "url": "https://files.rcsb.org/download/1UBQ.pdb", "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161", "license": "CC0-1.0", "rights_url": "https://www.wwpdb.org/about/usage-policies"},
+    {"accession": "1HRC", "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1HRC.pdb", "url": "https://files.rcsb.org/download/1HRC.pdb", "sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c", "license": "CC0-1.0", "rights_url": "https://www.wwpdb.org/about/usage-policies"},
+    {"accession": "1TSR", "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/1TSR.pdb", "url": "https://files.rcsb.org/download/1TSR.pdb", "sha256": "d340fa313790c6425d7f02ea43913da19af3716b0901f0dd8230f6303e122d11", "license": "CC0-1.0", "rights_url": "https://www.wwpdb.org/about/usage-policies"},
+    {"accession": "4ZAU", "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/4ZAU.pdb", "url": "https://files.rcsb.org/download/4ZAU.pdb", "sha256": "b2056aeb5ef92055d3bb088682a8136f4be4ed855d2356f580c1bacb6098790c", "license": "CC0-1.0", "rights_url": "https://www.wwpdb.org/about/usage-policies"},
+    {"accession": "6PXV", "path": "reports/hopID/ticket-68/evidence/t63-development-panel-v2/originals/6PXV.pdb", "url": "https://files.rcsb.org/download/6PXV.pdb", "sha256": "e8dddad8ccf1cbadee83f2a5cd337b13b1c644559aabe1356ed505488eac94dd", "license": "CC0-1.0", "rights_url": "https://www.wwpdb.org/about/usage-policies"}
+  ],
+  "message_bytes": 13,
+  "frames_per_group": 1,
+  "frame_bytes": 53,
+  "shared_frame": {
+    "format": "HOPID-E8-v1 marker || AES-256-GCM nonce || ciphertext || 16-byte GCM tag",
+    "marker_bytes": 12,
+    "nonce_bytes": 12,
+    "ciphertext_bytes": 13,
+    "tag_bytes": 16,
+    "recipient_key_bytes": 32,
+    "associated_data_utf8": "hopID-ticket-68-shared-frame-v2",
+    "unit_rule": "One fresh message, key, nonce, and exact 53-byte frame per T63 leakage component. Within a component, reuse that exact message/frame/key for every selected host and all three arms."
+  },
+  "arms": {
+    "signed_metadata": "T64 Ed25519 manifest binding exact host and companion-frame digests; T65 offline verification and AES-256-GCM recovery",
+    "static_response": "HMAC-SHA256 authenticated static JSON binding exact host and base64 frame; AES-256-GCM recovery",
+    "hopid_response": "T61 E8 v1 ordered one-bit response sidecars for all 424 frame bits; HMAC-SHA256 sidecar authentication; AES-256-GCM recovery"
+  },
+  "common_carrier_cap_bytes": 1400000,
+  "budget_rule": "Apply the same 1,400,000-byte ceiling independently to each emitted carrier serialization. Report every host-arm realized wire size and host-plus-carrier package size; no padding or equal-size adjustment. A missing carrier remains an attempted arm with a retained failure and no fabricated byte count.",
+  "v1_status": {
+    "classification": "exploratory; not the v2 frozen comparison",
+    "historical_cap_bytes": 1385718,
+    "historical_hopid_carrier_bytes": 1386559,
+    "historical_excess_bytes": 841,
+    "reference": "reports/hopID/ticket-68/development-comparison-v1.json"
+  },
+  "controls": ["arm_authentication_corruption", "full_carrier_loss", "gcm_tag_bit_corruption", "logical_frame_bit_0_erasure", "unmarked_host", "wrong_recipient_key"],
+  "control_rules": {
+    "gcm_tag_bit_corruption": "Flip bit 7 (0x80) of frame byte 52, reauthenticate each outer carrier, then require AES-GCM rejection.",
+    "logical_frame_bit_0_erasure": "Remove logical frame bit 0 at each carrier's native representation boundary.",
+    "false_accept_definition": "Authenticated full 13-byte recovery under the wrong recipient key or after binding the original carrier to an altered unmarked host.",
+    "retention": "Every host-arm-control outcome and any preparation/reader failure is retained, including failures."
+  },
+  "denominators": {
+    "host_attempts": 5,
+    "independent_leakage_groups": 3,
+    "arm_attempts": 15,
+    "controls_per_host_arm": 6,
+    "false_accept_attempts_per_arm": 10,
+    "group_recovery_denominator_per_arm": 3,
+    "group_success_rule": "A group succeeds for an arm only when every selected host in that T63 leakage component has authenticated exact recovery."
+  },
+  "analysis": {
+    "reported": ["authenticated exact recovery", "byte and bit fidelity", "host-arm carrier and package bytes", "encode and verify/decode wall time", "control outcomes", "false accepts", "group-level ties and losses", "attempt failures", "cap status", "two-sided 95% Clopper-Pearson intervals"],
+    "interval_unit": "three T63 leakage components only; exact binomial intervals are descriptive intervals for the selected development panel and do not estimate a target population",
+    "tie_rule": "A group is an all-arm tie when every selected host in that group has authenticated exact recovery in all three arms. Report per-arm group success and per-arm-only group wins; do not count multiple structures in one component as independent groups.",
+    "claim_limit": "This selected T63 development panel cannot establish population performance, generalization, held-out behavior, or comparative advantage."
+  },
+  "source_files": [
+    {"path": "reports/hopID/ticket-63/reference-panel-v1.json", "sha256": "1998527f8d94840f4e47435600747d0c78793d77f49c40df9775dd7e6310b1ca"},
+    {"path": "reports/hopID/ticket-68/development-comparison-v1.json", "sha256": "36a9422eb6a739c63979381514f938045860cba534fee9680c4655ca9af64564"},
+    {"path": "reports/hopID/ticket-68/development-protocol-v1.json", "sha256": "7082351d4a62b2b1bac26718710e95c642a7708a2405187efa77035312fec5ba"},
+    {"path": "reports/hopID/ticket-61/replay/experiments/hopID/ticket-37/run_e8.py", "sha256": "41f1a5a8d8d3c9d72bfbe5b395e4fc01c74dcdc0d4bbc042e92cb4531a3e50de"},
+    {"path": "reports/hopID/ticket-61/replay/src/markgray/hopID/ticket37.py", "sha256": "16b71f31747c5e519629425ea788d582f7378e99c940f30952965f09dde2e6f5"},
+    {"path": "src/markgray/hopID/offline.py", "sha256": "49b57bbfb1eea4688aa908ce3b7a1f7d54b37737ff7f2be150004fd60f29ce32"},
+    {"path": "src/markgray/hopID/attestations.py", "sha256": "9c268c4804eb21d6fed8c3a697049975406ec6d9a65396f781120fda5e5dcc9e"},
+    {"path": "reports/hopID/ticket-68/run_development_comparison_v2.py", "sha256": "8ef0680c734b3c5ce5b6001e62534ae251026226478df571d0ad5d2b3a94bc4d"},
+    {"path": "reports/hopID/ticket-68/validate_multihost.py", "sha256": "67b4c2759d298026abae81df3b92987ac0cf44b89c59850ebad9b4d433c8a3c9"}
+  ]
+}

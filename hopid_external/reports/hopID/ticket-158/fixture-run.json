@@ -1,0 +1,19 @@
+{
+  "absolute_and_scaled_arms_present": true,
+  "all_checks_passed": true,
+  "distances_A": [
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "draw_attempt_keys_unique": true,
+  "draw_rows": 160000,
+  "interrupted_write_fixture_rejected": true,
+  "missing_arm_fixture_detected": true,
+  "seed_reproducible": true,
+  "synthetic_only": true,
+  "transport_pair_ids_unique": true,
+  "transport_pairs": 25
+}

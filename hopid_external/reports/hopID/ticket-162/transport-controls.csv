@@ -1,0 +1,76 @@
+message_id,host_id,control,expected,observed,pass
+M1,1HRC,wrong HMAC key,reject,reject,True
+M1,1HRC,mismatched host,reject,reject,True
+M1,1HRC,first sidecar missing,incomplete frame failure,failed,True
+M2,1HRC,wrong HMAC key,reject,reject,True
+M2,1HRC,mismatched host,reject,reject,True
+M2,1HRC,first sidecar missing,incomplete frame failure,failed,True
+M3,1HRC,wrong HMAC key,reject,reject,True
+M3,1HRC,mismatched host,reject,reject,True
+M3,1HRC,first sidecar missing,incomplete frame failure,failed,True
+M4,1HRC,wrong HMAC key,reject,reject,True
+M4,1HRC,mismatched host,reject,reject,True
+M4,1HRC,first sidecar missing,incomplete frame failure,failed,True
+M5,1HRC,wrong HMAC key,reject,reject,True
+M5,1HRC,mismatched host,reject,reject,True
+M5,1HRC,first sidecar missing,incomplete frame failure,failed,True
+M1,1UBQ,wrong HMAC key,reject,reject,True
+M1,1UBQ,mismatched host,reject,reject,True
+M1,1UBQ,first sidecar missing,incomplete frame failure,failed,True
+M2,1UBQ,wrong HMAC key,reject,reject,True
+M2,1UBQ,mismatched host,reject,reject,True
+M2,1UBQ,first sidecar missing,incomplete frame failure,failed,True
+M3,1UBQ,wrong HMAC key,reject,reject,True
+M3,1UBQ,mismatched host,reject,reject,True
+M3,1UBQ,first sidecar missing,incomplete frame failure,failed,True
+M4,1UBQ,wrong HMAC key,reject,reject,True
+M4,1UBQ,mismatched host,reject,reject,True
+M4,1UBQ,first sidecar missing,incomplete frame failure,failed,True
+M5,1UBQ,wrong HMAC key,reject,reject,True
+M5,1UBQ,mismatched host,reject,reject,True
+M5,1UBQ,first sidecar missing,incomplete frame failure,failed,True
+M1,1TSR,wrong HMAC key,reject,reject,True
+M1,1TSR,mismatched host,reject,reject,True
+M1,1TSR,first sidecar missing,incomplete frame failure,failed,True
+M2,1TSR,wrong HMAC key,reject,reject,True
+M2,1TSR,mismatched host,reject,reject,True
+M2,1TSR,first sidecar missing,incomplete frame failure,failed,True
+M3,1TSR,wrong HMAC key,reject,reject,True
+M3,1TSR,mismatched host,reject,reject,True
+M3,1TSR,first sidecar missing,incomplete frame failure,failed,True
+M4,1TSR,wrong HMAC key,reject,reject,True
+M4,1TSR,mismatched host,reject,reject,True
+M4,1TSR,first sidecar missing,incomplete frame failure,failed,True
+M5,1TSR,wrong HMAC key,reject,reject,True
+M5,1TSR,mismatched host,reject,reject,True
+M5,1TSR,first sidecar missing,incomplete frame failure,failed,True
+M1,4ZAU,wrong HMAC key,reject,reject,True
+M1,4ZAU,mismatched host,reject,reject,True
+M1,4ZAU,first sidecar missing,incomplete frame failure,failed,True
+M2,4ZAU,wrong HMAC key,reject,reject,True
+M2,4ZAU,mismatched host,reject,reject,True
+M2,4ZAU,first sidecar missing,incomplete frame failure,failed,True
+M3,4ZAU,wrong HMAC key,reject,reject,True
+M3,4ZAU,mismatched host,reject,reject,True
+M3,4ZAU,first sidecar missing,incomplete frame failure,failed,True
+M4,4ZAU,wrong HMAC key,reject,reject,True
+M4,4ZAU,mismatched host,reject,reject,True
+M4,4ZAU,first sidecar missing,incomplete frame failure,failed,True
+M5,4ZAU,wrong HMAC key,reject,reject,True
+M5,4ZAU,mismatched host,reject,reject,True
+M5,4ZAU,first sidecar missing,incomplete frame failure,failed,True
+M1,6PXV,wrong HMAC key,reject,reject,True
+M1,6PXV,mismatched host,reject,reject,True
+M1,6PXV,first sidecar missing,incomplete frame failure,failed,True
+M2,6PXV,wrong HMAC key,reject,reject,True
+M2,6PXV,mismatched host,reject,reject,True
+M2,6PXV,first sidecar missing,incomplete frame failure,failed,True
+M3,6PXV,wrong HMAC key,reject,reject,True
+M3,6PXV,mismatched host,reject,reject,True
+M3,6PXV,first sidecar missing,incomplete frame failure,failed,True
+M4,6PXV,wrong HMAC key,reject,reject,True
+M4,6PXV,mismatched host,reject,reject,True
+M4,6PXV,first sidecar missing,incomplete frame failure,failed,True
+M5,6PXV,wrong HMAC key,reject,reject,True
+M5,6PXV,mismatched host,reject,reject,True
+M5,6PXV,first sidecar missing,incomplete frame failure,failed,True

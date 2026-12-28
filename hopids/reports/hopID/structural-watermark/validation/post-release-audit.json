@@ -1,0 +1,141 @@
+{
+  "full_inventory_matches_commitment": true,
+  "deduplicated_inventory_matches_commitment": false,
+  "inventory_counts": {
+    "unique_files": 31,
+    "parse_failures": 0,
+    "chain_records": 60
+  },
+  "sequence_screen": [
+    {
+      "accession": "1YES",
+      "matches": [
+        {
+          "historical_record": "local:b4d33d24147b4c3fbec1e04f9be7275434a7bffc370abd16ea352c2fcad24408:A",
+          "historical_length": 4,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:0bc81b8b467f212913a4302506f86626abccfda421b332361124d9b22006dd6a:F",
+          "historical_length": 48,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:6c0d083bdd7e7f66f2adb5aaaad3757408c76e51417b74db2ea9f970c3684942:B",
+          "historical_length": 128,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c:A",
+          "historical_length": 104,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161:A",
+          "historical_length": 76,
+          "v1_related": false
+        }
+      ],
+      "matches_with_at_least_30_residues": 4
+    },
+    {
+      "accession": "1FBH",
+      "matches": [
+        {
+          "historical_record": "local:b4d33d24147b4c3fbec1e04f9be7275434a7bffc370abd16ea352c2fcad24408:A",
+          "historical_length": 4,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:0bc81b8b467f212913a4302506f86626abccfda421b332361124d9b22006dd6a:F",
+          "historical_length": 48,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:6c0d083bdd7e7f66f2adb5aaaad3757408c76e51417b74db2ea9f970c3684942:B",
+          "historical_length": 128,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:4223c36127faec6c9822c4f7b99e6d472c5004bd37f7567c0a17f5920fbce8ad:D",
+          "historical_length": 145,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:ab5157e236da61d3cebf236787fa519fca74e40afff14c891599d67ea4cdb624:A",
+          "historical_length": 128,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:5026d68d7e23ce2d49d835cfb93a81af70224a40366186342c116f31a6b2456a:D",
+          "historical_length": 126,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:5026d68d7e23ce2d49d835cfb93a81af70224a40366186342c116f31a6b2456a:C",
+          "historical_length": 125,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161:A",
+          "historical_length": 76,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:e8dddad8ccf1cbadee83f2a5cd337b13b1c644559aabe1356ed505488eac94dd:E",
+          "historical_length": 48,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:e8dddad8ccf1cbadee83f2a5cd337b13b1c644559aabe1356ed505488eac94dd:G",
+          "historical_length": 44,
+          "v1_related": false
+        }
+      ],
+      "matches_with_at_least_30_residues": 9
+    },
+    {
+      "accession": "2ST1",
+      "matches": [
+        {
+          "historical_record": "local:b4d33d24147b4c3fbec1e04f9be7275434a7bffc370abd16ea352c2fcad24408:A",
+          "historical_length": 4,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:4223c36127faec6c9822c4f7b99e6d472c5004bd37f7567c0a17f5920fbce8ad:D",
+          "historical_length": 145,
+          "v1_related": false
+        }
+      ],
+      "matches_with_at_least_30_residues": 1
+    },
+    {
+      "accession": "1QDV",
+      "matches": [
+        {
+          "historical_record": "local:b4d33d24147b4c3fbec1e04f9be7275434a7bffc370abd16ea352c2fcad24408:A",
+          "historical_length": 4,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:0bc81b8b467f212913a4302506f86626abccfda421b332361124d9b22006dd6a:F",
+          "historical_length": 48,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:9958c3a7a6760fd502b95cad40b9b28dcdbde9885ca990bca69a53001f23f27d:C",
+          "historical_length": 332,
+          "v1_related": false
+        },
+        {
+          "historical_record": "local:e8dddad8ccf1cbadee83f2a5cd337b13b1c644559aabe1356ed505488eac94dd:C",
+          "historical_length": 823,
+          "v1_related": false
+        }
+      ],
+      "matches_with_at_least_30_residues": 3
+    }
+  ],
+  "interpretation": "The frozen release compared a deduplicated inventory digest with a full inventory digest. The v2 screen also permits very short observed chains, making its matches overinclusive. The length sensitivity is post-release exploration. Independent access history remains unverified. Retain the original exploratory classification."
+}

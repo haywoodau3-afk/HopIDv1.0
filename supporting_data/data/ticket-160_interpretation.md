@@ -1,0 +1,9 @@
+# T160 · One observation versus the full response
+
+The primary comparison used one fixed scalar at zero-based index 32 or the complete 64-value trace on matched synthetic draws. Across the 160,000 paired settings, both readers decoded 160,000/160,000 initial labels and had no abstentions. The fixed 5 Å template and the rate-aware five-distance grid also each decoded 160,000/160,000 labels. The grid contains a strong classification ceiling, so this result does not establish equivalence or interchangeability.
+
+The full response contains 64 occupancy values per symbol, compared with one for the scalar. If represented as float64 values, those trace arrays are 512 versus 8 bytes, a 64-fold observation-volume difference before any E8 record framing. Local classifier timing and memory are recorded per condition in `reader-timing.csv` and `costs.csv`; these are workstation measurements of a small synthetic calculation, not protein or instrument costs.
+
+Rate inference changes with the clock. Under the absolute schedule, the complete model-grid trace can uniquely select the noise-free assumed distance. Under the scaled schedule, all five distance templates tie for a fixed label, even though the initial label remains readable. At float64 and the 5 Å reference, the full trace uniquely recovered the rate-grid class in 5,000/5,000 noise-free draws under absolute time and tied in all 5,000 scaled-time draws. The scalar is not a claim about Q105, which compares two channels with a full trace.
+
+`edge-cases.csv` is an analytical ticket-acceptance check outside the primary grid. It records ties after two-decimal rounding at `u=5`, float64 late saturation at `u=100`, and rejection of a missing observation without imputation. These boundary examples are separate from the 160,000 primary-grid rows.

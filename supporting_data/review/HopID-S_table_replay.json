@@ -1,0 +1,7 @@
+{
+  "control_rows": 14332,
+  "contrast_rows": 348,
+  "confidence_bound_float_differences": 19,
+  "maximum_absolute_difference": 1.1102230246251565e-16,
+  "status": "matched with 1e-12 numerical tolerance for confidence bounds only"
+}

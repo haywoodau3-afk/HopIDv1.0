@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-12-26T06:41:16.644234+00:00",
+  "protocol": {
+    "config": {
+      "beta": 1.1,
+      "distance_step": 0.04,
+      "path_step": 0.04,
+      "minimum_margin": 0.05,
+      "site_policy": "backbone-clearance-v2"
+    },
+    "key_hex": "486f7049442d532d646576656c6f706d656e742d646973706f7361626c652d7631",
+    "public_record": "reports/hopID/structural-watermark/validation-reservation.json",
+    "primary_target": "H",
+    "alternate_target": "A",
+    "selection": {
+      "selected": {
+        "beta": 1.1,
+        "step": 0.04,
+        "mean_exact": 0.0,
+        "mean_rmsd": 0.0097818028796054
+      },
+      "scores": [
+        {
+          "beta": 1.1,
+          "step": 0.01,
+          "mean_exact": 0.0,
+          "mean_rmsd": 0.019911289646464835
+        },
+        {
+          "beta": 1.1,
+          "step": 0.02,
+          "mean_exact": 0.0,
+          "mean_rmsd": 0.014951873690183776
+        },
+        {
+          "beta": 1.1,
+          "step": 0.04,
+          "mean_exact": 0.0,
+          "mean_rmsd": 0.0097818028796054
+        },
+        {
+          "beta": 1.1,
+          "step": 0.08,
+          "mean_exact": 0.0,
+          "mean_rmsd": 0.013860206542445587
+        },
+        {
+          "beta": 1.1,
+          "step": 0.12,
+          "mean_exact": 0.0,
+          "mean_rmsd": 0.01964237053180095
+        }
+      ],
+      "sigma": 0.03,
+      "budget": 0.15,
+      "method": "multihop",
+      "scope": "development only",
+      "informative": false
+    },
+    "selection_note": "Development-only ranking. Noise performance may tie at zero.",
+    "primary_endpoint": "exact byte recovery at sigma 0.03 \u00c5 and RMSD budget 0.15 \u00c5",
+    "benchmark": {
+      "betas": [
+        1.1
+      ],
+      "steps": [
+        0.04
+      ],
+      "site_policy": "backbone-clearance-v2",
+      "repack": true
+    },
+    "controls": "32 deterministic wrong keys per marked/unmarked case",
+    "interpretation": "provisional structural holdouts; independent exposure audit remains open",
+    "release_rule": "one pass, no replacement or retuning"
+  },
+  "files": {
+    "pyproject.toml": "a9731669d4260dff1dd7b689225831c5076c16f0b49b68d3b2d8c3241992be65",
+    "reports/hopID/structural-watermark/benchmark-final.json": "29a9077cd52be2eafa5db326f886217a86459cc647121a95c012dbe53ba19b25",
+    "reports/hopID/structural-watermark/validation-reservation.json": "9fce1219716f51d8fae8357151e5c221e1d36f62a4194483614de28db562b39c",
+    "scripts/hopID_reserve_structural.py": "bf6323f1f0d5cb9b77c32dda45e1d048924ae2cb1ac338fe2948f70c06ae53da",
+    "src/markgray/hopID/structural_benchmark.py": "e0f11e2a847a914fb3a4673ebcd88826c1c88cb5880d8ed4d6921b6bfb366376",
+    "src/markgray/hopID/structural_benchmark_run.py": "b2d825d7378d2ad60636660925d824e7bc9f97fcc1521fc1300fc16dd552dfbf",
+    "src/markgray/hopID/structural_controls_run.py": "a39cdbe54ce5bd862beb94a6bdbd89556f5ced547a887b7a346c8ff4dfbb6f61",
+    "src/markgray/hopID/structural_evaluation.py": "58bb21efa1cf3d382c53600f074b7a48041cc80aba1080cecb95dd1a5da46c54",
+    "src/markgray/hopID/structural_package.py": "ff3724ed29d2090071e446382517b6b000ae6e8823f04ca96269c44f753ee26e",
+    "src/markgray/hopID/structural_panel.py": "74df5c4ce2c6482cbeabf3dc2699509475c5b283ef14e8371c4e73654ea7161a",
+    "src/markgray/hopID/structural_protocol.py": "d61d4c0965c0321236f99186c6cdda2790c1f24fc8b4cd3b7ed01e2a65630b4a",
+    "src/markgray/hopID/structural_provenance.py": "a33994096899f2de3e3dcee43626a6c444ea88d186c76ec13b6bdd3781dbdd7d",
+    "src/markgray/hopID/structural_reader.py": "864778e8ea33f4d2231b4b3d4226e13967733b568bb5e231c43fdda472d868d5",
+    "src/markgray/hopID/structural_study.py": "724582ebf74e2f5a9c2d03a722d06f4dd8be756390e971d4bca4fc54bd81db04",
+    "src/markgray/hopID/structural_validate_run.py": "8f33fb9859b0156885d8d334fe4a1036bcb8ec7105a21e7e1b38e17c51e8cacc",
+    "src/markgray/hopID/structural_validation.py": "2502e6c63481afa03d2b7c7e077ae5b07f71fe255a3d387c4d0dfdb68929d821",
+    "src/markgray/hopID/structural_watermark.py": "52981b3f11e00c2985459a08bcbec7eac7854822cdd2a6bfc46b6056e7043bfc",
+    "uv.lock": "310ef0482949e1809c6af8b8186906298b0ccd3f940c783e8138a68261f73717"
+  },
+  "roster_commitment": "60642079c9339d243d2a7cd07e4dbcab7f26edd4200af227b235b27d30078460"
+}

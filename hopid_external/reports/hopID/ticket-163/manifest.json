@@ -1,0 +1,166 @@
+{
+  "files": [
+    {
+      "bytes": 8519,
+      "path": "reports/hopID/ticket-163/independent_replay.py",
+      "sha256": "7ea07b3d1d925bbc42332186716baec2a4596a8f01220680aebf836a3f9e20e2"
+    },
+    {
+      "bytes": 15316,
+      "path": "reports/hopID/ticket-163/audit_summary_ledgers.py",
+      "sha256": "a628b98dc7ee5a07a03b21a27d4b451bb2ef48e85e79d1a956595ce710acef67"
+    },
+    {
+      "bytes": 4783,
+      "path": "reports/hopID/ticket-163/replay-spot-checks.json",
+      "sha256": "360326ced596946c95e1e844bb37567d5980335e5136c0f1e1ca026f621e8add"
+    },
+    {
+      "bytes": 3345,
+      "path": "reports/hopID/ticket-163/analysis.csv",
+      "sha256": "a4aa2da96ca7c5504ac5d5c3d7f55f1db7352dabc26d2b6bcd19123badaeb797"
+    },
+    {
+      "bytes": 3666,
+      "path": "reports/hopID/ticket-163/reconciliation.md",
+      "sha256": "130a859e28580fe53c1381c1020a243628118d1ca0c172a52002d49454fa8751"
+    },
+    {
+      "bytes": 1537,
+      "path": "reports/hopID/ticket-163/replay-log.md",
+      "sha256": "5fe4d223040d6b8bd703776d2c55b6c7670add7273de4c39385f1f1d343a328d"
+    },
+    {
+      "bytes": 1879,
+      "path": "reports/hopID/ticket-163/figure-sources.csv",
+      "sha256": "77dfef77362b30fd214f9962f895480ff68d192fb3e120cc09e0a6bcde1b0e82"
+    },
+    {
+      "bytes": 5711,
+      "path": "reports/hopID/ticket-162/summarize_readers.py",
+      "sha256": "98b5a8e922e1411c4d85caa347704bcca54c78fc4049b6aa089fe4621e41da4d"
+    },
+    {
+      "bytes": 2652,
+      "path": "reports/hopID/ticket-162/response-reader-summary.csv",
+      "sha256": "edc89805263d9a0af86c5d7fd988622726f2a238b643fe34de96b8e1f5c97afc"
+    },
+    {
+      "bytes": 705,
+      "path": "reports/hopID/ticket-155/reference-cases.csv",
+      "sha256": "e2e7df47dbc6e049ee69ac3690e5c1763682e9261a257944d47dc90304a2be9c"
+    },
+    {
+      "bytes": 82783,
+      "path": "reports/hopID/ticket-159/figure-1-data.csv",
+      "sha256": "7fdebf0cec3b45ee7f5d02f23e5b37a968c0b3daff10a07d090f3c5ba99ef9dc"
+    },
+    {
+      "bytes": 3474,
+      "path": "reports/hopID/ticket-159/clock-views.csv",
+      "sha256": "8605bd7b37c6569671e2c196279f0fc29fcef352b483ce3a01e886e8e294fe7a"
+    },
+    {
+      "bytes": 14717022,
+      "path": "reports/hopID/ticket-160/reader-pairs.csv",
+      "sha256": "0e1ca68fa40a2f6e7ba758159ef138798495d6badf724406b6621f4b73bc5798"
+    },
+    {
+      "bytes": 11390,
+      "path": "reports/hopID/ticket-160/discordance.csv",
+      "sha256": "0ff594589ca43a080131c284184a1276c459f454ddb6124ece9c93d2ccf090ed"
+    },
+    {
+      "bytes": 6237016,
+      "path": "reports/hopID/ticket-160/template-pairs.csv",
+      "sha256": "1e02f2d53f4f888d9a68a65d9005a716e4eb9732ba0a4a2e0741619f8c38698b"
+    },
+    {
+      "bytes": 20106,
+      "path": "reports/hopID/ticket-160/template-summary.csv",
+      "sha256": "6b18a51b65aa6733a99ed8886a5d516ae844e3536890e2cb503f3ef47ceee091"
+    },
+    {
+      "bytes": 25843,
+      "path": "reports/hopID/ticket-160/reader-timing.csv",
+      "sha256": "680babc8bbbffdfa838cf2a1171650f55170837b0781a136fe94f63796db6e0f"
+    },
+    {
+      "bytes": 506,
+      "path": "reports/hopID/ticket-160/costs.csv",
+      "sha256": "0f98c22af2c8e058913a4df4d092fd4f9849c9754204a0551fee127781661f91"
+    },
+    {
+      "bytes": 20967,
+      "path": "reports/hopID/ticket-160/figure-2a-data.csv",
+      "sha256": "1b1770a97cafbfd3e6323a32252efa9e66ae52597de05b41c78d791f91f7c1fd"
+    },
+    {
+      "bytes": 14717022,
+      "path": "reports/hopID/ticket-161/draw-ledger.csv",
+      "sha256": "0e1ca68fa40a2f6e7ba758159ef138798495d6badf724406b6621f4b73bc5798"
+    },
+    {
+      "bytes": 64333,
+      "path": "reports/hopID/ticket-161/sensitivity-grid.csv",
+      "sha256": "57b97804ca0b1f3f1338e2791c1079310c8cd28b67e7325cdad1016303ea4796"
+    },
+    {
+      "bytes": 1269,
+      "path": "reports/hopID/ticket-161/factor-controls.csv",
+      "sha256": "047d06d7d8e002aea5ee4bcef8fed7f7b7537b32b3559bff3029720c4aa247b3"
+    },
+    {
+      "bytes": 64333,
+      "path": "reports/hopID/ticket-161/figure-2b-data.csv",
+      "sha256": "57b97804ca0b1f3f1338e2791c1079310c8cd28b67e7325cdad1016303ea4796"
+    },
+    {
+      "bytes": 8346,
+      "path": "reports/hopID/ticket-162/transport-attempts.csv",
+      "sha256": "35a03342e48b40e0e9bdfc8fbe6298f10dbace6cfa01da87b7b1bc9bac8b1088"
+    },
+    {
+      "bytes": 3926,
+      "path": "reports/hopID/ticket-162/transport-controls.csv",
+      "sha256": "20f6dcf6f54f1b0c38018c6579d042af7205ec56c2a576503dc9d016f1dc5632"
+    },
+    {
+      "bytes": 13163,
+      "path": "reports/hopID/ticket-162/transport-paired-v2.csv",
+      "sha256": "2fdc60ea86146c8e39ec01d90ceb8327d4868525c313fbafe0f19025ad1f8f34"
+    },
+    {
+      "bytes": 7423,
+      "path": "reports/hopID/ticket-162/transport-controls-v2.csv",
+      "sha256": "013aa6cd8693d68499e019af7f44d9ae01ee5e34680c48cfb1de0d246c0fe7a1"
+    },
+    {
+      "bytes": 2370,
+      "path": "reports/hopID/ticket-157/freeze.json",
+      "sha256": "8dffcdcb080fbdac137ab50cab16385279a845c84591ba43a986a49ed814003c"
+    },
+    {
+      "bytes": 2545,
+      "path": "reports/hopID/ticket-162/transport-freeze-v2.json",
+      "sha256": "ce762496839310f02c3ed9b7fb50cdf9ec6fa3a81c25d0475a468f0a8d9af037"
+    },
+    {
+      "bytes": 1950,
+      "path": "reports/hopID/ticket-154/source-digests.json",
+      "sha256": "05ef904a27f072411074b8b83ca1d5be7babbe653955dbd067e5fec36d38d979"
+    }
+  ],
+  "independence": "standard-library equation replay and row-level ledger recount; not independent scientific replication",
+  "known_deviation": "reports/hopID/ticket-158/analysis-source-deviation.md",
+  "private_keys_saved": false,
+  "protected_cases_used": false,
+  "protocol_manifests": {
+    "T157": "118acf88bb5a8d41b034250946a3529d1baa232fd225cbc9afe6e4ea3d093562",
+    "T162-v2": "d089b29f8fe8c45f0f247dc57fa43f1a1ff91b93ff70a743d53d27be29413388"
+  },
+  "replay_command": "/private/tmp/hopid-e8-ticket153-venv/bin/python reports/hopID/ticket-163/independent_replay.py",
+  "schema_version": 1,
+  "ticket": "T163",
+  "verification_status": "19 of 19 independent replay checks passed"
+}

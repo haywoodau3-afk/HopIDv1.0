@@ -1,0 +1,4672 @@
+{
+  "1YES": {
+    "settings": {
+      "betas": [
+        1.1
+      ],
+      "steps": [
+        0.04
+      ],
+      "rmsd_budgets": [
+        0.05,
+        0.15
+      ],
+      "sigmas": [
+        0.0,
+        0.03,
+        0.1
+      ],
+      "seeds": [
+        0,
+        1
+      ],
+      "rmsd_tolerance": 0.01,
+      "maximum_tolerance": 0.1,
+      "minimum_margin": 0.05,
+      "repack": true,
+      "site_policy": "backbone-clearance-v2"
+    },
+    "target": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "candidate_rejections": 8,
+    "writes": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "status": "unreachable",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              39,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              false,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              222,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              68,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              36,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              176,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              65,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              113,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              64,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "seconds": 0.009061042015673593
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "status": "unreachable",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              39,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              false,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              222,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              68,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              36,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              176,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              65,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              113,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              64,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "seconds": 0.008838957990519702
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "status": "unreachable",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              39,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              false,
+              false
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              222,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              68,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              36,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              false,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              176,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              65,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              113,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              false,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              64,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "seconds": 0.008814791013719514
+      }
+    ],
+    "trials": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      }
+    ],
+    "contrasts": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      }
+    ],
+    "repacking": [
+      {
+        "method": "distance",
+        "status": "no_write"
+      },
+      {
+        "method": "edge-summary",
+        "status": "no_write"
+      },
+      {
+        "method": "multihop",
+        "status": "no_write"
+      }
+    ],
+    "seconds": 0.18057758299983107,
+    "limitations": [
+      "Virtual geometric descriptors with assumed beta",
+      "Single-residue candidate search and minimum-displacement joint assembly",
+      "Repacking is a greedy chi1 clash-only proxy, not force-field optimization",
+      "Noise repetitions are conditional on one structure",
+      "Matched differences exclude unmatched writes; all attempts remain in trials"
+    ]
+  },
+  "1FBH": {
+    "settings": {
+      "betas": [
+        1.1
+      ],
+      "steps": [
+        0.04
+      ],
+      "rmsd_budgets": [
+        0.05,
+        0.15
+      ],
+      "sigmas": [
+        0.0,
+        0.03,
+        0.1
+      ],
+      "seeds": [
+        0,
+        1
+      ],
+      "rmsd_tolerance": 0.01,
+      "maximum_tolerance": 0.1,
+      "minimum_margin": 0.05,
+      "repack": true,
+      "site_policy": "backbone-clearance-v2"
+    },
+    "target": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "candidate_rejections": 2,
+    "writes": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "status": "unreachable",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              8,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              144,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              false
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              27,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              8,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              144,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              190,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              false
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              190,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              143,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "seconds": 0.03278008400229737
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "status": "written",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              8,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              144,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              27,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              8,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              144,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              190,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              190,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              143,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "seconds": 0.05691916702198796
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "status": "unreachable",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              8,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              144,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              false
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              27,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              8,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              144,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              190,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              190,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              143,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "seconds": 0.03238895899266936
+      }
+    ],
+    "trials": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          1,
+          null,
+          0,
+          null,
+          0,
+          0,
+          1,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          0,
+          null,
+          1,
+          null,
+          null,
+          1,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          1,
+          null,
+          0,
+          null,
+          0,
+          0,
+          1,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.0041960830629578,
+        "max_displacement": 0.1273243161433109,
+        "observed": [
+          0,
+          null,
+          1,
+          null,
+          null,
+          1,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      }
+    ],
+    "contrasts": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      }
+    ],
+    "repacking": [
+      {
+        "method": "distance",
+        "status": "no_write"
+      },
+      {
+        "method": "edge-summary",
+        "status": "evaluated",
+        "observed": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false,
+        "challenge_displacement": {
+          "rmsd": 0.06591764089051172,
+          "max_displacement": 2.4118637112110624
+        },
+        "diagnostics": {
+          "eligible": 218,
+          "unsupported": 385,
+          "changed": 3,
+          "protected": 32,
+          "final_clash_objective": 0.20686231832219917,
+          "method": "greedy-chi1-clash-only",
+          "seed": 0
+        }
+      },
+      {
+        "method": "multihop",
+        "status": "no_write"
+      }
+    ],
+    "seconds": 2.2158539580123033,
+    "limitations": [
+      "Virtual geometric descriptors with assumed beta",
+      "Single-residue candidate search and minimum-displacement joint assembly",
+      "Repacking is a greedy chi1 clash-only proxy, not force-field optimization",
+      "Noise repetitions are conditional on one structure",
+      "Matched differences exclude unmatched writes; all attempts remain in trials"
+    ]
+  },
+  "2ST1": {
+    "settings": {
+      "betas": [
+        1.1
+      ],
+      "steps": [
+        0.04
+      ],
+      "rmsd_budgets": [
+        0.05,
+        0.15
+      ],
+      "sigmas": [
+        0.0,
+        0.03,
+        0.1
+      ],
+      "seeds": [
+        0,
+        1
+      ],
+      "rmsd_tolerance": 0.01,
+      "maximum_tolerance": 0.1,
+      "minimum_margin": 0.05,
+      "repack": true,
+      "site_policy": "backbone-clearance-v2"
+    },
+    "target": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "candidate_rejections": 0,
+    "writes": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "status": "unreachable",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              53,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              false,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              188,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              183,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              161,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              105,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              132,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              130,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              false
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              204,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "seconds": 0.013174541003536433
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "status": "written",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              53,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              188,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              183,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              161,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              105,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              132,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              130,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              204,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "seconds": 0.023177833994850516
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "status": "written",
+        "slots": [
+          {
+            "residue": [
+              "A",
+              53,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              188,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              183,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              161,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              105,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              132,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              130,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              204,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "seconds": 0.023173499997938052
+      }
+    ],
+    "trials": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": false,
+        "status": "unreachable",
+        "rmsd": null,
+        "max_displacement": null,
+        "observed": null,
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          1,
+          0,
+          1,
+          null,
+          1,
+          1,
+          null
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          null,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          null,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          1,
+          0,
+          1,
+          null,
+          1,
+          1,
+          null
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          null,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006739365774748301,
+        "max_displacement": 0.12041651804013868,
+        "observed": [
+          null,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          null,
+          0,
+          null,
+          0,
+          0,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          null,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          0,
+          null,
+          0,
+          null,
+          0,
+          0,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.006386235945071826,
+        "max_displacement": 0.24060381639416095,
+        "observed": [
+          null,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false
+      }
+    ],
+    "contrasts": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 1,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 1,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 1,
+        "right_all_exact": 0,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 1,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      }
+    ],
+    "repacking": [
+      {
+        "method": "distance",
+        "status": "no_write"
+      },
+      {
+        "method": "edge-summary",
+        "status": "evaluated",
+        "observed": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false,
+        "challenge_displacement": {
+          "rmsd": 0.14486878451465451,
+          "max_displacement": 2.4822676300174145
+        },
+        "diagnostics": {
+          "eligible": 104,
+          "unsupported": 157,
+          "changed": 7,
+          "protected": 18,
+          "final_clash_objective": 0.6108183173222927,
+          "method": "greedy-chi1-clash-only",
+          "seed": 0
+        }
+      },
+      {
+        "method": "multihop",
+        "status": "evaluated",
+        "observed": [
+          null,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false,
+        "challenge_displacement": {
+          "rmsd": 0.1448687845146545,
+          "max_displacement": 2.4822676300174145
+        },
+        "diagnostics": {
+          "eligible": 104,
+          "unsupported": 157,
+          "changed": 7,
+          "protected": 18,
+          "final_clash_objective": 0.6108183173222925,
+          "method": "greedy-chi1-clash-only",
+          "seed": 0
+        }
+      }
+    ],
+    "seconds": 0.9046359999920242,
+    "limitations": [
+      "Virtual geometric descriptors with assumed beta",
+      "Single-residue candidate search and minimum-displacement joint assembly",
+      "Repacking is a greedy chi1 clash-only proxy, not force-field optimization",
+      "Noise repetitions are conditional on one structure",
+      "Matched differences exclude unmatched writes; all attempts remain in trials"
+    ]
+  },
+  "1QDV": {
+    "settings": {
+      "betas": [
+        1.1
+      ],
+      "steps": [
+        0.04
+      ],
+      "rmsd_budgets": [
+        0.05,
+        0.15
+      ],
+      "sigmas": [
+        0.0,
+        0.03,
+        0.1
+      ],
+      "seeds": [
+        0,
+        1
+      ],
+      "rmsd_tolerance": 0.01,
+      "maximum_tolerance": 0.1,
+      "minimum_margin": 0.05,
+      "repack": true,
+      "site_policy": "backbone-clearance-v2"
+    },
+    "target": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "candidate_rejections": 0,
+    "writes": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "status": "written",
+        "slots": [
+          {
+            "residue": [
+              "C",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              72,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              false
+            ]
+          },
+          {
+            "residue": [
+              "D",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              102,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              102,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "C",
+              102,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              106,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "seconds": 0.033727958012605086
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "status": "written",
+        "slots": [
+          {
+            "residue": [
+              "C",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              72,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "D",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              102,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              102,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "C",
+              102,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              106,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "seconds": 0.03330062498571351
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "status": "written",
+        "slots": [
+          {
+            "residue": [
+              "C",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              72,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "D",
+              72,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              102,
+              ""
+            ],
+            "target": 1,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "A",
+              102,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "C",
+              102,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          },
+          {
+            "residue": [
+              "B",
+              106,
+              ""
+            ],
+            "target": 0,
+            "writable": [
+              true,
+              true
+            ]
+          }
+        ],
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "seconds": 0.03362579201348126
+      }
+    ],
+    "trials": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          null,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          null,
+          1,
+          null,
+          null,
+          0,
+          0,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          null,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          null,
+          1,
+          null,
+          null,
+          0,
+          0,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "distance",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.012250108273106517,
+        "max_displacement": 0.4275310027323769,
+        "observed": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          1,
+          0,
+          null,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          null,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          0,
+          1,
+          null,
+          1,
+          0,
+          0,
+          null,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          1,
+          0,
+          null,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          null,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          0,
+          1,
+          null,
+          1,
+          0,
+          0,
+          null,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "edge-summary",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007932942367901367,
+        "max_displacement": 0.2495582199271081,
+        "observed": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          null,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.05,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          null,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.0,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.03,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          null,
+          1,
+          0
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 0,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "exact": false
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "method": "multihop",
+        "budget": 0.15,
+        "sigma": 0.1,
+        "seed": 1,
+        "written": true,
+        "status": "written",
+        "rmsd": 0.007549469561240955,
+        "max_displacement": 0.21416366223297864,
+        "observed": [
+          null,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "exact": false
+      }
+    ],
+    "contrasts": [
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 1,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 1,
+        "unmatched": 0,
+        "difference": 0.0,
+        "paired_differences": [
+          [
+            0,
+            0
+          ]
+        ],
+        "left_all_exact": 1,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 2,
+        "unmatched": 0,
+        "difference": 0.0,
+        "paired_differences": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.05,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 2,
+        "unmatched": 0,
+        "difference": 0.0,
+        "paired_differences": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 1,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 1,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.0,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 1,
+        "unmatched": 0,
+        "difference": 0.0,
+        "paired_differences": [
+          [
+            0,
+            0
+          ]
+        ],
+        "left_all_exact": 1,
+        "right_all_exact": 1,
+        "left_attempts": 1,
+        "right_attempts": 1
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.03,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 2,
+        "unmatched": 0,
+        "difference": 0.0,
+        "paired_differences": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-distance",
+        "matched": 0,
+        "unmatched": 2,
+        "difference": null,
+        "paired_differences": [],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      },
+      {
+        "beta": 1.1,
+        "step": 0.04,
+        "budget": 0.15,
+        "sigma": 0.1,
+        "contrast": "multihop-minus-edge-summary",
+        "matched": 2,
+        "unmatched": 0,
+        "difference": 0.0,
+        "paired_differences": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "left_all_exact": 0,
+        "right_all_exact": 0,
+        "left_attempts": 2,
+        "right_attempts": 2
+      }
+    ],
+    "repacking": [
+      {
+        "method": "distance",
+        "status": "evaluated",
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true,
+        "challenge_displacement": {
+          "rmsd": 0.13876423443769179,
+          "max_displacement": 4.346102355101929
+        },
+        "diagnostics": {
+          "eligible": 104,
+          "unsupported": 292,
+          "changed": 5,
+          "protected": 0,
+          "final_clash_objective": 16.674290020242346,
+          "method": "greedy-chi1-clash-only",
+          "seed": 0
+        }
+      },
+      {
+        "method": "edge-summary",
+        "status": "evaluated",
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true,
+        "challenge_displacement": {
+          "rmsd": 0.13876423443769179,
+          "max_displacement": 4.346102355101929
+        },
+        "diagnostics": {
+          "eligible": 104,
+          "unsupported": 292,
+          "changed": 5,
+          "protected": 0,
+          "final_clash_objective": 16.674290020242342,
+          "method": "greedy-chi1-clash-only",
+          "seed": 0
+        }
+      },
+      {
+        "method": "multihop",
+        "status": "evaluated",
+        "observed": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact": true,
+        "challenge_displacement": {
+          "rmsd": 0.13876423443769179,
+          "max_displacement": 4.346102355101929
+        },
+        "diagnostics": {
+          "eligible": 104,
+          "unsupported": 292,
+          "changed": 5,
+          "protected": 0,
+          "final_clash_objective": 16.674290020242342,
+          "method": "greedy-chi1-clash-only",
+          "seed": 0
+        }
+      }
+    ],
+    "seconds": 2.2325828750035726,
+    "limitations": [
+      "Virtual geometric descriptors with assumed beta",
+      "Single-residue candidate search and minimum-displacement joint assembly",
+      "Repacking is a greedy chi1 clash-only proxy, not force-field optimization",
+      "Noise repetitions are conditional on one structure",
+      "Matched differences exclude unmatched writes; all attempts remain in trials"
+    ]
+  }
+}

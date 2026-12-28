@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "ticket": "hopID-68",
+  "revision": "hopid-paired-carriers-no-run 1.0.0",
+  "plan_status": "matching_requirements_frozen; arm_interfaces_incomplete",
+  "run_status": "not_run",
+  "question": "Does HopID add value over ordinary signed metadata and a static-response carrier when every arm carries the same encrypted frame under matched access and budget?",
+  "historical_anchor": {
+    "host": "reports/hopID/ticket-61/evidence/1hrc.pdb",
+    "host_bytes": 111213,
+    "host_sha256": "7d2156aa30fa67f181f5bd283ed49c1a69941fa231c04a23e7f1c9bb7078fc0c",
+    "encrypted_frame_bytes": 53,
+    "encrypted_frame_contents": "12-byte HOPID-E8-v1 newline marker || 12-byte AES-GCM nonce || 13-byte ciphertext || 16-byte GCM tag",
+    "historical_hopid_companion_wire_bytes": 1385718,
+    "historical_hopid_companion_wire_budget_reference_only": true
+  },
+  "comparison_contract": {
+    "paired_unit": "One host and one exact AES-GCM frame supplied identically to every arm in that pair; pair IDs are assigned before encoding. Use fresh keys and unseen equal-length messages for new runs. The historical frame can anchor byte accounting only because its key is unavailable.",
+    "host_access": "Every arm receives the same unchanged host bytes and exact same encrypted-frame bytes. Use one fresh recipient AES-GCM key per paired unit and arm-independent associated data; provision each arm’s authentication material before the trial. Charge common host bytes separately and report both carrier-only and paired-package bytes.",
+    "message_access": "Offline, each reader receives only the unchanged host, that arm’s public carrier, the common pre-established recipient AES-GCM key, public protocol constants and verifier-provisioned arm-specific authentication material. No registry lookup or evaluator-only pair labels are available to readers; the evaluator retains the expected plaintext.",
+    "arms": [
+      {
+        "arm": "signed_metadata",
+        "required_interface": "A T64 v1 Ed25519 manifest that binds a separately transported companion containing the exact encrypted frame; T65 verifies the artifact and companion digests, then the common AES-GCM reader checks and decrypts the frame.",
+        "availability": "not runnable from archived evidence; T64/T65 have no same-frame bundle runner or retained signer for this payload"
+      },
+      {
+        "arm": "static_response",
+        "required_interface": "A versioned, deterministic static-response encoder and reader carrying the same exact encrypted frame, with its serialization and authentication specified.",
+        "availability": "not defined or runnable in the reviewed repository"
+      },
+      {
+        "arm": "hopid_response",
+        "required_interface": "The T61 E8 response-sidecar encoder and reader carrying the same frame, with complete serialized response records retained.",
+        "availability": "historical aggregate totals exist; raw response records are absent and the archived replay could not start in the recorded environment"
+      }
+    ],
+    "matched_budget": {
+      "status_for_this_record": "not_assessed",
+      "candidate_carrier_byte_cap": 1385718,
+      "cap_basis": "The T61 meaningful AES-GCM uncompressed HopID companion-wire total. This is a historical reference, not a demonstrated fair or sufficient budget.",
+      "accounting": "Count the complete serialized carrier once, including payload, signatures, headers, delimiters, response objects, HMAC/signature encodings, redundancy, padding and correction data. Report host bytes separately and also report the combined package total.",
+      "unequal_budget_rule": "If any arm exceeds the frozen cap, mark budgets unequal and keep that arm's results descriptive; do not compare advantage at unequal budgets."
+    },
+    "loss_and_corruption_controls": [
+      "clean delivery",
+      "drop the complete carrier",
+      "erase the encoded symbol that maps to encrypted-frame byte 0, bit 0",
+      "flip the encoded symbol that maps to encrypted-frame byte 52, bit 7 (last GCM-tag bit)",
+      "flip the first bit of the signed manifest's signature for the signed-metadata arm, while applying the corresponding first authentication-symbol corruption to the other arms",
+      "use a wrong recipient key",
+      "use the same carrier bytes with an unmarked host"
+    ],
+    "timing": "Record encode and complete verification/decode wall-clock seconds separately per paired unit, plus runtime and hardware. Exclude setup only if excluded identically in every arm. No archived arm-specific comparable timing is available.",
+    "recovery": "Success requires the complete encrypted frame to authenticate, decrypt and reproduce every expected plaintext byte. Signature verification, partial frame recovery, a recovered identifier, or an external lookup alone is not message recovery.",
+    "fidelity": "Report exact host-byte preservation and exact plaintext bytes separately. Do not treat T61's unchanged host as carrier fidelity or as evidence of a HopID advantage.",
+    "false_accept": "Count an arm as a false accept only when it reports successful full authenticated recovery on an unmarked host or under a wrong key. Report signature-invalid refusals and ordinary decode failures separately.",
+    "ties_and_losses": "For each paired unit report exact-recovery ties, metadata-only successes, static-only successes, HopID-only successes, and failures by arm. Do not infer a benefit from T65 fixture ties or from T61 same-host E8 outcomes.",
+    "uncertainty": "No sample size or confidence interval is specified for this no-run record. Before execution, freeze independent units, sample size, randomization, primary effect, uncertainty procedure and stopping rule; repeated reads of a single host do not count as independent hosts."
+  },
+  "entry_gates": [
+    "Provide a runnable, versioned encoder, decoder and exact serializer for each arm.",
+    "Demonstrate through public interfaces that each arm accepts the same 53-byte encrypted frame and uses the same host, recipient key, and permitted reader information.",
+    "Retain full carrier bytes for every arm so wire size, loss, corruption, verification and recovery can be replayed.",
+    "Freeze static-response encoding, matched budget, independent unit count, randomization, false-accept controls and uncertainty analysis before collecting comparison results."
+  ],
+  "claims_prohibited_by_this_record": [
+    "HopID advantage or disadvantage over signed metadata or static responses",
+    "matched-budget status",
+    "paired recovery, ties or losses",
+    "comparative timing, fidelity or false-accept rate",
+    "production provenance or account claims from T64/T65 synthetic fixtures"
+  ]
+}

@@ -1,0 +1,10 @@
+panel,protein,distance_1bit_written,distance_4bit_written,distance_8bit_written,single-hop_1bit_written,single-hop_4bit_written,single-hop_8bit_written,multihop_1bit_written,multihop_4bit_written,multihop_8bit_written
+Development,1HRC,2,2,1,2,2,1,2,2,2
+Development,1JZF,2,1,0,2,1,0,1,1,2
+Development,1UBQ,2,1,2,2,1,2,2,0,0
+Development,4ZAU,2,1,0,2,1,0,2,2,2
+Development,AF-P00914-F1,2,2,2,2,2,2,2,0,0
+Provisional,1YES,1,1,0,1,1,0,0,0,0
+Provisional,1FBH,2,1,0,2,1,0,2,1,0
+Provisional,2ST1,1,1,0,1,1,0,2,2,2
+Provisional,1QDV,2,1,2,2,1,2,2,2,2

@@ -1,0 +1,4 @@
+sample_count,precision_significant_digits,compact_record_bytes,sampled_trace_record_bytes,trace_extra_bytes,compact_max_abs_response_error,compact_max_abs_parameter_error,trace_fit_p0_error,trace_fit_forward_rate_error_s-1,trace_fit_reverse_rate_error_s-1,frame_recovered_by_compact,frame_recovered_by_trace,host_identity_verified
+10,6,528,676,148,6.628732769908829e-07,2.000000000279556e-06,4.385682261798252e-09,2.871497293366332e-05,5.682616322300049e-05,True,True,True
+50,6,528,1537,1009,7.100413481064827e-07,2.000000000279556e-06,1.2234560875512557e-07,2.984552324836187e-06,5.521361773119793e-06,True,True,True
+200,6,528,4714,4186,7.378340076691359e-07,2.000000000279556e-06,5.4932951326636115e-08,4.426779423472027e-06,9.151259162010206e-06,True,True,True

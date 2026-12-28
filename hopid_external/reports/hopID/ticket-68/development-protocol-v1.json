@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "protocol_id": "hopid-ticket-68-development-shared-frame",
+  "revision": "1.0.0",
+  "status": "frozen_development_only",
+  "scope": "one synthetic paired cryptographic frame on the unchanged experimental 1HRC host; no population or comparative advantage claim",
+  "paired_units": 1,
+  "independent_hosts": 1,
+  "message": {
+    "bytes": 13,
+    "generation": "fresh cryptographically random bytes for each run",
+    "compression": "none"
+  },
+  "shared_frame": {
+    "format": "HOPID-E8-v1 marker || AES-256-GCM nonce || ciphertext || 16-byte GCM tag",
+    "marker_bytes": 12,
+    "nonce_bytes": 12,
+    "ciphertext_bytes": 13,
+    "tag_bytes": 16,
+    "total_bytes": 53,
+    "recipient_key_bytes": 32,
+    "recipient_key": "one fresh AES-256-GCM key per pair, supplied identically to all readers",
+    "associated_data_utf8": "hopID-ticket-68-shared-frame-v1",
+    "frame_identity": "SHA-256 of the exact 53 bytes must agree across all three arm records"
+  },
+  "reader_access": {
+    "host": "same unchanged reports/hopID/ticket-61/evidence/1hrc.pdb bytes",
+    "recipient_key": "same pre-established key for all arms",
+    "arm_authentication": "provisioned before encoding; Ed25519 trust for signed metadata and one shared 32-byte HMAC-SHA256 key for static and HopID",
+    "registry": "none"
+  },
+  "arms": {
+    "signed_metadata": {
+      "encoder": "T64 v1 Ed25519 manifest binding exact host and companion frame digests",
+      "reader": "T65 verify_offline, then AES-256-GCM frame decryption",
+      "carrier_serialization": "one canonical JSON line containing manifest and base64 companion frame"
+    },
+    "static_response": {
+      "encoder": "versioned static JSON payload containing host SHA-256 and base64 frame; HMAC-SHA256 over canonical payload",
+      "reader": "verify HMAC and host binding, then AES-256-GCM frame decryption",
+      "carrier_serialization": "one canonical JSON line containing payload and HMAC"
+    },
+    "hopid_response": {
+      "encoder": "T61 E8 v1 ordered one-bit response sidecars over every bit of the same 53-byte frame; no compression or FEC",
+      "reader": "verify sidecar HMAC and host binding, reassemble exact frame, then AES-256-GCM decryption",
+      "carrier_serialization": "canonical JSON envelope containing header and 424 ordered sidecars followed by newline"
+    }
+  },
+  "candidate_wire_budget": {
+    "cap_bytes": 1385718,
+    "basis": "T61 historical meaningful uncompressed E8 companion total; reference only",
+    "accounting": "full carrier serialization per arm; common host separately; report paired package as host plus carrier",
+    "interpretation": "a shared ceiling, not equal realized carrier sizes; any arm over cap makes budgets unequal"
+  },
+  "timing": {
+    "record": ["encode wall seconds per arm", "full verify and decrypt wall seconds per arm"],
+    "excluded": "shared input/key setup and common trust provisioning; excluded identically",
+    "hardware_and_runtime": "record in each run result"
+  },
+  "controls": [
+    {
+      "id": "full_carrier_loss",
+      "injection": "all serialized carrier bytes absent"
+    },
+    {
+      "id": "logical_frame_bit_0_erasure",
+      "injection": "make frame byte 0 bit 0 unavailable; report the arm-specific representation because byte carriers lack native bit-level symbols"
+    },
+    {
+      "id": "gcm_tag_bit_corruption",
+      "injection": "flip frame byte 52 bit 7, then validly re-authenticate outer carrier so this isolates the common GCM check"
+    },
+    {
+      "id": "arm_authentication_corruption",
+      "injection": "flip the first signature or HMAC authentication bit without re-authenticating"
+    },
+    {
+      "id": "wrong_recipient_key",
+      "injection": "use an independent random 32-byte AES key"
+    },
+    {
+      "id": "unmarked_host",
+      "injection": "use the exact carrier bytes with the original host plus a fixed development marker"
+    }
+  ],
+  "denominators": {
+    "paired_units": 1,
+    "clean_attempts_per_arm": 1,
+    "negative_controls_per_arm": 6,
+    "false_accept_attempts": 6,
+    "false_accept_definition": "full authenticated recovery under wrong recipient key or on an unmarked host"
+  },
+  "analysis": {
+    "primary_effect": "descriptive exact recovery and complete serialized carrier byte cost for this single pair",
+    "paired_ties_and_losses": "count exact recovery ties and arm-only successes for the one pair",
+    "uncertainty": "no population interval with one synthetic pair and one host",
+    "claim_limit": "development path and fixture behavior only; realized size and time differences do not establish general comparative advantage"
+  }
+}

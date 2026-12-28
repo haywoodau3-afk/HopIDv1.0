@@ -1,0 +1,72 @@
+{
+  "files": [
+    {
+      "bytes": 1421,
+      "path": "reports/hopID/ticket-153/two_state.py",
+      "sha256": "e022dbdac3cebab06f65068c6696662185f3ef344913cd6c6119c22f29ce50b6"
+    },
+    {
+      "bytes": 27142,
+      "path": "reports/hopID/ticket-153/run_kinetic_investigations.py",
+      "sha256": "b43aeed7f9be880413d3b50398b270f894ff0163aabdf76e956886be24f14df0"
+    },
+    {
+      "bytes": 11353,
+      "path": "reports/hopID/ticket-153/run_transport_matrix.py",
+      "sha256": "05b64ad3bee5b55678f694a0e25c2aaabd1983ccf0942a15ef168d2b8eaa6f4a"
+    },
+    {
+      "bytes": 3382,
+      "path": "reports/hopID/ticket-153/static_carrier.py",
+      "sha256": "a9c5c0fbfbaba8162d22520f91e680a71ddffe3a80d2b4b10911b70acbe7ef96"
+    },
+    {
+      "bytes": 10080,
+      "path": "reports/hopID/ticket-153/run_transport_pair_v2.py",
+      "sha256": "fcfbe7c635c5393cff0d1561232e9b37906ff89775cff7c45f43a1d742a3b3e8"
+    },
+    {
+      "bytes": 2966,
+      "path": "reports/hopID/ticket-158/validate_fixtures.py",
+      "sha256": "add09f313438c27ced4e598204584b3fe69be8ee1406bc5a84910029fd5f3adb"
+    },
+    {
+      "bytes": 7474,
+      "path": "reports/hopID/ticket-163/independent_replay.py",
+      "sha256": "93c3ac72cd6d350af25fbf63ceed0548e44edd23ace0eaef718d6e81f45a05ee"
+    },
+    {
+      "bytes": 5557,
+      "path": "reports/hopID/ticket-157/protocol.md",
+      "sha256": "1b30932ce109ec2634025e31982f55168b047c87c576614c6cba5d5012cba6f7"
+    },
+    {
+      "bytes": 1625,
+      "path": "reports/hopID/ticket-157/design.csv",
+      "sha256": "cf81f620f0adf913f646e06c4ca019c834fc02b54403fd613fc8a2c46006d066"
+    },
+    {
+      "bytes": 1492,
+      "path": "reports/hopID/ticket-157/analysis-plan.json",
+      "sha256": "42c976aa1ee08bb945af9a8af35c2c9970837cc02434f644faff4794759b2f6a"
+    },
+    {
+      "bytes": 2370,
+      "path": "reports/hopID/ticket-157/freeze.json",
+      "sha256": "8dffcdcb080fbdac137ab50cab16385279a845c84591ba43a986a49ed814003c"
+    },
+    {
+      "bytes": 2232,
+      "path": "reports/hopID/ticket-162/transport-amendment-v2.md",
+      "sha256": "a18cfd0e8e2e34d14831ad00b7993957d30222a03fde930343fc52302a91f7c6"
+    },
+    {
+      "bytes": 2545,
+      "path": "reports/hopID/ticket-162/transport-freeze-v2.json",
+      "sha256": "ce762496839310f02c3ed9b7fb50cdf9ec6fa3a81c25d0475a468f0a8d9af037"
+    }
+  ],
+  "note": "Source identity for final reported outputs; T157 pre-outcome freeze scope limitation is stated in analysis-source-deviation.md.",
+  "recorded_after_final_deterministic_replay": true,
+  "schema_version": 1
+}
