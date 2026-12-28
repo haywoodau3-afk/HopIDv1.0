@@ -1,6 +1,6 @@
 # HopID: electron-hopping message encoding for protein watermarking
 
-Computational research data and reproducibility materials accompanying the ChemComm Communication. Prepared for release **v1.0** alongside manuscript v6.4. This is a release candidate until approved and deposited by the authors.
+Computational research data and reproducibility materials accompanying the manuscript. Prepared for release **v1.0** alongside manuscript v6.4. This is a release candidate until approved and deposited by the authors.
 
 ## What this release contains
 
